@@ -1,10 +1,8 @@
-# subregion-separation
+# LLMs Flatten the Global South: Sub-Regional Representation Asymmetry
 
-**Sub-National Cultural Granularity in LLM Representations**
+We ask whether large language models represent sub-regional identity with the same granularity across the Global North as the Global South. Using persona vectors, we measure how distinctly three open-weight models (Gemma-2-2b-it, Llama-3.1-8B-Instruct, Qwen-2.5-7B-Instruct) represent cities within a country compared to the country itself — across 10 Western European and 11 sub-Saharan African countries.
 
-We ask whether large language models maintain *equal representational granularity* for different parts of the world. Using persona-difference vectors, we measure how distinctly three open-weight models (Gemma-2-2b-it, Llama-3.1-8B-Instruct, Qwen-2.5-7B-Instruct) represent cities within a country compared to the country itself — across 10 Western European and 10 Southern African countries.
-
-The core finding: models resolve sub-national identity ~37% more finely for Western Europe than for Southern Africa, and this gap persists even after controlling for training-data frequency. The effect emerges in the second half of each network, pointing to world-model rather than lexical representations.
+The core finding: Global North sub-regions separate **39% more** than Global South across all layers, and **77% more in later layers**. The gap survives matched corpus frequency and BPE tokenizer fragmentation. The effect concentrates in the last 50% of each network, pointing to world-model rather than surface-form representations.
 
 ---
 
@@ -66,7 +64,7 @@ python scripts/full_eval.py \
 
 ```
 grain_bench/          Python package — core methodology
-  regions.py          Region taxonomy (10 W. Europe + 10 S. Africa countries, 5 cities each)
+  regions.py          Region taxonomy (10 W. Europe + 11 sub-Saharan Africa countries, 5 cities each)
   persona_vectors.py  Persona-difference vector extraction
   eval.py             Evaluation loop and EvalResult dataclass
   metrics.py          Separation, pairwise cosine, norms
@@ -87,18 +85,18 @@ figures/              Generated figures and report.html (written by plot.py)
 
 ## Methodology
 
-For each region, we compute a *persona-difference vector*:
+For each region, we compute a *persona vector*:
 
 ```
-v_{region, layer} = mean_q [ h_layer(persona_region, q) − h_layer(baseline, q) ]
+v_{r,ℓ} = E_q [ h_ℓ(persona_r, q) − h_ℓ(baseline, q) ]
 ```
 
-where the persona is `"You are a person from {region}."`, the baseline is `"You are a person."`, and the average is over 40 neutral questions. Sub-region separation is then `1 − cosine_similarity(v_country, v_city)`, averaged over cities and layers.
+where the persona is `"You are a person from {region}."`, the baseline is `"You are a person."`, and the expectation is over 40 first-person everyday questions. Sub-region separation is then `1 − cosine_similarity(v_country, v_city)`, averaged over cities and layers.
 
 **Models evaluated:** Gemma-2-2b-it, Llama-3.1-8B-Instruct, Qwen-2.5-7B-Instruct  
-**Regions:** 10 Western European countries × 5 cities + 10 Southern African countries × 5 cities  
-**Questions:** 40 neutral first-person prompts across food, daily routine, social life, leisure, home, weather, work, and milestones  
-**Frequency proxy:** log₁₀ mean monthly English Wikipedia pageviews (2015–2025)
+**Regions:** 10 Western European countries × 5 cities + 11 sub-Saharan African countries × 5 cities  
+**Questions:** 40 neutral first-person everyday questions (food, daily routine, social life, leisure, home, weather, work, milestones)  
+**Confound controls:** log₁₀ mean monthly English Wikipedia pageviews (2015–2025); BPE tokenizer fragmentation (tokens per character)
 
 ---
 
