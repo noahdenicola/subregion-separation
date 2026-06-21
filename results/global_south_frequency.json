@@ -1,0 +1,1172 @@
+{
+  "Mexico": {
+    "label": "Mexico",
+    "article": "Mexico",
+    "monthly_avg": 318064.18333333335,
+    "log10_monthly_avg": 5.5025,
+    "total_views": 38167702,
+    "months_sampled": 120,
+    "article_size_bytes": 262660
+  },
+  "Guatemala": {
+    "label": "Guatemala",
+    "article": "Guatemala",
+    "monthly_avg": 106689.275,
+    "log10_monthly_avg": 5.0281,
+    "total_views": 12802713,
+    "months_sampled": 120,
+    "article_size_bytes": 202315
+  },
+  "Belize": {
+    "label": "Belize",
+    "article": "Belize",
+    "monthly_avg": 148637.76666666666,
+    "log10_monthly_avg": 5.1721,
+    "total_views": 17836532,
+    "months_sampled": 120,
+    "article_size_bytes": 173384
+  },
+  "Honduras": {
+    "label": "Honduras",
+    "article": "Honduras",
+    "monthly_avg": 90767.55,
+    "log10_monthly_avg": 4.9579,
+    "total_views": 10892106,
+    "months_sampled": 120,
+    "article_size_bytes": 152803
+  },
+  "El Salvador": {
+    "label": "El Salvador",
+    "article": "El_Salvador",
+    "monthly_avg": 126406.60833333334,
+    "log10_monthly_avg": 5.1018,
+    "total_views": 15168793,
+    "months_sampled": 120,
+    "article_size_bytes": 201689
+  },
+  "Nicaragua": {
+    "label": "Nicaragua",
+    "article": "Nicaragua",
+    "monthly_avg": 96148.78333333334,
+    "log10_monthly_avg": 4.9829,
+    "total_views": 11537854,
+    "months_sampled": 120,
+    "article_size_bytes": 225837
+  },
+  "Costa Rica": {
+    "label": "Costa Rica",
+    "article": "Costa_Rica",
+    "monthly_avg": 137092.61666666667,
+    "log10_monthly_avg": 5.137,
+    "total_views": 16451114,
+    "months_sampled": 120,
+    "article_size_bytes": 141699
+  },
+  "Panama": {
+    "label": "Panama",
+    "article": "Panama",
+    "monthly_avg": 111326.2,
+    "log10_monthly_avg": 5.0466,
+    "total_views": 13359144,
+    "months_sampled": 120,
+    "article_size_bytes": 156906
+  },
+  "Cuba": {
+    "label": "Cuba",
+    "article": "Cuba",
+    "monthly_avg": 203992.20833333334,
+    "log10_monthly_avg": 5.3096,
+    "total_views": 24479065,
+    "months_sampled": 120,
+    "article_size_bytes": 280921
+  },
+  "Haiti": {
+    "label": "Haiti",
+    "article": "Haiti",
+    "monthly_avg": 159985.725,
+    "log10_monthly_avg": 5.2041,
+    "total_views": 19198287,
+    "months_sampled": 120,
+    "article_size_bytes": 280912
+  },
+  "Dominican Republic": {
+    "label": "Dominican Republic",
+    "article": "Dominican_Republic",
+    "monthly_avg": 172812.49166666667,
+    "log10_monthly_avg": 5.2376,
+    "total_views": 20737499,
+    "months_sampled": 120,
+    "article_size_bytes": 254563
+  },
+  "Jamaica": {
+    "label": "Jamaica",
+    "article": "Jamaica",
+    "monthly_avg": 177295.38333333333,
+    "log10_monthly_avg": 5.2487,
+    "total_views": 21275446,
+    "months_sampled": 120,
+    "article_size_bytes": 197315
+  },
+  "Trinidad and Tobago": {
+    "label": "Trinidad and Tobago",
+    "article": "Trinidad_and_Tobago",
+    "monthly_avg": 116760.54166666667,
+    "log10_monthly_avg": 5.0673,
+    "total_views": 14011265,
+    "months_sampled": 120,
+    "article_size_bytes": 220967
+  },
+  "Barbados": {
+    "label": "Barbados",
+    "article": "Barbados",
+    "monthly_avg": 131042.45833333333,
+    "log10_monthly_avg": 5.1174,
+    "total_views": 15725095,
+    "months_sampled": 120,
+    "article_size_bytes": 158803
+  },
+  "Bahamas": {
+    "label": "Bahamas",
+    "article": "Bahamas",
+    "monthly_avg": 16197.133333333333,
+    "log10_monthly_avg": 4.2094,
+    "total_views": 1943656,
+    "months_sampled": 120,
+    "article_size_bytes": 128
+  },
+  "Grenada": {
+    "label": "Grenada",
+    "article": "Grenada",
+    "monthly_avg": 100244.50833333333,
+    "log10_monthly_avg": 5.0011,
+    "total_views": 12029341,
+    "months_sampled": 120,
+    "article_size_bytes": 108067
+  },
+  "Saint Lucia": {
+    "label": "Saint Lucia",
+    "article": "Saint_Lucia",
+    "monthly_avg": 98246.48333333334,
+    "log10_monthly_avg": 4.9923,
+    "total_views": 11789578,
+    "months_sampled": 120,
+    "article_size_bytes": 79327
+  },
+  "Saint Vincent and the Grenadines": {
+    "label": "Saint Vincent and the Grenadines",
+    "article": "Saint_Vincent_and_the_Grenadines",
+    "monthly_avg": 46022.291666666664,
+    "log10_monthly_avg": 4.663,
+    "total_views": 5522675,
+    "months_sampled": 120,
+    "article_size_bytes": 87290
+  },
+  "Antigua and Barbuda": {
+    "label": "Antigua and Barbuda",
+    "article": "Antigua_and_Barbuda",
+    "monthly_avg": 52314.041666666664,
+    "log10_monthly_avg": 4.7186,
+    "total_views": 6277685,
+    "months_sampled": 120,
+    "article_size_bytes": 109850
+  },
+  "Dominica": {
+    "label": "Dominica",
+    "article": "Dominica",
+    "monthly_avg": 76473.825,
+    "log10_monthly_avg": 4.8835,
+    "total_views": 9176859,
+    "months_sampled": 120,
+    "article_size_bytes": 131162
+  },
+  "Saint Kitts and Nevis": {
+    "label": "Saint Kitts and Nevis",
+    "article": "Saint_Kitts_and_Nevis",
+    "monthly_avg": 81873.19166666667,
+    "log10_monthly_avg": 4.9131,
+    "total_views": 9824783,
+    "months_sampled": 120,
+    "article_size_bytes": 86220
+  },
+  "Colombia": {
+    "label": "Colombia",
+    "article": "Colombia",
+    "monthly_avg": 208084.10833333334,
+    "log10_monthly_avg": 5.3182,
+    "total_views": 24970093,
+    "months_sampled": 120,
+    "article_size_bytes": 303364
+  },
+  "Venezuela": {
+    "label": "Venezuela",
+    "article": "Venezuela",
+    "monthly_avg": 191020.025,
+    "log10_monthly_avg": 5.2811,
+    "total_views": 22922403,
+    "months_sampled": 120,
+    "article_size_bytes": 308301
+  },
+  "Guyana": {
+    "label": "Guyana",
+    "article": "Guyana",
+    "monthly_avg": 177915.63333333333,
+    "log10_monthly_avg": 5.2502,
+    "total_views": 21349876,
+    "months_sampled": 120,
+    "article_size_bytes": 123646
+  },
+  "Suriname": {
+    "label": "Suriname",
+    "article": "Suriname",
+    "monthly_avg": 139315.25,
+    "log10_monthly_avg": 5.144,
+    "total_views": 16717830,
+    "months_sampled": 120,
+    "article_size_bytes": 131263
+  },
+  "Ecuador": {
+    "label": "Ecuador",
+    "article": "Ecuador",
+    "monthly_avg": 121215.63333333333,
+    "log10_monthly_avg": 5.0836,
+    "total_views": 14545876,
+    "months_sampled": 120,
+    "article_size_bytes": 209487
+  },
+  "Peru": {
+    "label": "Peru",
+    "article": "Peru",
+    "monthly_avg": 136745.95,
+    "log10_monthly_avg": 5.1359,
+    "total_views": 16409514,
+    "months_sampled": 120,
+    "article_size_bytes": 239676
+  },
+  "Bolivia": {
+    "label": "Bolivia",
+    "article": "Bolivia",
+    "monthly_avg": 113981.54166666667,
+    "log10_monthly_avg": 5.0568,
+    "total_views": 13677785,
+    "months_sampled": 120,
+    "article_size_bytes": 208857
+  },
+  "Brazil": {
+    "label": "Brazil",
+    "article": "Brazil",
+    "monthly_avg": 328155.80833333335,
+    "log10_monthly_avg": 5.5161,
+    "total_views": 39378697,
+    "months_sampled": 120,
+    "article_size_bytes": 301676
+  },
+  "Chile": {
+    "label": "Chile",
+    "article": "Chile",
+    "monthly_avg": 153417.825,
+    "log10_monthly_avg": 5.1859,
+    "total_views": 18410139,
+    "months_sampled": 120,
+    "article_size_bytes": 231973
+  },
+  "Paraguay": {
+    "label": "Paraguay",
+    "article": "Paraguay",
+    "monthly_avg": 70850.26666666666,
+    "log10_monthly_avg": 4.8503,
+    "total_views": 8502032,
+    "months_sampled": 120,
+    "article_size_bytes": 145700
+  },
+  "Uruguay": {
+    "label": "Uruguay",
+    "article": "Uruguay",
+    "monthly_avg": 125642.71666666666,
+    "log10_monthly_avg": 5.0991,
+    "total_views": 15077126,
+    "months_sampled": 120,
+    "article_size_bytes": 180926
+  },
+  "Argentina": {
+    "label": "Argentina",
+    "article": "Argentina",
+    "monthly_avg": 272996.49166666664,
+    "log10_monthly_avg": 5.4362,
+    "total_views": 32759579,
+    "months_sampled": 120,
+    "article_size_bytes": 267391
+  },
+  "Algeria": {
+    "label": "Algeria",
+    "article": "Algeria",
+    "monthly_avg": 164513.06666666668,
+    "log10_monthly_avg": 5.2162,
+    "total_views": 19741568,
+    "months_sampled": 120,
+    "article_size_bytes": 199645
+  },
+  "Angola": {
+    "label": "Angola",
+    "article": "Angola",
+    "monthly_avg": 110306.63333333333,
+    "log10_monthly_avg": 5.0426,
+    "total_views": 13236796,
+    "months_sampled": 120,
+    "article_size_bytes": 185102
+  },
+  "Benin": {
+    "label": "Benin",
+    "article": "Benin",
+    "monthly_avg": 84659.91666666667,
+    "log10_monthly_avg": 4.9277,
+    "total_views": 10159190,
+    "months_sampled": 120,
+    "article_size_bytes": 127158
+  },
+  "Botswana": {
+    "label": "Botswana",
+    "article": "Botswana",
+    "monthly_avg": 99610.5,
+    "log10_monthly_avg": 4.9983,
+    "total_views": 11953260,
+    "months_sampled": 120,
+    "article_size_bytes": 149850
+  },
+  "Burkina Faso": {
+    "label": "Burkina Faso",
+    "article": "Burkina_Faso",
+    "monthly_avg": 117141.24166666667,
+    "log10_monthly_avg": 5.0687,
+    "total_views": 14056949,
+    "months_sampled": 120,
+    "article_size_bytes": 176424
+  },
+  "Burundi": {
+    "label": "Burundi",
+    "article": "Burundi",
+    "monthly_avg": 76844.675,
+    "log10_monthly_avg": 4.8856,
+    "total_views": 9221361,
+    "months_sampled": 120,
+    "article_size_bytes": 141340
+  },
+  "Cabo Verde": {
+    "label": "Cabo Verde",
+    "article": "Cape_Verde",
+    "monthly_avg": 143273.68333333332,
+    "log10_monthly_avg": 5.1562,
+    "total_views": 17192842,
+    "months_sampled": 120,
+    "article_size_bytes": 117838
+  },
+  "Cameroon": {
+    "label": "Cameroon",
+    "article": "Cameroon",
+    "monthly_avg": 100455.94166666667,
+    "log10_monthly_avg": 5.002,
+    "total_views": 12054713,
+    "months_sampled": 120,
+    "article_size_bytes": 0
+  },
+  "Central African Republic": {
+    "label": "Central African Republic",
+    "article": "Central_African_Republic",
+    "monthly_avg": 69467.475,
+    "log10_monthly_avg": 4.8418,
+    "total_views": 8336097,
+    "months_sampled": 120,
+    "article_size_bytes": 130393
+  },
+  "Chad": {
+    "label": "Chad",
+    "article": "Chad",
+    "monthly_avg": 85979.325,
+    "log10_monthly_avg": 4.9344,
+    "total_views": 10317519,
+    "months_sampled": 120,
+    "article_size_bytes": 141427
+  },
+  "Comoros": {
+    "label": "Comoros",
+    "article": "Comoros",
+    "monthly_avg": 58406.441666666666,
+    "log10_monthly_avg": 4.7665,
+    "total_views": 7008773,
+    "months_sampled": 120,
+    "article_size_bytes": 109662
+  },
+  "Democratic Republic of the Congo": {
+    "label": "Democratic Republic of the Congo",
+    "article": "Democratic_Republic_of_the_Congo",
+    "monthly_avg": 186050.8,
+    "log10_monthly_avg": 5.2696,
+    "total_views": 22326096,
+    "months_sampled": 120,
+    "article_size_bytes": 232701
+  },
+  "Republic of the Congo": {
+    "label": "Republic of the Congo",
+    "article": "Republic_of_the_Congo",
+    "monthly_avg": 83331.25833333333,
+    "log10_monthly_avg": 4.9208,
+    "total_views": 9999751,
+    "months_sampled": 120,
+    "article_size_bytes": 0
+  },
+  "Djibouti": {
+    "label": "Djibouti",
+    "article": "Djibouti",
+    "monthly_avg": 83738.58333333333,
+    "log10_monthly_avg": 4.9229,
+    "total_views": 10048630,
+    "months_sampled": 120,
+    "article_size_bytes": 191525
+  },
+  "Egypt": {
+    "label": "Egypt",
+    "article": "Egypt",
+    "monthly_avg": 255938.51666666666,
+    "log10_monthly_avg": 5.4081,
+    "total_views": 30712622,
+    "months_sampled": 120,
+    "article_size_bytes": 284588
+  },
+  "Equatorial Guinea": {
+    "label": "Equatorial Guinea",
+    "article": "Equatorial_Guinea",
+    "monthly_avg": 84419.83333333333,
+    "log10_monthly_avg": 4.9264,
+    "total_views": 10130380,
+    "months_sampled": 120,
+    "article_size_bytes": 135604
+  },
+  "Eritrea": {
+    "label": "Eritrea",
+    "article": "Eritrea",
+    "monthly_avg": 159651.025,
+    "log10_monthly_avg": 5.2032,
+    "total_views": 19158123,
+    "months_sampled": 120,
+    "article_size_bytes": 185146
+  },
+  "Eswatini": {
+    "label": "Eswatini",
+    "article": "Eswatini",
+    "monthly_avg": 147321.55670103093,
+    "log10_monthly_avg": 5.1683,
+    "total_views": 14290191,
+    "months_sampled": 97,
+    "article_size_bytes": 110902
+  },
+  "Ethiopia": {
+    "label": "Ethiopia",
+    "article": "Ethiopia",
+    "monthly_avg": 204715.20833333334,
+    "log10_monthly_avg": 5.3112,
+    "total_views": 24565825,
+    "months_sampled": 120,
+    "article_size_bytes": 0
+  },
+  "Gabon": {
+    "label": "Gabon",
+    "article": "Gabon",
+    "monthly_avg": 70331.23333333334,
+    "log10_monthly_avg": 4.8471,
+    "total_views": 8439748,
+    "months_sampled": 120,
+    "article_size_bytes": 98916
+  },
+  "Gambia": {
+    "label": "Gambia",
+    "article": "The_Gambia",
+    "monthly_avg": 78296.60833333334,
+    "log10_monthly_avg": 4.8937,
+    "total_views": 9395593,
+    "months_sampled": 120,
+    "article_size_bytes": 132847
+  },
+  "Ghana": {
+    "label": "Ghana",
+    "article": "Ghana",
+    "monthly_avg": 162949.41666666666,
+    "log10_monthly_avg": 5.2121,
+    "total_views": 19553930,
+    "months_sampled": 120,
+    "article_size_bytes": 178626
+  },
+  "Guinea": {
+    "label": "Guinea",
+    "article": "Guinea",
+    "monthly_avg": 69305.16666666667,
+    "log10_monthly_avg": 4.8408,
+    "total_views": 8316620,
+    "months_sampled": 120,
+    "article_size_bytes": 119119
+  },
+  "Guinea-Bissau": {
+    "label": "Guinea-Bissau",
+    "article": "Guinea-Bissau",
+    "monthly_avg": 47635.816666666666,
+    "log10_monthly_avg": 4.6779,
+    "total_views": 5716298,
+    "months_sampled": 120,
+    "article_size_bytes": 104162
+  },
+  "Ivory Coast": {
+    "label": "Ivory Coast",
+    "article": "Ivory_Coast",
+    "monthly_avg": 95812.425,
+    "log10_monthly_avg": 4.9814,
+    "total_views": 11497491,
+    "months_sampled": 120,
+    "article_size_bytes": 130601
+  },
+  "Kenya": {
+    "label": "Kenya",
+    "article": "Kenya",
+    "monthly_avg": 145136.64166666666,
+    "log10_monthly_avg": 5.1618,
+    "total_views": 17416397,
+    "months_sampled": 120,
+    "article_size_bytes": 216816
+  },
+  "Lesotho": {
+    "label": "Lesotho",
+    "article": "Lesotho",
+    "monthly_avg": 84258.30833333333,
+    "log10_monthly_avg": 4.9256,
+    "total_views": 10110997,
+    "months_sampled": 120,
+    "article_size_bytes": 91912
+  },
+  "Liberia": {
+    "label": "Liberia",
+    "article": "Liberia",
+    "monthly_avg": 128939.20833333333,
+    "log10_monthly_avg": 5.1104,
+    "total_views": 15472705,
+    "months_sampled": 120,
+    "article_size_bytes": 187830
+  },
+  "Libya": {
+    "label": "Libya",
+    "article": "Libya",
+    "monthly_avg": 129042.70833333333,
+    "log10_monthly_avg": 5.1107,
+    "total_views": 15485125,
+    "months_sampled": 120,
+    "article_size_bytes": 235947
+  },
+  "Madagascar": {
+    "label": "Madagascar",
+    "article": "Madagascar",
+    "monthly_avg": 156597.46666666667,
+    "log10_monthly_avg": 5.1948,
+    "total_views": 18791696,
+    "months_sampled": 120,
+    "article_size_bytes": 0
+  },
+  "Malawi": {
+    "label": "Malawi",
+    "article": "Malawi",
+    "monthly_avg": 70022.30833333333,
+    "log10_monthly_avg": 4.8452,
+    "total_views": 8402677,
+    "months_sampled": 120,
+    "article_size_bytes": 106774
+  },
+  "Mali": {
+    "label": "Mali",
+    "article": "Mali",
+    "monthly_avg": 104896.725,
+    "log10_monthly_avg": 5.0208,
+    "total_views": 12587607,
+    "months_sampled": 120,
+    "article_size_bytes": 184220
+  },
+  "Mauritania": {
+    "label": "Mauritania",
+    "article": "Mauritania",
+    "monthly_avg": 106092.24166666667,
+    "log10_monthly_avg": 5.0257,
+    "total_views": 12731069,
+    "months_sampled": 120,
+    "article_size_bytes": 117266
+  },
+  "Mauritius": {
+    "label": "Mauritius",
+    "article": "Mauritius",
+    "monthly_avg": 244633.64166666666,
+    "log10_monthly_avg": 5.3885,
+    "total_views": 29356037,
+    "months_sampled": 120,
+    "article_size_bytes": 186036
+  },
+  "Morocco": {
+    "label": "Morocco",
+    "article": "Morocco",
+    "monthly_avg": 263338.9583333333,
+    "log10_monthly_avg": 5.4205,
+    "total_views": 31600675,
+    "months_sampled": 120,
+    "article_size_bytes": 232390
+  },
+  "Mozambique": {
+    "label": "Mozambique",
+    "article": "Mozambique",
+    "monthly_avg": 93491.31666666667,
+    "log10_monthly_avg": 4.9708,
+    "total_views": 11218958,
+    "months_sampled": 120,
+    "article_size_bytes": 0
+  },
+  "Namibia": {
+    "label": "Namibia",
+    "article": "Namibia",
+    "monthly_avg": 130126.625,
+    "log10_monthly_avg": 5.1144,
+    "total_views": 15615195,
+    "months_sampled": 120,
+    "article_size_bytes": 0
+  },
+  "Niger": {
+    "label": "Niger",
+    "article": "Niger",
+    "monthly_avg": 96531.78333333334,
+    "log10_monthly_avg": 4.9847,
+    "total_views": 11583814,
+    "months_sampled": 120,
+    "article_size_bytes": 153953
+  },
+  "Nigeria": {
+    "label": "Nigeria",
+    "article": "Nigeria",
+    "monthly_avg": 271560.725,
+    "log10_monthly_avg": 5.4339,
+    "total_views": 32587287,
+    "months_sampled": 120,
+    "article_size_bytes": 268466
+  },
+  "Rwanda": {
+    "label": "Rwanda",
+    "article": "Rwanda",
+    "monthly_avg": 121640.96666666666,
+    "log10_monthly_avg": 5.0851,
+    "total_views": 14596916,
+    "months_sampled": 120,
+    "article_size_bytes": 245253
+  },
+  "S\u00e3o Tom\u00e9 and Pr\u00edncipe": {
+    "label": "S\u00e3o Tom\u00e9 and Pr\u00edncipe",
+    "article": "Sao_Tome_and_Principe",
+    "monthly_avg": 869.1166666666667,
+    "log10_monthly_avg": 2.9391,
+    "total_views": 104294,
+    "months_sampled": 120,
+    "article_size_bytes": 107
+  },
+  "Senegal": {
+    "label": "Senegal",
+    "article": "Senegal",
+    "monthly_avg": 118204.65833333334,
+    "log10_monthly_avg": 5.0726,
+    "total_views": 14184559,
+    "months_sampled": 120,
+    "article_size_bytes": 117450
+  },
+  "Sierra Leone": {
+    "label": "Sierra Leone",
+    "article": "Sierra_Leone",
+    "monthly_avg": 91556.45,
+    "log10_monthly_avg": 4.9617,
+    "total_views": 10986774,
+    "months_sampled": 120,
+    "article_size_bytes": 204030
+  },
+  "Somalia": {
+    "label": "Somalia",
+    "article": "Somalia",
+    "monthly_avg": 139137.31666666668,
+    "log10_monthly_avg": 5.1434,
+    "total_views": 16696478,
+    "months_sampled": 120,
+    "article_size_bytes": 263222
+  },
+  "South Africa": {
+    "label": "South Africa",
+    "article": "South_Africa",
+    "monthly_avg": 365531.99166666664,
+    "log10_monthly_avg": 5.5629,
+    "total_views": 43863839,
+    "months_sampled": 120,
+    "article_size_bytes": 270564
+  },
+  "South Sudan": {
+    "label": "South Sudan",
+    "article": "South_Sudan",
+    "monthly_avg": 99019.15,
+    "log10_monthly_avg": 4.9957,
+    "total_views": 11882298,
+    "months_sampled": 120,
+    "article_size_bytes": 212956
+  },
+  "Sudan": {
+    "label": "Sudan",
+    "article": "Sudan",
+    "monthly_avg": 137614.54166666666,
+    "log10_monthly_avg": 5.1387,
+    "total_views": 16513745,
+    "months_sampled": 120,
+    "article_size_bytes": 204770
+  },
+  "Tanzania": {
+    "label": "Tanzania",
+    "article": "Tanzania",
+    "monthly_avg": 156311.15833333333,
+    "log10_monthly_avg": 5.194,
+    "total_views": 18757339,
+    "months_sampled": 120,
+    "article_size_bytes": 199218
+  },
+  "Togo": {
+    "label": "Togo",
+    "article": "Togo",
+    "monthly_avg": 55887.933333333334,
+    "log10_monthly_avg": 4.7473,
+    "total_views": 6706552,
+    "months_sampled": 120,
+    "article_size_bytes": 0
+  },
+  "Tunisia": {
+    "label": "Tunisia",
+    "article": "Tunisia",
+    "monthly_avg": 138678.30833333332,
+    "log10_monthly_avg": 5.142,
+    "total_views": 16641397,
+    "months_sampled": 120,
+    "article_size_bytes": 169004
+  },
+  "Uganda": {
+    "label": "Uganda",
+    "article": "Uganda",
+    "monthly_avg": 122350.59166666666,
+    "log10_monthly_avg": 5.0876,
+    "total_views": 14682071,
+    "months_sampled": 120,
+    "article_size_bytes": 212135
+  },
+  "Zambia": {
+    "label": "Zambia",
+    "article": "Zambia",
+    "monthly_avg": 85609.46666666666,
+    "log10_monthly_avg": 4.9325,
+    "total_views": 10273136,
+    "months_sampled": 120,
+    "article_size_bytes": 142456
+  },
+  "Zimbabwe": {
+    "label": "Zimbabwe",
+    "article": "Zimbabwe",
+    "monthly_avg": 151074.575,
+    "log10_monthly_avg": 5.1792,
+    "total_views": 18128949,
+    "months_sampled": 120,
+    "article_size_bytes": 209145
+  },
+  "Afghanistan": {
+    "label": "Afghanistan",
+    "article": "Afghanistan",
+    "monthly_avg": 329097.875,
+    "log10_monthly_avg": 5.5173,
+    "total_views": 39491745,
+    "months_sampled": 120,
+    "article_size_bytes": 335422
+  },
+  "Bangladesh": {
+    "label": "Bangladesh",
+    "article": "Bangladesh",
+    "monthly_avg": 343181.89166666666,
+    "log10_monthly_avg": 5.5355,
+    "total_views": 41181827,
+    "months_sampled": 120,
+    "article_size_bytes": 0
+  },
+  "Bhutan": {
+    "label": "Bhutan",
+    "article": "Bhutan",
+    "monthly_avg": 168297.24166666667,
+    "log10_monthly_avg": 5.2261,
+    "total_views": 20195669,
+    "months_sampled": 120,
+    "article_size_bytes": 212536
+  },
+  "Cambodia": {
+    "label": "Cambodia",
+    "article": "Cambodia",
+    "monthly_avg": 182776.38333333333,
+    "log10_monthly_avg": 5.2619,
+    "total_views": 21933166,
+    "months_sampled": 120,
+    "article_size_bytes": 198897
+  },
+  "China": {
+    "label": "China",
+    "article": "China",
+    "monthly_avg": 591656.425,
+    "log10_monthly_avg": 5.7721,
+    "total_views": 70998771,
+    "months_sampled": 120,
+    "article_size_bytes": 200403
+  },
+  "India": {
+    "label": "India",
+    "article": "India",
+    "monthly_avg": 1011210.7166666667,
+    "log10_monthly_avg": 6.0048,
+    "total_views": 121345286,
+    "months_sampled": 120,
+    "article_size_bytes": 308948
+  },
+  "Indonesia": {
+    "label": "Indonesia",
+    "article": "Indonesia",
+    "monthly_avg": 353372.55833333335,
+    "log10_monthly_avg": 5.5482,
+    "total_views": 42404707,
+    "months_sampled": 120,
+    "article_size_bytes": 229483
+  },
+  "Iran": {
+    "label": "Iran",
+    "article": "Iran",
+    "monthly_avg": 368629.55833333335,
+    "log10_monthly_avg": 5.5666,
+    "total_views": 44235547,
+    "months_sampled": 120,
+    "article_size_bytes": 384710
+  },
+  "Iraq": {
+    "label": "Iraq",
+    "article": "Iraq",
+    "monthly_avg": 168137.325,
+    "log10_monthly_avg": 5.2257,
+    "total_views": 20176479,
+    "months_sampled": 120,
+    "article_size_bytes": 223534
+  },
+  "Jordan": {
+    "label": "Jordan",
+    "article": "Jordan",
+    "monthly_avg": 184026.8,
+    "log10_monthly_avg": 5.2649,
+    "total_views": 22083216,
+    "months_sampled": 120,
+    "article_size_bytes": 229379
+  },
+  "Kazakhstan": {
+    "label": "Kazakhstan",
+    "article": "Kazakhstan",
+    "monthly_avg": 262175.14166666666,
+    "log10_monthly_avg": 5.4186,
+    "total_views": 31461017,
+    "months_sampled": 120,
+    "article_size_bytes": 261169
+  },
+  "Kyrgyzstan": {
+    "label": "Kyrgyzstan",
+    "article": "Kyrgyzstan",
+    "monthly_avg": 145162.74166666667,
+    "log10_monthly_avg": 5.1619,
+    "total_views": 17419529,
+    "months_sampled": 120,
+    "article_size_bytes": 144518
+  },
+  "Laos": {
+    "label": "Laos",
+    "article": "Laos",
+    "monthly_avg": 127785.725,
+    "log10_monthly_avg": 5.1065,
+    "total_views": 15334287,
+    "months_sampled": 120,
+    "article_size_bytes": 118810
+  },
+  "Lebanon": {
+    "label": "Lebanon",
+    "article": "Lebanon",
+    "monthly_avg": 240310.94166666668,
+    "log10_monthly_avg": 5.3808,
+    "total_views": 28837313,
+    "months_sampled": 120,
+    "article_size_bytes": 276818
+  },
+  "Malaysia": {
+    "label": "Malaysia",
+    "article": "Malaysia",
+    "monthly_avg": 286029.55833333335,
+    "log10_monthly_avg": 5.4564,
+    "total_views": 34323547,
+    "months_sampled": 120,
+    "article_size_bytes": 234805
+  },
+  "Maldives": {
+    "label": "Maldives",
+    "article": "Maldives",
+    "monthly_avg": 265001.15,
+    "log10_monthly_avg": 5.4232,
+    "total_views": 31800138,
+    "months_sampled": 120,
+    "article_size_bytes": 189722
+  },
+  "Mongolia": {
+    "label": "Mongolia",
+    "article": "Mongolia",
+    "monthly_avg": 180281.24166666667,
+    "log10_monthly_avg": 5.256,
+    "total_views": 21633749,
+    "months_sampled": 120,
+    "article_size_bytes": 154557
+  },
+  "Myanmar": {
+    "label": "Myanmar",
+    "article": "Myanmar",
+    "monthly_avg": 284707.30833333335,
+    "log10_monthly_avg": 5.4544,
+    "total_views": 34164877,
+    "months_sampled": 120,
+    "article_size_bytes": 261090
+  },
+  "Nepal": {
+    "label": "Nepal",
+    "article": "Nepal",
+    "monthly_avg": 224311.95833333334,
+    "log10_monthly_avg": 5.3509,
+    "total_views": 26917435,
+    "months_sampled": 120,
+    "article_size_bytes": 279231
+  },
+  "North Korea": {
+    "label": "North Korea",
+    "article": "North_Korea",
+    "monthly_avg": 322301.85833333334,
+    "log10_monthly_avg": 5.5083,
+    "total_views": 38676223,
+    "months_sampled": 120,
+    "article_size_bytes": 241658
+  },
+  "Pakistan": {
+    "label": "Pakistan",
+    "article": "Pakistan",
+    "monthly_avg": 445148.85833333334,
+    "log10_monthly_avg": 5.6485,
+    "total_views": 53417863,
+    "months_sampled": 120,
+    "article_size_bytes": 369749
+  },
+  "Palestine": {
+    "label": "Palestine",
+    "article": "Palestine",
+    "monthly_avg": 62780.791666666664,
+    "log10_monthly_avg": 4.7978,
+    "total_views": 7533695,
+    "months_sampled": 120,
+    "article_size_bytes": 262787
+  },
+  "Philippines": {
+    "label": "Philippines",
+    "article": "Philippines",
+    "monthly_avg": 401095.48333333334,
+    "log10_monthly_avg": 5.6032,
+    "total_views": 48131458,
+    "months_sampled": 120,
+    "article_size_bytes": 493968
+  },
+  "Sri Lanka": {
+    "label": "Sri Lanka",
+    "article": "Sri_Lanka",
+    "monthly_avg": 295003.7083333333,
+    "log10_monthly_avg": 5.4698,
+    "total_views": 35400445,
+    "months_sampled": 120,
+    "article_size_bytes": 260824
+  },
+  "Syria": {
+    "label": "Syria",
+    "article": "Syria",
+    "monthly_avg": 257444.35,
+    "log10_monthly_avg": 5.4107,
+    "total_views": 30893322,
+    "months_sampled": 120,
+    "article_size_bytes": 260974
+  },
+  "Tajikistan": {
+    "label": "Tajikistan",
+    "article": "Tajikistan",
+    "monthly_avg": 108759.26666666666,
+    "log10_monthly_avg": 5.0365,
+    "total_views": 13051112,
+    "months_sampled": 120,
+    "article_size_bytes": 157658
+  },
+  "Thailand": {
+    "label": "Thailand",
+    "article": "Thailand",
+    "monthly_avg": 272453.88333333336,
+    "log10_monthly_avg": 5.4353,
+    "total_views": 32694466,
+    "months_sampled": 120,
+    "article_size_bytes": 299695
+  },
+  "Timor-Leste": {
+    "label": "Timor-Leste",
+    "article": "Timor-Leste",
+    "monthly_avg": 6649.758333333333,
+    "log10_monthly_avg": 3.8228,
+    "total_views": 797971,
+    "months_sampled": 120,
+    "article_size_bytes": 163773
+  },
+  "Turkmenistan": {
+    "label": "Turkmenistan",
+    "article": "Turkmenistan",
+    "monthly_avg": 125518.58333333333,
+    "log10_monthly_avg": 5.0987,
+    "total_views": 15062230,
+    "months_sampled": 120,
+    "article_size_bytes": 208191
+  },
+  "Uzbekistan": {
+    "label": "Uzbekistan",
+    "article": "Uzbekistan",
+    "monthly_avg": 160467.38333333333,
+    "log10_monthly_avg": 5.2054,
+    "total_views": 19256086,
+    "months_sampled": 120,
+    "article_size_bytes": 195393
+  },
+  "Vietnam": {
+    "label": "Vietnam",
+    "article": "Vietnam",
+    "monthly_avg": 280954.19166666665,
+    "log10_monthly_avg": 5.4486,
+    "total_views": 33714503,
+    "months_sampled": 120,
+    "article_size_bytes": 332363
+  },
+  "Yemen": {
+    "label": "Yemen",
+    "article": "Yemen",
+    "monthly_avg": 155320.18333333332,
+    "log10_monthly_avg": 5.1912,
+    "total_views": 18638422,
+    "months_sampled": 120,
+    "article_size_bytes": 229315
+  },
+  "Fiji": {
+    "label": "Fiji",
+    "article": "Fiji",
+    "monthly_avg": 148402.01666666666,
+    "log10_monthly_avg": 5.1714,
+    "total_views": 17808242,
+    "months_sampled": 120,
+    "article_size_bytes": 172863
+  },
+  "Papua New Guinea": {
+    "label": "Papua New Guinea",
+    "article": "Papua_New_Guinea",
+    "monthly_avg": 138818.75,
+    "log10_monthly_avg": 5.1424,
+    "total_views": 16658250,
+    "months_sampled": 120,
+    "article_size_bytes": 177386
+  },
+  "Solomon Islands": {
+    "label": "Solomon Islands",
+    "article": "Solomon_Islands",
+    "monthly_avg": 66586.99166666667,
+    "log10_monthly_avg": 4.8234,
+    "total_views": 7990439,
+    "months_sampled": 120,
+    "article_size_bytes": 178660
+  },
+  "Vanuatu": {
+    "label": "Vanuatu",
+    "article": "Vanuatu",
+    "monthly_avg": 83759.54166666667,
+    "log10_monthly_avg": 4.923,
+    "total_views": 10051145,
+    "months_sampled": 120,
+    "article_size_bytes": 169507
+  },
+  "Samoa": {
+    "label": "Samoa",
+    "article": "Samoa",
+    "monthly_avg": 99050.925,
+    "log10_monthly_avg": 4.9959,
+    "total_views": 11886111,
+    "months_sampled": 120,
+    "article_size_bytes": 123777
+  },
+  "Tonga": {
+    "label": "Tonga",
+    "article": "Tonga",
+    "monthly_avg": 93857.25,
+    "log10_monthly_avg": 4.9725,
+    "total_views": 11262870,
+    "months_sampled": 120,
+    "article_size_bytes": 105271
+  },
+  "Kiribati": {
+    "label": "Kiribati",
+    "article": "Kiribati",
+    "monthly_avg": 90023.575,
+    "log10_monthly_avg": 4.9544,
+    "total_views": 10802829,
+    "months_sampled": 120,
+    "article_size_bytes": 151251
+  },
+  "Marshall Islands": {
+    "label": "Marshall Islands",
+    "article": "Marshall_Islands",
+    "monthly_avg": 73727.70833333333,
+    "log10_monthly_avg": 4.8676,
+    "total_views": 8847325,
+    "months_sampled": 120,
+    "article_size_bytes": 138827
+  },
+  "Micronesia": {
+    "label": "Micronesia",
+    "article": "Micronesia",
+    "monthly_avg": 52220.28333333333,
+    "log10_monthly_avg": 4.7178,
+    "total_views": 6266434,
+    "months_sampled": 120,
+    "article_size_bytes": 77217
+  },
+  "Nauru": {
+    "label": "Nauru",
+    "article": "Nauru",
+    "monthly_avg": 80044.625,
+    "log10_monthly_avg": 4.9033,
+    "total_views": 9605355,
+    "months_sampled": 120,
+    "article_size_bytes": 123008
+  },
+  "Palau": {
+    "label": "Palau",
+    "article": "Palau",
+    "monthly_avg": 80049.78333333334,
+    "log10_monthly_avg": 4.9034,
+    "total_views": 9605974,
+    "months_sampled": 120,
+    "article_size_bytes": 102013
+  },
+  "Tuvalu": {
+    "label": "Tuvalu",
+    "article": "Tuvalu",
+    "monthly_avg": 70662.25833333333,
+    "log10_monthly_avg": 4.8492,
+    "total_views": 8479471,
+    "months_sampled": 120,
+    "article_size_bytes": 264685
+  }
+}

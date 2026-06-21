@@ -1,0 +1,12 @@
+# Python
+__pycache__/
+*.pyc
+*.egg-info/
+.venv/
+
+# Model files (large binary outputs — regenerate with scripts/run_eval.py)
+*.pt
+*.safetensors
+
+# OS
+.DS_Store

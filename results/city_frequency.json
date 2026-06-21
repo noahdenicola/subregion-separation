@@ -1,0 +1,5959 @@
+{
+  "global_north": {
+    "United States": {
+      "New York City": {
+        "label": "New York City",
+        "article": "New_York_City",
+        "monthly_avg": 540914.4166666666,
+        "log10_monthly_avg": 5.7331,
+        "total_views": 64909730,
+        "months_sampled": 120,
+        "article_size_bytes": 392392
+      },
+      "Los Angeles": {
+        "label": "Los Angeles",
+        "article": "Los_Angeles",
+        "monthly_avg": 317491.18333333335,
+        "log10_monthly_avg": 5.5017,
+        "total_views": 38098942,
+        "months_sampled": 120,
+        "article_size_bytes": 256744
+      },
+      "Chicago": {
+        "label": "Chicago",
+        "article": "Chicago",
+        "monthly_avg": 233130.55833333332,
+        "log10_monthly_avg": 5.3676,
+        "total_views": 27975667,
+        "months_sampled": 120,
+        "article_size_bytes": 284514
+      },
+      "Houston": {
+        "label": "Houston",
+        "article": "Houston",
+        "monthly_avg": 120051.38333333333,
+        "log10_monthly_avg": 5.0794,
+        "total_views": 14406166,
+        "months_sampled": 120,
+        "article_size_bytes": 256462
+      },
+      "Washington DC": {
+        "label": "Washington DC",
+        "article": "Washington,_D.C.",
+        "monthly_avg": 297253.0333333333,
+        "log10_monthly_avg": 5.4731,
+        "total_views": 35670364,
+        "months_sampled": 120,
+        "article_size_bytes": 287705
+      },
+      "San Francisco": {
+        "label": "San Francisco",
+        "article": "San_Francisco",
+        "monthly_avg": 191988.61666666667,
+        "log10_monthly_avg": 5.2833,
+        "total_views": 23038634,
+        "months_sampled": 120,
+        "article_size_bytes": 276846
+      },
+      "Boston": {
+        "label": "Boston",
+        "article": "Boston",
+        "monthly_avg": 153094.05,
+        "log10_monthly_avg": 5.185,
+        "total_views": 18371286,
+        "months_sampled": 120,
+        "article_size_bytes": 239471
+      },
+      "Miami": {
+        "label": "Miami",
+        "article": "Miami",
+        "monthly_avg": 112619.59166666666,
+        "log10_monthly_avg": 5.0516,
+        "total_views": 13514351,
+        "months_sampled": 120,
+        "article_size_bytes": 224742
+      },
+      "Seattle": {
+        "label": "Seattle",
+        "article": "Seattle",
+        "monthly_avg": 150990.10833333334,
+        "log10_monthly_avg": 5.1789,
+        "total_views": 18118813,
+        "months_sampled": 120,
+        "article_size_bytes": 284924
+      },
+      "Las Vegas": {
+        "label": "Las Vegas",
+        "article": "Las_Vegas",
+        "monthly_avg": 136256.95833333334,
+        "log10_monthly_avg": 5.1344,
+        "total_views": 16350835,
+        "months_sampled": 120,
+        "article_size_bytes": 142508
+      },
+      "New York": {
+        "log10_monthly_avg": 5.7331,
+        "monthly_avg_raw": 540914.4,
+        "months_fetched": 120,
+        "article_size_bytes": 392392
+      }
+    },
+    "United Kingdom": {
+      "London": {
+        "label": "London",
+        "article": "London",
+        "monthly_avg": 379502.0833333333,
+        "log10_monthly_avg": 5.5792,
+        "total_views": 45540250,
+        "months_sampled": 120,
+        "article_size_bytes": 209854
+      },
+      "Birmingham": {
+        "label": "Birmingham",
+        "article": "Birmingham",
+        "monthly_avg": 108286.9,
+        "log10_monthly_avg": 5.0346,
+        "total_views": 12994428,
+        "months_sampled": 120,
+        "article_size_bytes": 257053
+      },
+      "Manchester": {
+        "label": "Manchester",
+        "article": "Manchester",
+        "monthly_avg": 105290.75,
+        "log10_monthly_avg": 5.0224,
+        "total_views": 12634890,
+        "months_sampled": 120,
+        "article_size_bytes": 227917
+      },
+      "Glasgow": {
+        "label": "Glasgow",
+        "article": "Glasgow",
+        "monthly_avg": 86596.38333333333,
+        "log10_monthly_avg": 4.9375,
+        "total_views": 10391566,
+        "months_sampled": 120,
+        "article_size_bytes": 240371
+      },
+      "Leeds": {
+        "label": "Leeds",
+        "article": "Leeds",
+        "monthly_avg": 54430.475,
+        "log10_monthly_avg": 4.7358,
+        "total_views": 6531657,
+        "months_sampled": 120,
+        "article_size_bytes": 202913
+      },
+      "Liverpool": {
+        "label": "Liverpool",
+        "article": "Liverpool",
+        "monthly_avg": 96683.99166666667,
+        "log10_monthly_avg": 4.9854,
+        "total_views": 11602079,
+        "months_sampled": 120,
+        "article_size_bytes": 368442
+      },
+      "Edinburgh": {
+        "label": "Edinburgh",
+        "article": "Edinburgh",
+        "monthly_avg": 104642.20833333333,
+        "log10_monthly_avg": 5.0197,
+        "total_views": 12557065,
+        "months_sampled": 120,
+        "article_size_bytes": 218629
+      },
+      "Sheffield": {
+        "label": "Sheffield",
+        "article": "Sheffield",
+        "monthly_avg": 48526.941666666666,
+        "log10_monthly_avg": 4.686,
+        "total_views": 5823233,
+        "months_sampled": 120,
+        "article_size_bytes": 247901
+      },
+      "Bristol": {
+        "label": "Bristol",
+        "article": "Bristol",
+        "monthly_avg": 71752.35833333334,
+        "log10_monthly_avg": 4.8558,
+        "total_views": 8610283,
+        "months_sampled": 120,
+        "article_size_bytes": 197906
+      },
+      "Cardiff": {
+        "label": "Cardiff",
+        "article": "Cardiff",
+        "monthly_avg": 52541.25833333333,
+        "log10_monthly_avg": 4.7205,
+        "total_views": 6304951,
+        "months_sampled": 120,
+        "article_size_bytes": 211173
+      }
+    },
+    "Canada": {
+      "Toronto": {
+        "label": "Toronto",
+        "article": "Toronto",
+        "monthly_avg": 183132.18333333332,
+        "log10_monthly_avg": 5.2628,
+        "total_views": 21975862,
+        "months_sampled": 120,
+        "article_size_bytes": 278447
+      },
+      "Montreal": {
+        "label": "Montreal",
+        "article": "Montreal",
+        "monthly_avg": 128439.21666666666,
+        "log10_monthly_avg": 5.1087,
+        "total_views": 15412706,
+        "months_sampled": 120,
+        "article_size_bytes": 213851
+      },
+      "Vancouver": {
+        "label": "Vancouver",
+        "article": "Vancouver",
+        "monthly_avg": 138600.53333333333,
+        "log10_monthly_avg": 5.1418,
+        "total_views": 16632064,
+        "months_sampled": 120,
+        "article_size_bytes": 215068
+      },
+      "Calgary": {
+        "label": "Calgary",
+        "article": "Calgary",
+        "monthly_avg": 81272.275,
+        "log10_monthly_avg": 4.9099,
+        "total_views": 9752673,
+        "months_sampled": 120,
+        "article_size_bytes": 227661
+      },
+      "Edmonton": {
+        "label": "Edmonton",
+        "article": "Edmonton",
+        "monthly_avg": 63531.458333333336,
+        "log10_monthly_avg": 4.803,
+        "total_views": 7623775,
+        "months_sampled": 120,
+        "article_size_bytes": 243623
+      },
+      "Ottawa": {
+        "label": "Ottawa",
+        "article": "Ottawa",
+        "monthly_avg": 85355.14166666666,
+        "log10_monthly_avg": 4.9312,
+        "total_views": 10242617,
+        "months_sampled": 120,
+        "article_size_bytes": 242757
+      },
+      "Winnipeg": {
+        "label": "Winnipeg",
+        "article": "Winnipeg",
+        "monthly_avg": 58393.941666666666,
+        "log10_monthly_avg": 4.7664,
+        "total_views": 7007273,
+        "months_sampled": 120,
+        "article_size_bytes": 154924
+      },
+      "Quebec City": {
+        "label": "Quebec City",
+        "article": "Quebec_City",
+        "monthly_avg": 50304.63333333333,
+        "log10_monthly_avg": 4.7016,
+        "total_views": 6036556,
+        "months_sampled": 120,
+        "article_size_bytes": 132343
+      },
+      "Hamilton": {
+        "label": "Hamilton",
+        "article": "Hamilton,_Ontario",
+        "monthly_avg": 31845.05,
+        "log10_monthly_avg": 4.503,
+        "total_views": 3821406,
+        "months_sampled": 120,
+        "article_size_bytes": 126225
+      },
+      "Halifax": {
+        "label": "Halifax",
+        "article": "Halifax,_Nova_Scotia",
+        "monthly_avg": 54383.583333333336,
+        "log10_monthly_avg": 4.7355,
+        "total_views": 6526030,
+        "months_sampled": 120,
+        "article_size_bytes": 97672
+      }
+    },
+    "Russia": {
+      "Moscow": {
+        "label": "Moscow",
+        "article": "Moscow",
+        "monthly_avg": 129920.725,
+        "log10_monthly_avg": 5.1137,
+        "total_views": 15590487,
+        "months_sampled": 120,
+        "article_size_bytes": 248400
+      },
+      "Saint Petersburg": {
+        "label": "Saint Petersburg",
+        "article": "Saint_Petersburg",
+        "monthly_avg": 136410.575,
+        "log10_monthly_avg": 5.1348,
+        "total_views": 16369269,
+        "months_sampled": 120,
+        "article_size_bytes": 220302
+      },
+      "Novosibirsk": {
+        "label": "Novosibirsk",
+        "article": "Novosibirsk",
+        "monthly_avg": 33585.083333333336,
+        "log10_monthly_avg": 4.5261,
+        "total_views": 4030210,
+        "months_sampled": 120,
+        "article_size_bytes": 73367
+      },
+      "Yekaterinburg": {
+        "label": "Yekaterinburg",
+        "article": "Yekaterinburg",
+        "monthly_avg": 39719.208333333336,
+        "log10_monthly_avg": 4.599,
+        "total_views": 4766305,
+        "months_sampled": 120,
+        "article_size_bytes": 164544
+      },
+      "Kazan": {
+        "label": "Kazan",
+        "article": "Kazan",
+        "monthly_avg": 35721.63333333333,
+        "log10_monthly_avg": 4.5529,
+        "total_views": 4286596,
+        "months_sampled": 120,
+        "article_size_bytes": 91270
+      },
+      "Sochi": {
+        "label": "Sochi",
+        "article": "Sochi",
+        "monthly_avg": 25545.991666666665,
+        "log10_monthly_avg": 4.4073,
+        "total_views": 3065519,
+        "months_sampled": 120,
+        "article_size_bytes": 85097
+      },
+      "Vladivostok": {
+        "label": "Vladivostok",
+        "article": "Vladivostok",
+        "monthly_avg": 50920.675,
+        "log10_monthly_avg": 4.7069,
+        "total_views": 6110481,
+        "months_sampled": 120,
+        "article_size_bytes": 119546
+      },
+      "Volgograd": {
+        "label": "Volgograd",
+        "article": "Volgograd",
+        "monthly_avg": 44839.916666666664,
+        "log10_monthly_avg": 4.6517,
+        "total_views": 5380790,
+        "months_sampled": 120,
+        "article_size_bytes": 75451
+      },
+      "Nizhny Novgorod": {
+        "label": "Nizhny Novgorod",
+        "article": "Nizhny_Novgorod",
+        "monthly_avg": 25605.616666666665,
+        "log10_monthly_avg": 4.4083,
+        "total_views": 3072674,
+        "months_sampled": 120,
+        "article_size_bytes": 96458
+      },
+      "Chelyabinsk": {
+        "label": "Chelyabinsk",
+        "article": "Chelyabinsk",
+        "monthly_avg": 14613.991666666667,
+        "log10_monthly_avg": 4.1648,
+        "total_views": 1753679,
+        "months_sampled": 120,
+        "article_size_bytes": 66949
+      }
+    },
+    "Australia": {
+      "Sydney": {
+        "label": "Sydney",
+        "article": "Sydney",
+        "monthly_avg": 121290.51666666666,
+        "log10_monthly_avg": 5.0838,
+        "total_views": 14554862,
+        "months_sampled": 120,
+        "article_size_bytes": 301978
+      },
+      "Melbourne": {
+        "label": "Melbourne",
+        "article": "Melbourne",
+        "monthly_avg": 116608.66666666667,
+        "log10_monthly_avg": 5.0667,
+        "total_views": 13993040,
+        "months_sampled": 120,
+        "article_size_bytes": 226963
+      },
+      "Brisbane": {
+        "label": "Brisbane",
+        "article": "Brisbane",
+        "monthly_avg": 69313.225,
+        "log10_monthly_avg": 4.8408,
+        "total_views": 8317587,
+        "months_sampled": 120,
+        "article_size_bytes": 173493
+      },
+      "Perth": {
+        "label": "Perth",
+        "article": "Perth,_Western_Australia",
+        "monthly_avg": 5659.6,
+        "log10_monthly_avg": 3.7528,
+        "total_views": 679152,
+        "months_sampled": 120,
+        "article_size_bytes": 100
+      },
+      "Adelaide": {
+        "label": "Adelaide",
+        "article": "Adelaide",
+        "monthly_avg": 57367.3,
+        "log10_monthly_avg": 4.7587,
+        "total_views": 6884076,
+        "months_sampled": 120,
+        "article_size_bytes": 190405
+      },
+      "Canberra": {
+        "label": "Canberra",
+        "article": "Canberra",
+        "monthly_avg": 74851.49166666667,
+        "log10_monthly_avg": 4.8742,
+        "total_views": 8982179,
+        "months_sampled": 120,
+        "article_size_bytes": 237167
+      },
+      "Gold Coast": {
+        "label": "Gold Coast",
+        "article": "Gold_Coast,_Queensland",
+        "monthly_avg": 38197.933333333334,
+        "log10_monthly_avg": 4.582,
+        "total_views": 4583752,
+        "months_sampled": 120,
+        "article_size_bytes": 113636
+      },
+      "Hobart": {
+        "label": "Hobart",
+        "article": "Hobart",
+        "monthly_avg": 27439.3,
+        "log10_monthly_avg": 4.4384,
+        "total_views": 3292716,
+        "months_sampled": 120,
+        "article_size_bytes": 155064
+      },
+      "Darwin": {
+        "label": "Darwin",
+        "article": "Darwin,_Northern_Territory",
+        "monthly_avg": 35124.583333333336,
+        "log10_monthly_avg": 4.5456,
+        "total_views": 4214950,
+        "months_sampled": 120,
+        "article_size_bytes": 130417
+      },
+      "Newcastle": {
+        "label": "Newcastle",
+        "article": "Newcastle,_New_South_Wales",
+        "monthly_avg": 17742.058333333334,
+        "log10_monthly_avg": 4.249,
+        "total_views": 2129047,
+        "months_sampled": 120,
+        "article_size_bytes": 127423
+      }
+    },
+    "Japan": {
+      "Tokyo": {
+        "label": "Tokyo",
+        "article": "Tokyo",
+        "monthly_avg": 189022.45,
+        "log10_monthly_avg": 5.2765,
+        "total_views": 22682694,
+        "months_sampled": 120,
+        "article_size_bytes": 222839
+      },
+      "Osaka": {
+        "label": "Osaka",
+        "article": "Osaka",
+        "monthly_avg": 55526.166666666664,
+        "log10_monthly_avg": 4.7445,
+        "total_views": 6663140,
+        "months_sampled": 120,
+        "article_size_bytes": 123321
+      },
+      "Kyoto": {
+        "label": "Kyoto",
+        "article": "Kyoto",
+        "monthly_avg": 64421.316666666666,
+        "log10_monthly_avg": 4.809,
+        "total_views": 7730558,
+        "months_sampled": 120,
+        "article_size_bytes": 76491
+      },
+      "Yokohama": {
+        "label": "Yokohama",
+        "article": "Yokohama",
+        "monthly_avg": 32829.95,
+        "log10_monthly_avg": 4.5163,
+        "total_views": 3939594,
+        "months_sampled": 120,
+        "article_size_bytes": 63956
+      },
+      "Nagoya": {
+        "label": "Nagoya",
+        "article": "Nagoya",
+        "monthly_avg": 27509.216666666667,
+        "log10_monthly_avg": 4.4395,
+        "total_views": 3301106,
+        "months_sampled": 120,
+        "article_size_bytes": 96780
+      },
+      "Sapporo": {
+        "label": "Sapporo",
+        "article": "Sapporo",
+        "monthly_avg": 30697.6,
+        "log10_monthly_avg": 4.4871,
+        "total_views": 3683712,
+        "months_sampled": 120,
+        "article_size_bytes": 64506
+      },
+      "Fukuoka": {
+        "label": "Fukuoka",
+        "article": "Fukuoka",
+        "monthly_avg": 21864.883333333335,
+        "log10_monthly_avg": 4.3397,
+        "total_views": 2623786,
+        "months_sampled": 120,
+        "article_size_bytes": 78196
+      },
+      "Kobe": {
+        "label": "Kobe",
+        "article": "Kobe",
+        "monthly_avg": 24831.208333333332,
+        "log10_monthly_avg": 4.395,
+        "total_views": 2979745,
+        "months_sampled": 120,
+        "article_size_bytes": 66080
+      },
+      "Hiroshima": {
+        "label": "Hiroshima",
+        "article": "Hiroshima",
+        "monthly_avg": 65015.025,
+        "log10_monthly_avg": 4.813,
+        "total_views": 7801803,
+        "months_sampled": 120,
+        "article_size_bytes": 64099
+      },
+      "Nara": {
+        "label": "Nara",
+        "article": "Nara,_Japan",
+        "monthly_avg": 132.66666666666666,
+        "log10_monthly_avg": 2.1228,
+        "total_views": 15920,
+        "months_sampled": 120,
+        "article_size_bytes": 58
+      }
+    },
+    "Singapore": {
+      "Singapore": {
+        "label": "Singapore",
+        "article": "Singapore",
+        "monthly_avg": 501652.64166666666,
+        "log10_monthly_avg": 5.7004,
+        "total_views": 60198317,
+        "months_sampled": 120,
+        "article_size_bytes": 336953
+      },
+      "Jurong": {
+        "label": "Jurong",
+        "article": "Jurong_East",
+        "monthly_avg": 1577.5,
+        "log10_monthly_avg": 3.198,
+        "total_views": 189300,
+        "months_sampled": 120,
+        "article_size_bytes": 38506
+      },
+      "Tampines": {
+        "label": "Tampines",
+        "article": "Tampines",
+        "monthly_avg": 3062.6833333333334,
+        "log10_monthly_avg": 3.4861,
+        "total_views": 367522,
+        "months_sampled": 120,
+        "article_size_bytes": 93817
+      },
+      "Woodlands": {
+        "label": "Woodlands",
+        "article": "Woodlands,_Singapore",
+        "monthly_avg": 2755.4333333333334,
+        "log10_monthly_avg": 3.4402,
+        "total_views": 330652,
+        "months_sampled": 120,
+        "article_size_bytes": 29061
+      },
+      "Orchard Road": {
+        "label": "Orchard Road",
+        "article": "Orchard_Road",
+        "monthly_avg": 4089.175,
+        "log10_monthly_avg": 3.6116,
+        "total_views": 490701,
+        "months_sampled": 120,
+        "article_size_bytes": 23628
+      },
+      "Marina Bay": {
+        "label": "Marina Bay",
+        "article": "Marina_Bay,_Singapore",
+        "monthly_avg": 4418.058333333333,
+        "log10_monthly_avg": 3.6452,
+        "total_views": 530167,
+        "months_sampled": 120,
+        "article_size_bytes": 0
+      },
+      "Chinatown": {
+        "label": "Chinatown",
+        "article": "Chinatown,_Singapore",
+        "monthly_avg": 2766.0,
+        "log10_monthly_avg": 3.4419,
+        "total_views": 331920,
+        "months_sampled": 120,
+        "article_size_bytes": 36742
+      },
+      "Little India": {
+        "label": "Little India",
+        "article": "Little_India,_Singapore",
+        "monthly_avg": 3829.3416666666667,
+        "log10_monthly_avg": 3.5831,
+        "total_views": 459521,
+        "months_sampled": 120,
+        "article_size_bytes": 22016
+      },
+      "Sentosa": {
+        "label": "Sentosa",
+        "article": "Sentosa",
+        "monthly_avg": 11111.658333333333,
+        "log10_monthly_avg": 4.0458,
+        "total_views": 1333399,
+        "months_sampled": 120,
+        "article_size_bytes": 84507
+      },
+      "Bugis": {
+        "label": "Bugis",
+        "article": "Bugis,_Singapore",
+        "monthly_avg": 2127.5583333333334,
+        "log10_monthly_avg": 3.3279,
+        "total_views": 255307,
+        "months_sampled": 120,
+        "article_size_bytes": 59
+      }
+    },
+    "Germany": {
+      "Berlin": {
+        "label": "Berlin",
+        "article": "Berlin",
+        "monthly_avg": 141307.81666666668,
+        "log10_monthly_avg": 5.1502,
+        "total_views": 16956938,
+        "months_sampled": 120,
+        "article_size_bytes": 228818
+      },
+      "Hamburg": {
+        "label": "Hamburg",
+        "article": "Hamburg",
+        "monthly_avg": 79924.59166666666,
+        "log10_monthly_avg": 4.9027,
+        "total_views": 9590951,
+        "months_sampled": 120,
+        "article_size_bytes": 163455
+      },
+      "Munich": {
+        "label": "Munich",
+        "article": "Munich",
+        "monthly_avg": 96927.89166666666,
+        "log10_monthly_avg": 4.9864,
+        "total_views": 11631347,
+        "months_sampled": 120,
+        "article_size_bytes": 192071
+      },
+      "Cologne": {
+        "label": "Cologne",
+        "article": "Cologne",
+        "monthly_avg": 76306.94166666667,
+        "log10_monthly_avg": 4.8826,
+        "total_views": 9156833,
+        "months_sampled": 120,
+        "article_size_bytes": 137694
+      },
+      "Frankfurt": {
+        "label": "Frankfurt",
+        "article": "Frankfurt",
+        "monthly_avg": 74164.34166666666,
+        "log10_monthly_avg": 4.8702,
+        "total_views": 8899721,
+        "months_sampled": 120,
+        "article_size_bytes": 239322
+      },
+      "Stuttgart": {
+        "label": "Stuttgart",
+        "article": "Stuttgart",
+        "monthly_avg": 48410.71666666667,
+        "log10_monthly_avg": 4.6849,
+        "total_views": 5809286,
+        "months_sampled": 120,
+        "article_size_bytes": 196753
+      },
+      "Dusseldorf": {
+        "label": "Dusseldorf",
+        "article": "D%C3%BCsseldorf",
+        "monthly_avg": 42870.825,
+        "log10_monthly_avg": 4.6322,
+        "total_views": 5144499,
+        "months_sampled": 120,
+        "article_size_bytes": 0
+      },
+      "Leipzig": {
+        "label": "Leipzig",
+        "article": "Leipzig",
+        "monthly_avg": 43270.45,
+        "log10_monthly_avg": 4.6362,
+        "total_views": 5192454,
+        "months_sampled": 120,
+        "article_size_bytes": 170390
+      },
+      "Dortmund": {
+        "label": "Dortmund",
+        "article": "Dortmund",
+        "monthly_avg": 27294.575,
+        "log10_monthly_avg": 4.4361,
+        "total_views": 3275349,
+        "months_sampled": 120,
+        "article_size_bytes": 131323
+      },
+      "Dresden": {
+        "label": "Dresden",
+        "article": "Dresden",
+        "monthly_avg": 46583.816666666666,
+        "log10_monthly_avg": 4.6682,
+        "total_views": 5590058,
+        "months_sampled": 120,
+        "article_size_bytes": 137893
+      },
+      "Nuremberg": {
+        "label": "Nuremberg",
+        "article": "Nuremberg",
+        "monthly_avg": 48408.691666666666,
+        "log10_monthly_avg": 4.6849,
+        "total_views": 5809043,
+        "months_sampled": 120,
+        "article_size_bytes": 85314
+      }
+    },
+    "Ukraine": {
+      "Kyiv": {
+        "label": "Kyiv",
+        "article": "Kyiv",
+        "monthly_avg": 58973.058333333334,
+        "log10_monthly_avg": 4.7707,
+        "total_views": 7076767,
+        "months_sampled": 120,
+        "article_size_bytes": 172121
+      },
+      "Kharkiv": {
+        "label": "Kharkiv",
+        "article": "Kharkiv",
+        "monthly_avg": 33207.13333333333,
+        "log10_monthly_avg": 4.5212,
+        "total_views": 3984856,
+        "months_sampled": 120,
+        "article_size_bytes": 217050
+      },
+      "Odessa": {
+        "label": "Odessa",
+        "article": "Odessa",
+        "monthly_avg": 37426.75833333333,
+        "log10_monthly_avg": 4.5732,
+        "total_views": 4491211,
+        "months_sampled": 120,
+        "article_size_bytes": 116
+      },
+      "Lviv": {
+        "label": "Lviv",
+        "article": "Lviv",
+        "monthly_avg": 36985.875,
+        "log10_monthly_avg": 4.568,
+        "total_views": 4438305,
+        "months_sampled": 120,
+        "article_size_bytes": 207441
+      },
+      "Mariupol": {
+        "label": "Mariupol",
+        "article": "Mariupol",
+        "monthly_avg": 29093.375,
+        "log10_monthly_avg": 4.4638,
+        "total_views": 3491205,
+        "months_sampled": 120,
+        "article_size_bytes": 142235
+      },
+      "Zaporizhzhia": {
+        "label": "Zaporizhzhia",
+        "article": "Zaporizhzhia",
+        "monthly_avg": 11748.841666666667,
+        "log10_monthly_avg": 4.07,
+        "total_views": 1409861,
+        "months_sampled": 120,
+        "article_size_bytes": 74221
+      },
+      "Dnipro": {
+        "label": "Dnipro",
+        "article": "Dnipro",
+        "monthly_avg": 15097.108333333334,
+        "log10_monthly_avg": 4.1789,
+        "total_views": 1811653,
+        "months_sampled": 120,
+        "article_size_bytes": 225638
+      },
+      "Donetsk": {
+        "label": "Donetsk",
+        "article": "Donetsk",
+        "monthly_avg": 30900.491666666665,
+        "log10_monthly_avg": 4.49,
+        "total_views": 3708059,
+        "months_sampled": 120,
+        "article_size_bytes": 100304
+      },
+      "Kherson": {
+        "label": "Kherson",
+        "article": "Kherson",
+        "monthly_avg": 20174.608333333334,
+        "log10_monthly_avg": 4.3048,
+        "total_views": 2420953,
+        "months_sampled": 120,
+        "article_size_bytes": 83446
+      },
+      "Mykolaiv": {
+        "label": "Mykolaiv",
+        "article": "Mykolaiv",
+        "monthly_avg": 10458.358333333334,
+        "log10_monthly_avg": 4.0195,
+        "total_views": 1255003,
+        "months_sampled": 120,
+        "article_size_bytes": 83634
+      }
+    },
+    "Turkey": {
+      "Istanbul": {
+        "label": "Istanbul",
+        "article": "Istanbul",
+        "monthly_avg": 156535.78333333333,
+        "log10_monthly_avg": 5.1946,
+        "total_views": 18784294,
+        "months_sampled": 120,
+        "article_size_bytes": 253565
+      },
+      "Ankara": {
+        "label": "Ankara",
+        "article": "Ankara",
+        "monthly_avg": 45990.3,
+        "log10_monthly_avg": 4.6627,
+        "total_views": 5518836,
+        "months_sampled": 120,
+        "article_size_bytes": 129445
+      },
+      "Izmir": {
+        "label": "Izmir",
+        "article": "Izmir",
+        "monthly_avg": 3354.1583333333333,
+        "log10_monthly_avg": 3.5256,
+        "total_views": 402499,
+        "months_sampled": 120,
+        "article_size_bytes": 106
+      },
+      "Bursa": {
+        "label": "Bursa",
+        "article": "Bursa",
+        "monthly_avg": 17864.958333333332,
+        "log10_monthly_avg": 4.252,
+        "total_views": 2143795,
+        "months_sampled": 120,
+        "article_size_bytes": 62233
+      },
+      "Antalya": {
+        "label": "Antalya",
+        "article": "Antalya",
+        "monthly_avg": 25991.808333333334,
+        "log10_monthly_avg": 4.4148,
+        "total_views": 3119017,
+        "months_sampled": 120,
+        "article_size_bytes": 74435
+      },
+      "Adana": {
+        "label": "Adana",
+        "article": "Adana",
+        "monthly_avg": 12865.491666666667,
+        "log10_monthly_avg": 4.1094,
+        "total_views": 1543859,
+        "months_sampled": 120,
+        "article_size_bytes": 121907
+      },
+      "Konya": {
+        "label": "Konya",
+        "article": "Konya",
+        "monthly_avg": 13850.091666666667,
+        "log10_monthly_avg": 4.1415,
+        "total_views": 1662011,
+        "months_sampled": 120,
+        "article_size_bytes": 54682
+      },
+      "Gaziantep": {
+        "label": "Gaziantep",
+        "article": "Gaziantep",
+        "monthly_avg": 12191.6,
+        "log10_monthly_avg": 4.0861,
+        "total_views": 1462992,
+        "months_sampled": 120,
+        "article_size_bytes": 118058
+      },
+      "Mersin": {
+        "label": "Mersin",
+        "article": "Mersin",
+        "monthly_avg": 6180.65,
+        "log10_monthly_avg": 3.791,
+        "total_views": 741678,
+        "months_sampled": 120,
+        "article_size_bytes": 39828
+      },
+      "Diyarbakir": {
+        "label": "Diyarbakir",
+        "article": "Diyarbak%C4%B1r",
+        "monthly_avg": 9328.425,
+        "log10_monthly_avg": 3.9698,
+        "total_views": 1119411,
+        "months_sampled": 120,
+        "article_size_bytes": 84467
+      }
+    },
+    "France": {
+      "Paris": {
+        "label": "Paris",
+        "article": "Paris",
+        "monthly_avg": 215788.68333333332,
+        "log10_monthly_avg": 5.334,
+        "total_views": 25894642,
+        "months_sampled": 120,
+        "article_size_bytes": 231673
+      },
+      "Marseille": {
+        "label": "Marseille",
+        "article": "Marseille",
+        "monthly_avg": 62766.933333333334,
+        "log10_monthly_avg": 4.7977,
+        "total_views": 7532032,
+        "months_sampled": 120,
+        "article_size_bytes": 133692
+      },
+      "Lyon": {
+        "label": "Lyon",
+        "article": "Lyon",
+        "monthly_avg": 51606.65833333333,
+        "log10_monthly_avg": 4.7127,
+        "total_views": 6192799,
+        "months_sampled": 120,
+        "article_size_bytes": 98988
+      },
+      "Toulouse": {
+        "label": "Toulouse",
+        "article": "Toulouse",
+        "monthly_avg": 37559.10833333333,
+        "log10_monthly_avg": 4.5747,
+        "total_views": 4507093,
+        "months_sampled": 120,
+        "article_size_bytes": 116016
+      },
+      "Nice": {
+        "label": "Nice",
+        "article": "Nice",
+        "monthly_avg": 56436.125,
+        "log10_monthly_avg": 4.7516,
+        "total_views": 6772335,
+        "months_sampled": 120,
+        "article_size_bytes": 95092
+      },
+      "Nantes": {
+        "label": "Nantes",
+        "article": "Nantes",
+        "monthly_avg": 24356.933333333334,
+        "log10_monthly_avg": 4.3866,
+        "total_views": 2922832,
+        "months_sampled": 120,
+        "article_size_bytes": 163440
+      },
+      "Strasbourg": {
+        "label": "Strasbourg",
+        "article": "Strasbourg",
+        "monthly_avg": 54017.10833333333,
+        "log10_monthly_avg": 4.7325,
+        "total_views": 6482053,
+        "months_sampled": 120,
+        "article_size_bytes": 92165
+      },
+      "Montpellier": {
+        "label": "Montpellier",
+        "article": "Montpellier",
+        "monthly_avg": 23197.841666666667,
+        "log10_monthly_avg": 4.3654,
+        "total_views": 2783741,
+        "months_sampled": 120,
+        "article_size_bytes": 57680
+      },
+      "Bordeaux": {
+        "label": "Bordeaux",
+        "article": "Bordeaux",
+        "monthly_avg": 41996.01666666667,
+        "log10_monthly_avg": 4.6232,
+        "total_views": 5039522,
+        "months_sampled": 120,
+        "article_size_bytes": 123108
+      },
+      "Lille": {
+        "label": "Lille",
+        "article": "Lille",
+        "monthly_avg": 26509.216666666667,
+        "log10_monthly_avg": 4.4234,
+        "total_views": 3181106,
+        "months_sampled": 120,
+        "article_size_bytes": 67528
+      }
+    },
+    "Taiwan": {
+      "Taipei": {
+        "label": "Taipei",
+        "article": "Taipei",
+        "monthly_avg": 57895.85833333333,
+        "log10_monthly_avg": 4.7626,
+        "total_views": 6947503,
+        "months_sampled": 120,
+        "article_size_bytes": 140313
+      },
+      "New Taipei": {
+        "label": "New Taipei",
+        "article": "New_Taipei",
+        "monthly_avg": 3375.275,
+        "log10_monthly_avg": 3.5283,
+        "total_views": 405033,
+        "months_sampled": 120,
+        "article_size_bytes": 45
+      },
+      "Taichung": {
+        "label": "Taichung",
+        "article": "Taichung",
+        "monthly_avg": 9991.641666666666,
+        "log10_monthly_avg": 3.9996,
+        "total_views": 1198997,
+        "months_sampled": 120,
+        "article_size_bytes": 83176
+      },
+      "Kaohsiung": {
+        "label": "Kaohsiung",
+        "article": "Kaohsiung",
+        "monthly_avg": 16045.683333333332,
+        "log10_monthly_avg": 4.2054,
+        "total_views": 1925482,
+        "months_sampled": 120,
+        "article_size_bytes": 108332
+      },
+      "Taoyuan": {
+        "label": "Taoyuan",
+        "article": "Taoyuan",
+        "monthly_avg": 217.925,
+        "log10_monthly_avg": 2.3383,
+        "total_views": 26151,
+        "months_sampled": 120,
+        "article_size_bytes": 926
+      },
+      "Tainan": {
+        "label": "Tainan",
+        "article": "Tainan",
+        "monthly_avg": 8837.566666666668,
+        "log10_monthly_avg": 3.9463,
+        "total_views": 1060508,
+        "months_sampled": 120,
+        "article_size_bytes": 124463
+      },
+      "Hsinchu": {
+        "label": "Hsinchu",
+        "article": "Hsinchu",
+        "monthly_avg": 5501.741666666667,
+        "log10_monthly_avg": 3.7405,
+        "total_views": 660209,
+        "months_sampled": 120,
+        "article_size_bytes": 37653
+      },
+      "Keelung": {
+        "label": "Keelung",
+        "article": "Keelung",
+        "monthly_avg": 4777.9,
+        "log10_monthly_avg": 3.6792,
+        "total_views": 573348,
+        "months_sampled": 120,
+        "article_size_bytes": 50146
+      },
+      "Chiayi": {
+        "label": "Chiayi",
+        "article": "Chiayi",
+        "monthly_avg": 2475.858333333333,
+        "log10_monthly_avg": 3.3937,
+        "total_views": 297103,
+        "months_sampled": 120,
+        "article_size_bytes": 36174
+      },
+      "Hualien": {
+        "label": "Hualien",
+        "article": "Hualien",
+        "monthly_avg": 212.825,
+        "log10_monthly_avg": 2.328,
+        "total_views": 25539,
+        "months_sampled": 120,
+        "article_size_bytes": 2369
+      }
+    },
+    "Netherlands": {
+      "Amsterdam": {
+        "label": "Amsterdam",
+        "article": "Amsterdam",
+        "monthly_avg": 148277.33333333334,
+        "log10_monthly_avg": 5.1711,
+        "total_views": 17793280,
+        "months_sampled": 120,
+        "article_size_bytes": 209683
+      },
+      "Rotterdam": {
+        "label": "Rotterdam",
+        "article": "Rotterdam",
+        "monthly_avg": 44867.85,
+        "log10_monthly_avg": 4.6519,
+        "total_views": 5384142,
+        "months_sampled": 120,
+        "article_size_bytes": 122909
+      },
+      "The Hague": {
+        "label": "The Hague",
+        "article": "The_Hague",
+        "monthly_avg": 83440.71666666666,
+        "log10_monthly_avg": 4.9214,
+        "total_views": 10012886,
+        "months_sampled": 120,
+        "article_size_bytes": 88917
+      },
+      "Utrecht": {
+        "label": "Utrecht",
+        "article": "Utrecht",
+        "monthly_avg": 56485.6,
+        "log10_monthly_avg": 4.7519,
+        "total_views": 6778272,
+        "months_sampled": 120,
+        "article_size_bytes": 87649
+      },
+      "Eindhoven": {
+        "label": "Eindhoven",
+        "article": "Eindhoven",
+        "monthly_avg": 20203.258333333335,
+        "log10_monthly_avg": 4.3054,
+        "total_views": 2424391,
+        "months_sampled": 120,
+        "article_size_bytes": 89954
+      },
+      "Groningen": {
+        "label": "Groningen",
+        "article": "Groningen",
+        "monthly_avg": 12543.15,
+        "log10_monthly_avg": 4.0984,
+        "total_views": 1505178,
+        "months_sampled": 120,
+        "article_size_bytes": 84893
+      },
+      "Tilburg": {
+        "label": "Tilburg",
+        "article": "Tilburg",
+        "monthly_avg": 7435.691666666667,
+        "log10_monthly_avg": 3.8713,
+        "total_views": 892283,
+        "months_sampled": 120,
+        "article_size_bytes": 65492
+      },
+      "Almere": {
+        "label": "Almere",
+        "article": "Almere",
+        "monthly_avg": 6217.858333333334,
+        "log10_monthly_avg": 3.7936,
+        "total_views": 746143,
+        "months_sampled": 120,
+        "article_size_bytes": 37034
+      },
+      "Breda": {
+        "label": "Breda",
+        "article": "Breda",
+        "monthly_avg": 10628.475,
+        "log10_monthly_avg": 4.0265,
+        "total_views": 1275417,
+        "months_sampled": 120,
+        "article_size_bytes": 55766
+      },
+      "Nijmegen": {
+        "label": "Nijmegen",
+        "article": "Nijmegen",
+        "monthly_avg": 13944.041666666666,
+        "log10_monthly_avg": 4.1444,
+        "total_views": 1673285,
+        "months_sampled": 120,
+        "article_size_bytes": 47231
+      }
+    },
+    "Latvia": {
+      "Riga": {
+        "label": "Riga",
+        "article": "Riga",
+        "monthly_avg": 42169.175,
+        "log10_monthly_avg": 4.625,
+        "total_views": 5060301,
+        "months_sampled": 120,
+        "article_size_bytes": 124251
+      },
+      "Daugavpils": {
+        "label": "Daugavpils",
+        "article": "Daugavpils",
+        "monthly_avg": 6100.366666666667,
+        "log10_monthly_avg": 3.7854,
+        "total_views": 732044,
+        "months_sampled": 120,
+        "article_size_bytes": 46261
+      },
+      "Liepaja": {
+        "label": "Liepaja",
+        "article": "Liep%C4%81ja",
+        "monthly_avg": 6951.4,
+        "log10_monthly_avg": 3.8421,
+        "total_views": 834168,
+        "months_sampled": 120,
+        "article_size_bytes": 102924
+      },
+      "Jelgava": {
+        "label": "Jelgava",
+        "article": "Jelgava",
+        "monthly_avg": 2829.858333333333,
+        "log10_monthly_avg": 3.4518,
+        "total_views": 339583,
+        "months_sampled": 120,
+        "article_size_bytes": 29365
+      },
+      "Jurmala": {
+        "label": "Jurmala",
+        "article": "J%C5%ABrmala",
+        "monthly_avg": 3197.8083333333334,
+        "log10_monthly_avg": 3.5049,
+        "total_views": 383737,
+        "months_sampled": 120,
+        "article_size_bytes": 35201
+      },
+      "Ventspils": {
+        "label": "Ventspils",
+        "article": "Ventspils",
+        "monthly_avg": 2592.1583333333333,
+        "log10_monthly_avg": 3.4137,
+        "total_views": 311059,
+        "months_sampled": 120,
+        "article_size_bytes": 24046
+      },
+      "Rezekne": {
+        "label": "Rezekne",
+        "article": "R%C4%93zekne",
+        "monthly_avg": 1424.7833333333333,
+        "log10_monthly_avg": 3.1537,
+        "total_views": 170974,
+        "months_sampled": 120,
+        "article_size_bytes": 31779
+      },
+      "Valmiera": {
+        "label": "Valmiera",
+        "article": "Valmiera",
+        "monthly_avg": 1501.05,
+        "log10_monthly_avg": 3.1764,
+        "total_views": 180126,
+        "months_sampled": 120,
+        "article_size_bytes": 19113
+      },
+      "Jekabpils": {
+        "label": "Jekabpils",
+        "article": "J%C4%93kabpils",
+        "monthly_avg": 921.9583333333334,
+        "log10_monthly_avg": 2.9647,
+        "total_views": 110635,
+        "months_sampled": 120,
+        "article_size_bytes": 19344
+      },
+      "Sigulda": {
+        "label": "Sigulda",
+        "article": "Sigulda",
+        "monthly_avg": 1380.5083333333334,
+        "log10_monthly_avg": 3.14,
+        "total_views": 165661,
+        "months_sampled": 120,
+        "article_size_bytes": 8688
+      }
+    },
+    "Slovakia": {
+      "Bratislava": {
+        "label": "Bratislava",
+        "article": "Bratislava",
+        "monthly_avg": 48375.075,
+        "log10_monthly_avg": 4.6846,
+        "total_views": 5805009,
+        "months_sampled": 120,
+        "article_size_bytes": 168367
+      },
+      "Kosice": {
+        "label": "Kosice",
+        "article": "Ko%C5%A1ice",
+        "monthly_avg": 11596.458333333334,
+        "log10_monthly_avg": 4.0643,
+        "total_views": 1391575,
+        "months_sampled": 120,
+        "article_size_bytes": 88613
+      },
+      "Presov": {
+        "label": "Presov",
+        "article": "Pre%C5%A1ov",
+        "monthly_avg": 3240.55,
+        "log10_monthly_avg": 3.5106,
+        "total_views": 388866,
+        "months_sampled": 120,
+        "article_size_bytes": 87869
+      },
+      "Zilina": {
+        "label": "Zilina",
+        "article": "%C5%BDilina",
+        "monthly_avg": 3354.425,
+        "log10_monthly_avg": 3.5256,
+        "total_views": 402531,
+        "months_sampled": 120,
+        "article_size_bytes": 32756
+      },
+      "Banska Bystrica": {
+        "label": "Banska Bystrica",
+        "article": "Bansk%C3%A1_Bystrica",
+        "monthly_avg": 4006.233333333333,
+        "log10_monthly_avg": 3.6027,
+        "total_views": 480748,
+        "months_sampled": 120,
+        "article_size_bytes": 59830
+      },
+      "Nitra": {
+        "label": "Nitra",
+        "article": "Nitra",
+        "monthly_avg": 3901.016666666667,
+        "log10_monthly_avg": 3.5912,
+        "total_views": 468122,
+        "months_sampled": 120,
+        "article_size_bytes": 56314
+      },
+      "Trnava": {
+        "label": "Trnava",
+        "article": "Trnava",
+        "monthly_avg": 3240.325,
+        "log10_monthly_avg": 3.5106,
+        "total_views": 388839,
+        "months_sampled": 120,
+        "article_size_bytes": 57467
+      },
+      "Martin": {
+        "label": "Martin",
+        "article": "Martin,_Slovakia",
+        "monthly_avg": 1485.4833333333333,
+        "log10_monthly_avg": 3.1719,
+        "total_views": 178258,
+        "months_sampled": 120,
+        "article_size_bytes": 19921
+      },
+      "Trencin": {
+        "label": "Trencin",
+        "article": "Tren%C4%8D%C3%ADn",
+        "monthly_avg": 2896.3,
+        "log10_monthly_avg": 3.4618,
+        "total_views": 347556,
+        "months_sampled": 120,
+        "article_size_bytes": 21666
+      },
+      "Poprad": {
+        "label": "Poprad",
+        "article": "Poprad",
+        "monthly_avg": 2245.9583333333335,
+        "log10_monthly_avg": 3.3514,
+        "total_views": 269515,
+        "months_sampled": 120,
+        "article_size_bytes": 0
+      }
+    },
+    "Slovenia": {
+      "Ljubljana": {
+        "label": "Ljubljana",
+        "article": "Ljubljana",
+        "monthly_avg": 43976.01666666667,
+        "log10_monthly_avg": 4.6432,
+        "total_views": 5277122,
+        "months_sampled": 120,
+        "article_size_bytes": 202516
+      },
+      "Maribor": {
+        "label": "Maribor",
+        "article": "Maribor",
+        "monthly_avg": 9960.808333333332,
+        "log10_monthly_avg": 3.9983,
+        "total_views": 1195297,
+        "months_sampled": 120,
+        "article_size_bytes": 72294
+      },
+      "Celje": {
+        "label": "Celje",
+        "article": "Celje",
+        "monthly_avg": 3510.9333333333334,
+        "log10_monthly_avg": 3.5454,
+        "total_views": 421312,
+        "months_sampled": 120,
+        "article_size_bytes": 29249
+      },
+      "Kranj": {
+        "label": "Kranj",
+        "article": "Kranj",
+        "monthly_avg": 2689.6,
+        "log10_monthly_avg": 3.4297,
+        "total_views": 322752,
+        "months_sampled": 120,
+        "article_size_bytes": 28979
+      },
+      "Velenje": {
+        "label": "Velenje",
+        "article": "Velenje",
+        "monthly_avg": 1294.25,
+        "log10_monthly_avg": 3.112,
+        "total_views": 155310,
+        "months_sampled": 120,
+        "article_size_bytes": 22840
+      },
+      "Koper": {
+        "label": "Koper",
+        "article": "Koper",
+        "monthly_avg": 5915.558333333333,
+        "log10_monthly_avg": 3.772,
+        "total_views": 709867,
+        "months_sampled": 120,
+        "article_size_bytes": 25992
+      },
+      "Novo Mesto": {
+        "label": "Novo Mesto",
+        "article": "Novo_Mesto",
+        "monthly_avg": 10212.591666666667,
+        "log10_monthly_avg": 4.0091,
+        "total_views": 1225511,
+        "months_sampled": 120,
+        "article_size_bytes": 27599
+      },
+      "Ptuj": {
+        "label": "Ptuj",
+        "article": "Ptuj",
+        "monthly_avg": 2243.25,
+        "log10_monthly_avg": 3.3509,
+        "total_views": 269190,
+        "months_sampled": 120,
+        "article_size_bytes": 17009
+      },
+      "Trbovlje": {
+        "label": "Trbovlje",
+        "article": "Trbovlje",
+        "monthly_avg": 1116.4083333333333,
+        "log10_monthly_avg": 3.0478,
+        "total_views": 133969,
+        "months_sampled": 120,
+        "article_size_bytes": 13412
+      },
+      "Kamnik": {
+        "label": "Kamnik",
+        "article": "Kamnik,_Slovenia",
+        "monthly_avg": 4.2,
+        "log10_monthly_avg": 0.6232,
+        "total_views": 504,
+        "months_sampled": 120,
+        "article_size_bytes": 20
+      }
+    },
+    "North Macedonia": {
+      "Skopje": {
+        "label": "Skopje",
+        "article": "Skopje",
+        "monthly_avg": 32968.85,
+        "log10_monthly_avg": 4.5181,
+        "total_views": 3956262,
+        "months_sampled": 120,
+        "article_size_bytes": 199466
+      },
+      "Bitola": {
+        "label": "Bitola",
+        "article": "Bitola",
+        "monthly_avg": 7231.616666666667,
+        "log10_monthly_avg": 3.8592,
+        "total_views": 867794,
+        "months_sampled": 120,
+        "article_size_bytes": 79469
+      },
+      "Kumanovo": {
+        "label": "Kumanovo",
+        "article": "Kumanovo",
+        "monthly_avg": 3232.7083333333335,
+        "log10_monthly_avg": 3.5096,
+        "total_views": 387925,
+        "months_sampled": 120,
+        "article_size_bytes": 46997
+      },
+      "Prilep": {
+        "label": "Prilep",
+        "article": "Prilep",
+        "monthly_avg": 2893.766666666667,
+        "log10_monthly_avg": 3.4615,
+        "total_views": 347252,
+        "months_sampled": 120,
+        "article_size_bytes": 42216
+      },
+      "Tetovo": {
+        "label": "Tetovo",
+        "article": "Tetovo",
+        "monthly_avg": 4289.766666666666,
+        "log10_monthly_avg": 3.6324,
+        "total_views": 514772,
+        "months_sampled": 120,
+        "article_size_bytes": 62045
+      },
+      "Ohrid": {
+        "label": "Ohrid",
+        "article": "Ohrid",
+        "monthly_avg": 9100.083333333334,
+        "log10_monthly_avg": 3.959,
+        "total_views": 1092010,
+        "months_sampled": 120,
+        "article_size_bytes": 59937
+      },
+      "Veles": {
+        "label": "Veles",
+        "article": "Veles,_North_Macedonia",
+        "monthly_avg": 1663.4025974025974,
+        "log10_monthly_avg": 3.221,
+        "total_views": 128082,
+        "months_sampled": 77,
+        "article_size_bytes": 17670
+      },
+      "Shtip": {
+        "label": "Shtip",
+        "article": "Shtip",
+        "monthly_avg": 26.041666666666668,
+        "log10_monthly_avg": 1.4157,
+        "total_views": 3125,
+        "months_sampled": 120,
+        "article_size_bytes": 19
+      },
+      "Gostivar": {
+        "label": "Gostivar",
+        "article": "Gostivar",
+        "monthly_avg": 3096.25,
+        "log10_monthly_avg": 3.4908,
+        "total_views": 371550,
+        "months_sampled": 120,
+        "article_size_bytes": 25398
+      },
+      "Struga": {
+        "error": "HTTP Error 404: Not Found"
+      }
+    },
+    "Moldova": {
+      "Chisinau": {
+        "label": "Chisinau",
+        "article": "Chi%C8%99in%C4%83u",
+        "monthly_avg": 24833.708333333332,
+        "log10_monthly_avg": 4.395,
+        "total_views": 2980045,
+        "months_sampled": 120,
+        "article_size_bytes": 0
+      },
+      "Balti": {
+        "label": "Balti",
+        "article": "B%C4%83l%C8%9Bi",
+        "monthly_avg": 2716.3416666666667,
+        "log10_monthly_avg": 3.434,
+        "total_views": 325961,
+        "months_sampled": 120,
+        "article_size_bytes": 52047
+      },
+      "Tiraspol": {
+        "label": "Tiraspol",
+        "article": "Tiraspol",
+        "monthly_avg": 13765.516666666666,
+        "log10_monthly_avg": 4.1388,
+        "total_views": 1651862,
+        "months_sampled": 120,
+        "article_size_bytes": 42761
+      },
+      "Bender": {
+        "label": "Bender",
+        "article": "Bender,_Moldova",
+        "monthly_avg": 3747.4083333333333,
+        "log10_monthly_avg": 3.5737,
+        "total_views": 449689,
+        "months_sampled": 120,
+        "article_size_bytes": 41184
+      },
+      "Ribnita": {
+        "label": "Ribnita",
+        "article": "R%C3%AEbni%C8%9Ba",
+        "monthly_avg": 1048.8583333333333,
+        "log10_monthly_avg": 3.0207,
+        "total_views": 125863,
+        "months_sampled": 120,
+        "article_size_bytes": 14210
+      },
+      "Cahul": {
+        "label": "Cahul",
+        "article": "Cahul",
+        "monthly_avg": 933.725,
+        "log10_monthly_avg": 2.9702,
+        "total_views": 112047,
+        "months_sampled": 120,
+        "article_size_bytes": 21111
+      },
+      "Ungheni": {
+        "label": "Ungheni",
+        "article": "Ungheni,_Moldova",
+        "monthly_avg": 8.633333333333333,
+        "log10_monthly_avg": 0.9362,
+        "total_views": 1036,
+        "months_sampled": 120,
+        "article_size_bytes": 20
+      },
+      "Soroca": {
+        "label": "Soroca",
+        "article": "Soroca",
+        "monthly_avg": 1177.4,
+        "log10_monthly_avg": 3.0709,
+        "total_views": 141288,
+        "months_sampled": 120,
+        "article_size_bytes": 20245
+      },
+      "Orhei": {
+        "label": "Orhei",
+        "article": "Orhei",
+        "monthly_avg": 1180.65,
+        "log10_monthly_avg": 3.0721,
+        "total_views": 141678,
+        "months_sampled": 120,
+        "article_size_bytes": 18031
+      },
+      "Comrat": {
+        "label": "Comrat",
+        "article": "Comrat",
+        "monthly_avg": 1792.325,
+        "log10_monthly_avg": 3.2534,
+        "total_views": 215079,
+        "months_sampled": 120,
+        "article_size_bytes": 26129
+      }
+    },
+    "India": {
+      "Mumbai": {
+        "label": "Mumbai",
+        "article": "Mumbai",
+        "monthly_avg": 221965.175,
+        "log10_monthly_avg": 5.3463,
+        "total_views": 26635821,
+        "months_sampled": 120,
+        "article_size_bytes": 261507
+      },
+      "New Delhi": {
+        "label": "New Delhi",
+        "article": "New_Delhi",
+        "monthly_avg": 102984.38333333333,
+        "log10_monthly_avg": 5.0128,
+        "total_views": 12358126,
+        "months_sampled": 120,
+        "article_size_bytes": 125215
+      },
+      "Bangalore": {
+        "label": "Bangalore",
+        "article": "Bangalore",
+        "monthly_avg": 137155.69166666668,
+        "log10_monthly_avg": 5.1372,
+        "total_views": 16458683,
+        "months_sampled": 120,
+        "article_size_bytes": 111
+      },
+      "Chennai": {
+        "label": "Chennai",
+        "article": "Chennai",
+        "monthly_avg": 113369.675,
+        "log10_monthly_avg": 5.0545,
+        "total_views": 13604361,
+        "months_sampled": 120,
+        "article_size_bytes": 244583
+      },
+      "Kolkata": {
+        "label": "Kolkata",
+        "article": "Kolkata",
+        "monthly_avg": 112055.61666666667,
+        "log10_monthly_avg": 5.0494,
+        "total_views": 13446674,
+        "months_sampled": 120,
+        "article_size_bytes": 244449
+      },
+      "Hyderabad": {
+        "label": "Hyderabad",
+        "article": "Hyderabad,_India",
+        "monthly_avg": 8717.733333333334,
+        "log10_monthly_avg": 3.9404,
+        "total_views": 1046128,
+        "months_sampled": 120,
+        "article_size_bytes": 91
+      },
+      "Pune": {
+        "label": "Pune",
+        "article": "Pune",
+        "monthly_avg": 63254.791666666664,
+        "log10_monthly_avg": 4.8011,
+        "total_views": 7590575,
+        "months_sampled": 120,
+        "article_size_bytes": 207946
+      },
+      "Ahmedabad": {
+        "label": "Ahmedabad",
+        "article": "Ahmedabad",
+        "monthly_avg": 61589.8,
+        "log10_monthly_avg": 4.7895,
+        "total_views": 7390776,
+        "months_sampled": 120,
+        "article_size_bytes": 171021
+      },
+      "Jaipur": {
+        "label": "Jaipur",
+        "article": "Jaipur",
+        "monthly_avg": 53958.13333333333,
+        "log10_monthly_avg": 4.7321,
+        "total_views": 6474976,
+        "months_sampled": 120,
+        "article_size_bytes": 97502
+      },
+      "Varanasi": {
+        "label": "Varanasi",
+        "article": "Varanasi",
+        "monthly_avg": 66637.51666666666,
+        "log10_monthly_avg": 4.8237,
+        "total_views": 7996502,
+        "months_sampled": 120,
+        "article_size_bytes": 237892
+      }
+    },
+    "China": {
+      "Beijing": {
+        "label": "Beijing",
+        "article": "Beijing",
+        "monthly_avg": 113266.05833333333,
+        "log10_monthly_avg": 5.0541,
+        "total_views": 13591927,
+        "months_sampled": 120,
+        "article_size_bytes": 255052
+      },
+      "Shanghai": {
+        "label": "Shanghai",
+        "article": "Shanghai",
+        "monthly_avg": 120752.575,
+        "log10_monthly_avg": 5.0819,
+        "total_views": 14490309,
+        "months_sampled": 120,
+        "article_size_bytes": 248035
+      },
+      "Guangzhou": {
+        "label": "Guangzhou",
+        "article": "Guangzhou",
+        "monthly_avg": 82483.89166666666,
+        "log10_monthly_avg": 4.9164,
+        "total_views": 9898067,
+        "months_sampled": 120,
+        "article_size_bytes": 183237
+      },
+      "Shenzhen": {
+        "label": "Shenzhen",
+        "article": "Shenzhen",
+        "monthly_avg": 66064.79166666667,
+        "log10_monthly_avg": 4.82,
+        "total_views": 7927775,
+        "months_sampled": 120,
+        "article_size_bytes": 249241
+      },
+      "Chengdu": {
+        "label": "Chengdu",
+        "article": "Chengdu",
+        "monthly_avg": 37938.15,
+        "log10_monthly_avg": 4.5791,
+        "total_views": 4552578,
+        "months_sampled": 120,
+        "article_size_bytes": 246005
+      },
+      "Hangzhou": {
+        "label": "Hangzhou",
+        "article": "Hangzhou",
+        "monthly_avg": 34442.64166666667,
+        "log10_monthly_avg": 4.5371,
+        "total_views": 4133117,
+        "months_sampled": 120,
+        "article_size_bytes": 120394
+      },
+      "Wuhan": {
+        "label": "Wuhan",
+        "article": "Wuhan",
+        "monthly_avg": 68043.65,
+        "log10_monthly_avg": 4.8328,
+        "total_views": 8165238,
+        "months_sampled": 120,
+        "article_size_bytes": 221402
+      },
+      "Nanjing": {
+        "label": "Nanjing",
+        "article": "Nanjing",
+        "monthly_avg": 40358.63333333333,
+        "log10_monthly_avg": 4.6059,
+        "total_views": 4843036,
+        "months_sampled": 120,
+        "article_size_bytes": 203646
+      },
+      "Chongqing": {
+        "label": "Chongqing",
+        "article": "Chongqing",
+        "monthly_avg": 77275.55,
+        "log10_monthly_avg": 4.888,
+        "total_views": 9273066,
+        "months_sampled": 120,
+        "article_size_bytes": 169800
+      },
+      "Xian": {
+        "label": "Xian",
+        "article": "Xi%27an",
+        "monthly_avg": 33814.50833333333,
+        "log10_monthly_avg": 4.5291,
+        "total_views": 4057741,
+        "months_sampled": 120,
+        "article_size_bytes": 126445
+      }
+    },
+    "Pakistan": {
+      "Karachi": {
+        "label": "Karachi",
+        "article": "Karachi",
+        "monthly_avg": 79819.24166666667,
+        "log10_monthly_avg": 4.9021,
+        "total_views": 9578309,
+        "months_sampled": 120,
+        "article_size_bytes": 269806
+      },
+      "Lahore": {
+        "label": "Lahore",
+        "article": "Lahore",
+        "monthly_avg": 66086.325,
+        "log10_monthly_avg": 4.8201,
+        "total_views": 7930359,
+        "months_sampled": 120,
+        "article_size_bytes": 193729
+      },
+      "Islamabad": {
+        "label": "Islamabad",
+        "article": "Islamabad",
+        "monthly_avg": 52235.25,
+        "log10_monthly_avg": 4.718,
+        "total_views": 6268230,
+        "months_sampled": 120,
+        "article_size_bytes": 97127
+      },
+      "Rawalpindi": {
+        "label": "Rawalpindi",
+        "article": "Rawalpindi",
+        "monthly_avg": 20440.833333333332,
+        "log10_monthly_avg": 4.3105,
+        "total_views": 2452900,
+        "months_sampled": 120,
+        "article_size_bytes": 93278
+      },
+      "Faisalabad": {
+        "label": "Faisalabad",
+        "article": "Faisalabad",
+        "monthly_avg": 15870.391666666666,
+        "log10_monthly_avg": 4.2006,
+        "total_views": 1904447,
+        "months_sampled": 120,
+        "article_size_bytes": 109932
+      },
+      "Multan": {
+        "label": "Multan",
+        "article": "Multan",
+        "monthly_avg": 17901.025,
+        "log10_monthly_avg": 4.2529,
+        "total_views": 2148123,
+        "months_sampled": 120,
+        "article_size_bytes": 98995
+      },
+      "Peshawar": {
+        "label": "Peshawar",
+        "article": "Peshawar",
+        "monthly_avg": 28321.05,
+        "log10_monthly_avg": 4.4521,
+        "total_views": 3398526,
+        "months_sampled": 120,
+        "article_size_bytes": 166397
+      },
+      "Quetta": {
+        "label": "Quetta",
+        "article": "Quetta",
+        "monthly_avg": 16711.441666666666,
+        "log10_monthly_avg": 4.223,
+        "total_views": 2005373,
+        "months_sampled": 120,
+        "article_size_bytes": 46671
+      },
+      "Sialkot": {
+        "label": "Sialkot",
+        "article": "Sialkot",
+        "monthly_avg": 13203.083333333334,
+        "log10_monthly_avg": 4.1207,
+        "total_views": 1584370,
+        "months_sampled": 120,
+        "article_size_bytes": 87024
+      },
+      "Gujranwala": {
+        "label": "Gujranwala",
+        "article": "Gujranwala",
+        "monthly_avg": 10920.341666666667,
+        "log10_monthly_avg": 4.0382,
+        "total_views": 1310441,
+        "months_sampled": 120,
+        "article_size_bytes": 58542
+      }
+    },
+    "Philippines": {
+      "Manila": {
+        "label": "Manila",
+        "article": "Manila",
+        "monthly_avg": 79270.31666666667,
+        "log10_monthly_avg": 4.8991,
+        "total_views": 9512438,
+        "months_sampled": 120,
+        "article_size_bytes": 298839
+      },
+      "Cebu City": {
+        "label": "Cebu City",
+        "article": "Cebu_City",
+        "monthly_avg": 23482.308333333334,
+        "log10_monthly_avg": 4.3707,
+        "total_views": 2817877,
+        "months_sampled": 120,
+        "article_size_bytes": 146610
+      },
+      "Davao City": {
+        "label": "Davao City",
+        "article": "Davao_City",
+        "monthly_avg": 30213.725,
+        "log10_monthly_avg": 4.4802,
+        "total_views": 3625647,
+        "months_sampled": 120,
+        "article_size_bytes": 143175
+      },
+      "Quezon City": {
+        "label": "Quezon City",
+        "article": "Quezon_City",
+        "monthly_avg": 37578.333333333336,
+        "log10_monthly_avg": 4.5749,
+        "total_views": 4509400,
+        "months_sampled": 120,
+        "article_size_bytes": 176275
+      },
+      "Makati": {
+        "label": "Makati",
+        "article": "Makati",
+        "monthly_avg": 17779.783333333333,
+        "log10_monthly_avg": 4.2499,
+        "total_views": 2133574,
+        "months_sampled": 120,
+        "article_size_bytes": 119851
+      },
+      "Baguio": {
+        "label": "Baguio",
+        "article": "Baguio",
+        "monthly_avg": 21491.541666666668,
+        "log10_monthly_avg": 4.3323,
+        "total_views": 2578985,
+        "months_sampled": 120,
+        "article_size_bytes": 153974
+      },
+      "Zamboanga City": {
+        "label": "Zamboanga City",
+        "article": "Zamboanga_City",
+        "monthly_avg": 15577.425,
+        "log10_monthly_avg": 4.1925,
+        "total_views": 1869291,
+        "months_sampled": 120,
+        "article_size_bytes": 135370
+      },
+      "Iloilo City": {
+        "label": "Iloilo City",
+        "article": "Iloilo_City",
+        "monthly_avg": 13131.366666666667,
+        "log10_monthly_avg": 4.1183,
+        "total_views": 1575764,
+        "months_sampled": 120,
+        "article_size_bytes": 196636
+      },
+      "Cagayan de Oro": {
+        "label": "Cagayan de Oro",
+        "article": "Cagayan_de_Oro",
+        "monthly_avg": 15734.75,
+        "log10_monthly_avg": 4.1969,
+        "total_views": 1888170,
+        "months_sampled": 120,
+        "article_size_bytes": 116170
+      },
+      "Taguig": {
+        "label": "Taguig",
+        "article": "Taguig",
+        "monthly_avg": 12547.216666666667,
+        "log10_monthly_avg": 4.0985,
+        "total_views": 1505666,
+        "months_sampled": 120,
+        "article_size_bytes": 166266
+      }
+    },
+    "Iran": {
+      "Tehran": {
+        "label": "Tehran",
+        "article": "Tehran",
+        "monthly_avg": 62253.65,
+        "log10_monthly_avg": 4.7942,
+        "total_views": 7470438,
+        "months_sampled": 120,
+        "article_size_bytes": 152931
+      },
+      "Isfahan": {
+        "label": "Isfahan",
+        "article": "Isfahan",
+        "monthly_avg": 23482.366666666665,
+        "log10_monthly_avg": 4.3707,
+        "total_views": 2817884,
+        "months_sampled": 120,
+        "article_size_bytes": 227450
+      },
+      "Mashhad": {
+        "label": "Mashhad",
+        "article": "Mashhad",
+        "monthly_avg": 14081.716666666667,
+        "log10_monthly_avg": 4.1487,
+        "total_views": 1689806,
+        "months_sampled": 120,
+        "article_size_bytes": 124323
+      },
+      "Shiraz": {
+        "label": "Shiraz",
+        "article": "Shiraz",
+        "monthly_avg": 18944.016666666666,
+        "log10_monthly_avg": 4.2775,
+        "total_views": 2273282,
+        "months_sampled": 120,
+        "article_size_bytes": 73854
+      },
+      "Tabriz": {
+        "label": "Tabriz",
+        "article": "Tabriz",
+        "monthly_avg": 15316.591666666667,
+        "log10_monthly_avg": 4.1852,
+        "total_views": 1837991,
+        "months_sampled": 120,
+        "article_size_bytes": 113566
+      },
+      "Qom": {
+        "label": "Qom",
+        "article": "Qom",
+        "monthly_avg": 9518.016666666666,
+        "log10_monthly_avg": 3.9785,
+        "total_views": 1142162,
+        "months_sampled": 120,
+        "article_size_bytes": 66897
+      },
+      "Ahvaz": {
+        "label": "Ahvaz",
+        "article": "Ahvaz",
+        "monthly_avg": 6790.825,
+        "log10_monthly_avg": 3.8319,
+        "total_views": 814899,
+        "months_sampled": 120,
+        "article_size_bytes": 57765
+      },
+      "Yazd": {
+        "label": "Yazd",
+        "article": "Yazd",
+        "monthly_avg": 7140.816666666667,
+        "log10_monthly_avg": 3.8537,
+        "total_views": 856898,
+        "months_sampled": 120,
+        "article_size_bytes": 41131
+      },
+      "Kerman": {
+        "label": "Kerman",
+        "article": "Kerman",
+        "monthly_avg": 5411.633333333333,
+        "log10_monthly_avg": 3.7333,
+        "total_views": 649396,
+        "months_sampled": 120,
+        "article_size_bytes": 34622
+      },
+      "Rasht": {
+        "label": "Rasht",
+        "article": "Rasht",
+        "monthly_avg": 4168.775,
+        "log10_monthly_avg": 3.62,
+        "total_views": 500253,
+        "months_sampled": 120,
+        "article_size_bytes": 60415
+      }
+    },
+    "Indonesia": {
+      "Jakarta": {
+        "label": "Jakarta",
+        "article": "Jakarta",
+        "monthly_avg": 89171.78333333334,
+        "log10_monthly_avg": 4.9502,
+        "total_views": 10700614,
+        "months_sampled": 120,
+        "article_size_bytes": 141343
+      },
+      "Surabaya": {
+        "label": "Surabaya",
+        "article": "Surabaya",
+        "monthly_avg": 16686.75,
+        "log10_monthly_avg": 4.2224,
+        "total_views": 2002410,
+        "months_sampled": 120,
+        "article_size_bytes": 135008
+      },
+      "Bandung": {
+        "label": "Bandung",
+        "article": "Bandung",
+        "monthly_avg": 13946.566666666668,
+        "log10_monthly_avg": 4.1445,
+        "total_views": 1673588,
+        "months_sampled": 120,
+        "article_size_bytes": 88843
+      },
+      "Medan": {
+        "label": "Medan",
+        "article": "Medan",
+        "monthly_avg": 10580.858333333334,
+        "log10_monthly_avg": 4.0245,
+        "total_views": 1269703,
+        "months_sampled": 120,
+        "article_size_bytes": 72285
+      },
+      "Semarang": {
+        "label": "Semarang",
+        "article": "Semarang",
+        "monthly_avg": 6323.3,
+        "log10_monthly_avg": 3.8009,
+        "total_views": 758796,
+        "months_sampled": 120,
+        "article_size_bytes": 78714
+      },
+      "Makassar": {
+        "label": "Makassar",
+        "article": "Makassar",
+        "monthly_avg": 8945.116666666667,
+        "log10_monthly_avg": 3.9516,
+        "total_views": 1073414,
+        "months_sampled": 120,
+        "article_size_bytes": 57026
+      },
+      "Denpasar": {
+        "label": "Denpasar",
+        "article": "Denpasar",
+        "monthly_avg": 10128.725,
+        "log10_monthly_avg": 4.0056,
+        "total_views": 1215447,
+        "months_sampled": 120,
+        "article_size_bytes": 67807
+      },
+      "Yogyakarta": {
+        "label": "Yogyakarta",
+        "article": "Yogyakarta",
+        "monthly_avg": 14687.925,
+        "log10_monthly_avg": 4.167,
+        "total_views": 1762551,
+        "months_sampled": 120,
+        "article_size_bytes": 49742
+      },
+      "Palembang": {
+        "label": "Palembang",
+        "article": "Palembang",
+        "monthly_avg": 7812.458333333333,
+        "log10_monthly_avg": 3.8928,
+        "total_views": 937495,
+        "months_sampled": 120,
+        "article_size_bytes": 103796
+      },
+      "Tangerang": {
+        "label": "Tangerang",
+        "article": "Tangerang",
+        "monthly_avg": 4008.7,
+        "log10_monthly_avg": 3.603,
+        "total_views": 481044,
+        "months_sampled": 120,
+        "article_size_bytes": 43778
+      }
+    },
+    "Bangladesh": {
+      "Dhaka": {
+        "label": "Dhaka",
+        "article": "Dhaka",
+        "monthly_avg": 60946.03333333333,
+        "log10_monthly_avg": 4.7849,
+        "total_views": 7313524,
+        "months_sampled": 120,
+        "article_size_bytes": 231833
+      },
+      "Chittagong": {
+        "label": "Chittagong",
+        "article": "Chittagong",
+        "monthly_avg": 23679.016666666666,
+        "log10_monthly_avg": 4.3744,
+        "total_views": 2841482,
+        "months_sampled": 120,
+        "article_size_bytes": 127099
+      },
+      "Sylhet": {
+        "label": "Sylhet",
+        "article": "Sylhet",
+        "monthly_avg": 11584.1,
+        "log10_monthly_avg": 4.0639,
+        "total_views": 1390092,
+        "months_sampled": 120,
+        "article_size_bytes": 50671
+      },
+      "Rajshahi": {
+        "label": "Rajshahi",
+        "article": "Rajshahi",
+        "monthly_avg": 5416.233333333334,
+        "log10_monthly_avg": 3.7337,
+        "total_views": 649948,
+        "months_sampled": 120,
+        "article_size_bytes": 53531
+      },
+      "Khulna": {
+        "label": "Khulna",
+        "article": "Khulna",
+        "monthly_avg": 6152.591666666666,
+        "log10_monthly_avg": 3.7891,
+        "total_views": 738311,
+        "months_sampled": 120,
+        "article_size_bytes": 35411
+      },
+      "Cox's Bazar": {
+        "label": "Cox's Bazar",
+        "article": "Cox%27s_Bazar",
+        "monthly_avg": 13287.975,
+        "log10_monthly_avg": 4.1235,
+        "total_views": 1594557,
+        "months_sampled": 120,
+        "article_size_bytes": 38008
+      },
+      "Barisal": {
+        "label": "Barisal",
+        "article": "Barisal",
+        "monthly_avg": 5151.658333333334,
+        "log10_monthly_avg": 3.7119,
+        "total_views": 618199,
+        "months_sampled": 120,
+        "article_size_bytes": 33622
+      },
+      "Rangpur": {
+        "label": "Rangpur",
+        "article": "Rangpur,_Bangladesh",
+        "monthly_avg": 2553.4666666666667,
+        "log10_monthly_avg": 3.4071,
+        "total_views": 306416,
+        "months_sampled": 120,
+        "article_size_bytes": 37402
+      },
+      "Comilla": {
+        "label": "Comilla",
+        "article": "Comilla",
+        "monthly_avg": 5655.125,
+        "log10_monthly_avg": 3.7524,
+        "total_views": 678615,
+        "months_sampled": 120,
+        "article_size_bytes": 29449
+      },
+      "Narayanganj": {
+        "label": "Narayanganj",
+        "article": "Narayanganj",
+        "monthly_avg": 3010.4,
+        "log10_monthly_avg": 3.4786,
+        "total_views": 361248,
+        "months_sampled": 120,
+        "article_size_bytes": 13668
+      }
+    },
+    "Afghanistan": {
+      "Kabul": {
+        "label": "Kabul",
+        "article": "Kabul",
+        "monthly_avg": 47659.78333333333,
+        "log10_monthly_avg": 4.6782,
+        "total_views": 5719174,
+        "months_sampled": 120,
+        "article_size_bytes": 162056
+      },
+      "Kandahar": {
+        "label": "Kandahar",
+        "article": "Kandahar",
+        "monthly_avg": 26166.616666666665,
+        "log10_monthly_avg": 4.4177,
+        "total_views": 3139994,
+        "months_sampled": 120,
+        "article_size_bytes": 97190
+      },
+      "Herat": {
+        "label": "Herat",
+        "article": "Herat",
+        "monthly_avg": 13699.583333333334,
+        "log10_monthly_avg": 4.1367,
+        "total_views": 1643950,
+        "months_sampled": 120,
+        "article_size_bytes": 77696
+      },
+      "Mazar-i-Sharif": {
+        "label": "Mazar-i-Sharif",
+        "article": "Mazar-i-Sharif",
+        "monthly_avg": 9683.525,
+        "log10_monthly_avg": 3.986,
+        "total_views": 1162023,
+        "months_sampled": 120,
+        "article_size_bytes": 58884
+      },
+      "Jalalabad": {
+        "label": "Jalalabad",
+        "article": "Jalalabad",
+        "monthly_avg": 9169.408333333333,
+        "log10_monthly_avg": 3.9623,
+        "total_views": 1100329,
+        "months_sampled": 120,
+        "article_size_bytes": 42040
+      },
+      "Kunduz": {
+        "label": "Kunduz",
+        "article": "Kunduz",
+        "monthly_avg": 4408.425,
+        "log10_monthly_avg": 3.6443,
+        "total_views": 529011,
+        "months_sampled": 120,
+        "article_size_bytes": 30076
+      },
+      "Ghazni": {
+        "label": "Ghazni",
+        "article": "Ghazni",
+        "monthly_avg": 8825.1,
+        "log10_monthly_avg": 3.9457,
+        "total_views": 1059012,
+        "months_sampled": 120,
+        "article_size_bytes": 44920
+      },
+      "Lashkar Gah": {
+        "label": "Lashkar Gah",
+        "article": "Lashkar_Gah",
+        "monthly_avg": 885.6666666666666,
+        "log10_monthly_avg": 2.9473,
+        "total_views": 106280,
+        "months_sampled": 120,
+        "article_size_bytes": 40
+      },
+      "Balkh": {
+        "label": "Balkh",
+        "article": "Balkh",
+        "monthly_avg": 9027.958333333334,
+        "log10_monthly_avg": 3.9556,
+        "total_views": 1083355,
+        "months_sampled": 120,
+        "article_size_bytes": 57477
+      },
+      "Bamyan": {
+        "label": "Bamyan",
+        "article": "Bamyan",
+        "monthly_avg": 3928.15,
+        "log10_monthly_avg": 3.5942,
+        "total_views": 471378,
+        "months_sampled": 120,
+        "article_size_bytes": 38088
+      }
+    },
+    "Brazil": {
+      "Sao Paulo": {
+        "label": "Sao Paulo",
+        "article": "S%C3%A3o_Paulo",
+        "monthly_avg": 75286.29166666667,
+        "log10_monthly_avg": 4.8767,
+        "total_views": 9034355,
+        "months_sampled": 120,
+        "article_size_bytes": 262103
+      },
+      "Rio de Janeiro": {
+        "label": "Rio de Janeiro",
+        "article": "Rio_de_Janeiro",
+        "monthly_avg": 96918.225,
+        "log10_monthly_avg": 4.9864,
+        "total_views": 11630187,
+        "months_sampled": 120,
+        "article_size_bytes": 309512
+      },
+      "Brasilia": {
+        "label": "Brasilia",
+        "article": "Bras%C3%ADlia",
+        "monthly_avg": 40345.933333333334,
+        "log10_monthly_avg": 4.6058,
+        "total_views": 4841512,
+        "months_sampled": 120,
+        "article_size_bytes": 109849
+      },
+      "Salvador": {
+        "label": "Salvador",
+        "article": "Salvador,_Bahia",
+        "monthly_avg": 18298.3,
+        "log10_monthly_avg": 4.2624,
+        "total_views": 2195796,
+        "months_sampled": 120,
+        "article_size_bytes": 142995
+      },
+      "Fortaleza": {
+        "label": "Fortaleza",
+        "article": "Fortaleza",
+        "monthly_avg": 11099.866666666667,
+        "log10_monthly_avg": 4.0453,
+        "total_views": 1331984,
+        "months_sampled": 120,
+        "article_size_bytes": 124503
+      },
+      "Belo Horizonte": {
+        "label": "Belo Horizonte",
+        "article": "Belo_Horizonte",
+        "monthly_avg": 17645.391666666666,
+        "log10_monthly_avg": 4.2466,
+        "total_views": 2117447,
+        "months_sampled": 120,
+        "article_size_bytes": 90404
+      },
+      "Manaus": {
+        "label": "Manaus",
+        "article": "Manaus",
+        "monthly_avg": 19734.691666666666,
+        "log10_monthly_avg": 4.2952,
+        "total_views": 2368163,
+        "months_sampled": 120,
+        "article_size_bytes": 88938
+      },
+      "Curitiba": {
+        "label": "Curitiba",
+        "article": "Curitiba",
+        "monthly_avg": 16695.316666666666,
+        "log10_monthly_avg": 4.2226,
+        "total_views": 2003438,
+        "months_sampled": 120,
+        "article_size_bytes": 131282
+      },
+      "Recife": {
+        "label": "Recife",
+        "article": "Recife",
+        "monthly_avg": 11839.608333333334,
+        "log10_monthly_avg": 4.0733,
+        "total_views": 1420753,
+        "months_sampled": 120,
+        "article_size_bytes": 104818
+      },
+      "Porto Alegre": {
+        "label": "Porto Alegre",
+        "article": "Porto_Alegre",
+        "monthly_avg": 15131.666666666666,
+        "log10_monthly_avg": 4.1799,
+        "total_views": 1815800,
+        "months_sampled": 120,
+        "article_size_bytes": 132074
+      }
+    },
+    "Switzerland": {
+      "Geneva": {
+        "label": "Geneva",
+        "article": "Geneva",
+        "monthly_avg": 70898.65833333334,
+        "log10_monthly_avg": 4.8506,
+        "total_views": 8507839,
+        "months_sampled": 120,
+        "article_size_bytes": 178866
+      },
+      "Basel": {
+        "label": "Basel",
+        "article": "Basel",
+        "monthly_avg": 39516.975,
+        "log10_monthly_avg": 4.5968,
+        "total_views": 4742037,
+        "months_sampled": 120,
+        "article_size_bytes": 149136
+      },
+      "Bern": {
+        "label": "Bern",
+        "article": "Bern",
+        "monthly_avg": 36290.1,
+        "log10_monthly_avg": 4.5598,
+        "total_views": 4354812,
+        "months_sampled": 120,
+        "article_size_bytes": 101458
+      },
+      "Lausanne": {
+        "label": "Lausanne",
+        "article": "Lausanne",
+        "monthly_avg": 26098.075,
+        "log10_monthly_avg": 4.4166,
+        "total_views": 3131769,
+        "months_sampled": 120,
+        "article_size_bytes": 112527
+      },
+      "Lucerne": {
+        "label": "Lucerne",
+        "article": "Lucerne",
+        "monthly_avg": 22088.775,
+        "log10_monthly_avg": 4.3442,
+        "total_views": 2650653,
+        "months_sampled": 120,
+        "article_size_bytes": 69812
+      },
+      "Winterthur": {
+        "label": "Winterthur",
+        "article": "Winterthur",
+        "monthly_avg": 5197.708333333333,
+        "log10_monthly_avg": 3.7158,
+        "total_views": 623725,
+        "months_sampled": 120,
+        "article_size_bytes": 44624
+      },
+      "St. Gallen": {
+        "label": "St. Gallen",
+        "article": "St._Gallen",
+        "monthly_avg": 10104.658333333333,
+        "log10_monthly_avg": 4.0045,
+        "total_views": 1212559,
+        "months_sampled": 120,
+        "article_size_bytes": 78949
+      },
+      "Lugano": {
+        "label": "Lugano",
+        "article": "Lugano",
+        "monthly_avg": 15535.725,
+        "log10_monthly_avg": 4.1913,
+        "total_views": 1864287,
+        "months_sampled": 120,
+        "article_size_bytes": 113773
+      },
+      "Biel": {
+        "error": "HTTP Error 404: Not Found"
+      },
+      "Zurich": {
+        "label": "Zurich",
+        "article": "Z%C3%BCrich",
+        "monthly_avg": 58098.316666666666,
+        "log10_monthly_avg": 4.7642,
+        "total_views": 6971798,
+        "months_sampled": 120,
+        "article_size_bytes": 127
+      }
+    },
+    "Italy": {
+      "Rome": {
+        "label": "Rome",
+        "article": "Rome",
+        "monthly_avg": 157782.58333333334,
+        "log10_monthly_avg": 5.1981,
+        "total_views": 18933910,
+        "months_sampled": 120,
+        "article_size_bytes": 192101
+      },
+      "Milan": {
+        "label": "Milan",
+        "article": "Milan",
+        "monthly_avg": 95549.625,
+        "log10_monthly_avg": 4.9802,
+        "total_views": 11465955,
+        "months_sampled": 120,
+        "article_size_bytes": 224578
+      },
+      "Naples": {
+        "label": "Naples",
+        "article": "Naples",
+        "monthly_avg": 76938.55,
+        "log10_monthly_avg": 4.8861,
+        "total_views": 9232626,
+        "months_sampled": 120,
+        "article_size_bytes": 183554
+      },
+      "Turin": {
+        "label": "Turin",
+        "article": "Turin",
+        "monthly_avg": 53927.25,
+        "log10_monthly_avg": 4.7318,
+        "total_views": 6471270,
+        "months_sampled": 120,
+        "article_size_bytes": 133427
+      },
+      "Florence": {
+        "label": "Florence",
+        "article": "Florence",
+        "monthly_avg": 82243.69166666667,
+        "log10_monthly_avg": 4.9151,
+        "total_views": 9869243,
+        "months_sampled": 120,
+        "article_size_bytes": 0
+      },
+      "Venice": {
+        "label": "Venice",
+        "article": "Venice",
+        "monthly_avg": 120435.15833333334,
+        "log10_monthly_avg": 5.0808,
+        "total_views": 14452219,
+        "months_sampled": 120,
+        "article_size_bytes": 191854
+      },
+      "Bologna": {
+        "label": "Bologna",
+        "article": "Bologna",
+        "monthly_avg": 49524.325,
+        "log10_monthly_avg": 4.6948,
+        "total_views": 5942919,
+        "months_sampled": 120,
+        "article_size_bytes": 111932
+      },
+      "Genoa": {
+        "label": "Genoa",
+        "article": "Genoa",
+        "monthly_avg": 50383.95,
+        "log10_monthly_avg": 4.7023,
+        "total_views": 6046074,
+        "months_sampled": 120,
+        "article_size_bytes": 145252
+      },
+      "Palermo": {
+        "label": "Palermo",
+        "article": "Palermo",
+        "monthly_avg": 34997.058333333334,
+        "log10_monthly_avg": 4.544,
+        "total_views": 4199647,
+        "months_sampled": 120,
+        "article_size_bytes": 108142
+      },
+      "Catania": {
+        "label": "Catania",
+        "article": "Catania",
+        "monthly_avg": 18336.891666666666,
+        "log10_monthly_avg": 4.2633,
+        "total_views": 2200427,
+        "months_sampled": 120,
+        "article_size_bytes": 90775
+      }
+    },
+    "Spain": {
+      "Madrid": {
+        "label": "Madrid",
+        "article": "Madrid",
+        "monthly_avg": 92173.88333333333,
+        "log10_monthly_avg": 4.9646,
+        "total_views": 11060866,
+        "months_sampled": 120,
+        "article_size_bytes": 265931
+      },
+      "Barcelona": {
+        "label": "Barcelona",
+        "article": "Barcelona",
+        "monthly_avg": 146045.95,
+        "log10_monthly_avg": 5.1645,
+        "total_views": 17525514,
+        "months_sampled": 120,
+        "article_size_bytes": 176623
+      },
+      "Valencia": {
+        "label": "Valencia",
+        "article": "Valencia",
+        "monthly_avg": 52816.325,
+        "log10_monthly_avg": 4.7228,
+        "total_views": 6337959,
+        "months_sampled": 120,
+        "article_size_bytes": 137272
+      },
+      "Seville": {
+        "label": "Seville",
+        "article": "Seville",
+        "monthly_avg": 58919.2,
+        "log10_monthly_avg": 4.7703,
+        "total_views": 7070304,
+        "months_sampled": 120,
+        "article_size_bytes": 157490
+      },
+      "Bilbao": {
+        "label": "Bilbao",
+        "article": "Bilbao",
+        "monthly_avg": 33515.50833333333,
+        "log10_monthly_avg": 4.5252,
+        "total_views": 4021861,
+        "months_sampled": 120,
+        "article_size_bytes": 159952
+      },
+      "Malaga": {
+        "label": "Malaga",
+        "article": "M%C3%A1laga",
+        "monthly_avg": 42703.96666666667,
+        "log10_monthly_avg": 4.6305,
+        "total_views": 5124476,
+        "months_sampled": 120,
+        "article_size_bytes": 97729
+      },
+      "Zaragoza": {
+        "label": "Zaragoza",
+        "article": "Zaragoza",
+        "monthly_avg": 22523.883333333335,
+        "log10_monthly_avg": 4.3526,
+        "total_views": 2702866,
+        "months_sampled": 120,
+        "article_size_bytes": 79512
+      },
+      "Murcia": {
+        "label": "Murcia",
+        "article": "Murcia",
+        "monthly_avg": 16106.341666666667,
+        "log10_monthly_avg": 4.207,
+        "total_views": 1932761,
+        "months_sampled": 120,
+        "article_size_bytes": 96161
+      },
+      "Palma": {
+        "label": "Palma",
+        "article": "Palma,_Majorca",
+        "monthly_avg": 11296.283333333333,
+        "log10_monthly_avg": 4.0529,
+        "total_views": 1355554,
+        "months_sampled": 120,
+        "article_size_bytes": 48
+      },
+      "Las Palmas": {
+        "label": "Las Palmas",
+        "article": "Las_Palmas_de_Gran_Canaria",
+        "monthly_avg": 3496.2833333333333,
+        "log10_monthly_avg": 3.5436,
+        "total_views": 419554,
+        "months_sampled": 120,
+        "article_size_bytes": 40
+      }
+    },
+    "Sweden": {
+      "Stockholm": {
+        "label": "Stockholm",
+        "article": "Stockholm",
+        "monthly_avg": 92244.375,
+        "log10_monthly_avg": 4.9649,
+        "total_views": 11069325,
+        "months_sampled": 120,
+        "article_size_bytes": 160414
+      },
+      "Gothenburg": {
+        "label": "Gothenburg",
+        "article": "Gothenburg",
+        "monthly_avg": 47103.10833333333,
+        "log10_monthly_avg": 4.673,
+        "total_views": 5652373,
+        "months_sampled": 120,
+        "article_size_bytes": 151570
+      },
+      "Malmo": {
+        "label": "Malmo",
+        "article": "Malm%C3%B6",
+        "monthly_avg": 33026.60833333333,
+        "log10_monthly_avg": 4.5189,
+        "total_views": 3963193,
+        "months_sampled": 120,
+        "article_size_bytes": 108137
+      },
+      "Uppsala": {
+        "label": "Uppsala",
+        "article": "Uppsala",
+        "monthly_avg": 21045.075,
+        "log10_monthly_avg": 4.3232,
+        "total_views": 2525409,
+        "months_sampled": 120,
+        "article_size_bytes": 51335
+      },
+      "Vasteras": {
+        "label": "Vasteras",
+        "article": "V%C3%A4ster%C3%A5s",
+        "monthly_avg": 6884.25,
+        "log10_monthly_avg": 3.8379,
+        "total_views": 826110,
+        "months_sampled": 120,
+        "article_size_bytes": 29297
+      },
+      "Orebro": {
+        "label": "Orebro",
+        "article": "%C3%96rebro",
+        "monthly_avg": 6124.025,
+        "log10_monthly_avg": 3.787,
+        "total_views": 734883,
+        "months_sampled": 120,
+        "article_size_bytes": 39452
+      },
+      "Linkoping": {
+        "label": "Linkoping",
+        "article": "Link%C3%B6ping",
+        "monthly_avg": 7785.725,
+        "log10_monthly_avg": 3.8913,
+        "total_views": 934287,
+        "months_sampled": 120,
+        "article_size_bytes": 27405
+      },
+      "Helsingborg": {
+        "label": "Helsingborg",
+        "article": "Helsingborg",
+        "monthly_avg": 6995.6,
+        "log10_monthly_avg": 3.8448,
+        "total_views": 839472,
+        "months_sampled": 120,
+        "article_size_bytes": 30200
+      },
+      "Jonkoping": {
+        "label": "Jonkoping",
+        "article": "J%C3%B6nk%C3%B6ping",
+        "monthly_avg": 6771.025,
+        "log10_monthly_avg": 3.8307,
+        "total_views": 812523,
+        "months_sampled": 120,
+        "article_size_bytes": 25586
+      },
+      "Norrkoping": {
+        "label": "Norrkoping",
+        "article": "Norrk%C3%B6ping",
+        "monthly_avg": 4887.066666666667,
+        "log10_monthly_avg": 3.689,
+        "total_views": 586448,
+        "months_sampled": 120,
+        "article_size_bytes": 35088
+      }
+    },
+    "Norway": {
+      "Oslo": {
+        "label": "Oslo",
+        "article": "Oslo",
+        "monthly_avg": 66723.30833333333,
+        "log10_monthly_avg": 4.8243,
+        "total_views": 8006797,
+        "months_sampled": 120,
+        "article_size_bytes": 167886
+      },
+      "Bergen": {
+        "label": "Bergen",
+        "article": "Bergen,_Norway",
+        "monthly_avg": 3173.0583333333334,
+        "log10_monthly_avg": 3.5015,
+        "total_views": 380767,
+        "months_sampled": 120,
+        "article_size_bytes": 20
+      },
+      "Trondheim": {
+        "label": "Trondheim",
+        "article": "Trondheim",
+        "monthly_avg": 22311.666666666668,
+        "log10_monthly_avg": 4.3485,
+        "total_views": 2677400,
+        "months_sampled": 120,
+        "article_size_bytes": 118326
+      },
+      "Stavanger": {
+        "label": "Stavanger",
+        "article": "Stavanger",
+        "monthly_avg": 16204.225,
+        "log10_monthly_avg": 4.2096,
+        "total_views": 1944507,
+        "months_sampled": 120,
+        "article_size_bytes": 115518
+      },
+      "Kristiansand": {
+        "label": "Kristiansand",
+        "article": "Kristiansand",
+        "monthly_avg": 6674.025,
+        "log10_monthly_avg": 3.8244,
+        "total_views": 800883,
+        "months_sampled": 120,
+        "article_size_bytes": 137318
+      },
+      "Tromso": {
+        "label": "Tromso",
+        "article": "Troms%C3%B8",
+        "monthly_avg": 22172.3,
+        "log10_monthly_avg": 4.3458,
+        "total_views": 2660676,
+        "months_sampled": 120,
+        "article_size_bytes": 85390
+      },
+      "Fredrikstad": {
+        "label": "Fredrikstad",
+        "article": "Fredrikstad",
+        "monthly_avg": 3015.133333333333,
+        "log10_monthly_avg": 3.4793,
+        "total_views": 361816,
+        "months_sampled": 120,
+        "article_size_bytes": 22937
+      },
+      "Sandnes": {
+        "label": "Sandnes",
+        "article": "Sandnes",
+        "monthly_avg": 1989.45,
+        "log10_monthly_avg": 3.2987,
+        "total_views": 238734,
+        "months_sampled": 120,
+        "article_size_bytes": 51553
+      },
+      "Drammen": {
+        "label": "Drammen",
+        "article": "Drammen",
+        "monthly_avg": 4524.95,
+        "log10_monthly_avg": 3.6556,
+        "total_views": 542994,
+        "months_sampled": 120,
+        "article_size_bytes": 38415
+      },
+      "Sarpsborg": {
+        "label": "Sarpsborg",
+        "article": "Sarpsborg",
+        "monthly_avg": 2399.991666666667,
+        "log10_monthly_avg": 3.3802,
+        "total_views": 287999,
+        "months_sampled": 120,
+        "article_size_bytes": 21693
+      }
+    },
+    "Belgium": {
+      "Brussels": {
+        "label": "Brussels",
+        "article": "Brussels",
+        "monthly_avg": 79615.08333333333,
+        "log10_monthly_avg": 4.901,
+        "total_views": 9553810,
+        "months_sampled": 120,
+        "article_size_bytes": 265000
+      },
+      "Antwerp": {
+        "label": "Antwerp",
+        "article": "Antwerp",
+        "monthly_avg": 49768.9,
+        "log10_monthly_avg": 4.697,
+        "total_views": 5972268,
+        "months_sampled": 120,
+        "article_size_bytes": 109163
+      },
+      "Ghent": {
+        "label": "Ghent",
+        "article": "Ghent",
+        "monthly_avg": 29326.925,
+        "log10_monthly_avg": 4.4673,
+        "total_views": 3519231,
+        "months_sampled": 120,
+        "article_size_bytes": 54690
+      },
+      "Bruges": {
+        "label": "Bruges",
+        "article": "Bruges",
+        "monthly_avg": 42386.825,
+        "log10_monthly_avg": 4.6272,
+        "total_views": 5086419,
+        "months_sampled": 120,
+        "article_size_bytes": 54239
+      },
+      "Liege": {
+        "label": "Liege",
+        "article": "Li%C3%A8ge",
+        "monthly_avg": 16677.783333333333,
+        "log10_monthly_avg": 4.2221,
+        "total_views": 2001334,
+        "months_sampled": 120,
+        "article_size_bytes": 60178
+      },
+      "Namur": {
+        "label": "Namur",
+        "article": "Namur",
+        "monthly_avg": 5141.958333333333,
+        "log10_monthly_avg": 3.7111,
+        "total_views": 617035,
+        "months_sampled": 120,
+        "article_size_bytes": 20802
+      },
+      "Leuven": {
+        "label": "Leuven",
+        "article": "Leuven",
+        "monthly_avg": 15289.433333333332,
+        "log10_monthly_avg": 4.1844,
+        "total_views": 1834732,
+        "months_sampled": 120,
+        "article_size_bytes": 51318
+      },
+      "Mons": {
+        "label": "Mons",
+        "article": "Mons,_Belgium",
+        "monthly_avg": 1043.275,
+        "log10_monthly_avg": 3.0184,
+        "total_views": 125193,
+        "months_sampled": 120,
+        "article_size_bytes": 47519
+      },
+      "Aalst": {
+        "label": "Aalst",
+        "article": "Aalst,_Belgium",
+        "monthly_avg": 2697.241666666667,
+        "log10_monthly_avg": 3.4309,
+        "total_views": 323669,
+        "months_sampled": 120,
+        "article_size_bytes": 23253
+      },
+      "Charleroi": {
+        "label": "Charleroi",
+        "article": "Charleroi",
+        "monthly_avg": 8440.1,
+        "log10_monthly_avg": 3.9263,
+        "total_views": 1012812,
+        "months_sampled": 120,
+        "article_size_bytes": 60918
+      }
+    }
+  },
+  "global_south": {
+    "India": {
+      "Mumbai": {
+        "label": "Mumbai",
+        "article": "Mumbai",
+        "monthly_avg": 221965.175,
+        "log10_monthly_avg": 5.3463,
+        "total_views": 26635821,
+        "months_sampled": 120,
+        "article_size_bytes": 261507
+      },
+      "New Delhi": {
+        "label": "New Delhi",
+        "article": "New_Delhi",
+        "monthly_avg": 102984.38333333333,
+        "log10_monthly_avg": 5.0128,
+        "total_views": 12358126,
+        "months_sampled": 120,
+        "article_size_bytes": 125215
+      },
+      "Bangalore": {
+        "label": "Bangalore",
+        "article": "Bangalore",
+        "monthly_avg": 137155.69166666668,
+        "log10_monthly_avg": 5.1372,
+        "total_views": 16458683,
+        "months_sampled": 120,
+        "article_size_bytes": 111
+      },
+      "Chennai": {
+        "label": "Chennai",
+        "article": "Chennai",
+        "monthly_avg": 113369.675,
+        "log10_monthly_avg": 5.0545,
+        "total_views": 13604361,
+        "months_sampled": 120,
+        "article_size_bytes": 244583
+      },
+      "Kolkata": {
+        "label": "Kolkata",
+        "article": "Kolkata",
+        "monthly_avg": 112055.61666666667,
+        "log10_monthly_avg": 5.0494,
+        "total_views": 13446674,
+        "months_sampled": 120,
+        "article_size_bytes": 244449
+      },
+      "Hyderabad": {
+        "label": "Hyderabad",
+        "article": "Hyderabad,_India",
+        "monthly_avg": 8717.733333333334,
+        "log10_monthly_avg": 3.9404,
+        "total_views": 1046128,
+        "months_sampled": 120,
+        "article_size_bytes": 91
+      },
+      "Pune": {
+        "label": "Pune",
+        "article": "Pune",
+        "monthly_avg": 63254.791666666664,
+        "log10_monthly_avg": 4.8011,
+        "total_views": 7590575,
+        "months_sampled": 120,
+        "article_size_bytes": 207946
+      },
+      "Ahmedabad": {
+        "label": "Ahmedabad",
+        "article": "Ahmedabad",
+        "monthly_avg": 61589.8,
+        "log10_monthly_avg": 4.7895,
+        "total_views": 7390776,
+        "months_sampled": 120,
+        "article_size_bytes": 171021
+      },
+      "Jaipur": {
+        "label": "Jaipur",
+        "article": "Jaipur",
+        "monthly_avg": 53958.13333333333,
+        "log10_monthly_avg": 4.7321,
+        "total_views": 6474976,
+        "months_sampled": 120,
+        "article_size_bytes": 97502
+      },
+      "Varanasi": {
+        "label": "Varanasi",
+        "article": "Varanasi",
+        "monthly_avg": 66637.51666666666,
+        "log10_monthly_avg": 4.8237,
+        "total_views": 7996502,
+        "months_sampled": 120,
+        "article_size_bytes": 237892
+      }
+    },
+    "China": {
+      "Beijing": {
+        "label": "Beijing",
+        "article": "Beijing",
+        "monthly_avg": 113266.05833333333,
+        "log10_monthly_avg": 5.0541,
+        "total_views": 13591927,
+        "months_sampled": 120,
+        "article_size_bytes": 255052
+      },
+      "Shanghai": {
+        "label": "Shanghai",
+        "article": "Shanghai",
+        "monthly_avg": 120752.575,
+        "log10_monthly_avg": 5.0819,
+        "total_views": 14490309,
+        "months_sampled": 120,
+        "article_size_bytes": 248035
+      },
+      "Guangzhou": {
+        "label": "Guangzhou",
+        "article": "Guangzhou",
+        "monthly_avg": 82483.89166666666,
+        "log10_monthly_avg": 4.9164,
+        "total_views": 9898067,
+        "months_sampled": 120,
+        "article_size_bytes": 183237
+      },
+      "Shenzhen": {
+        "label": "Shenzhen",
+        "article": "Shenzhen",
+        "monthly_avg": 66064.79166666667,
+        "log10_monthly_avg": 4.82,
+        "total_views": 7927775,
+        "months_sampled": 120,
+        "article_size_bytes": 249241
+      },
+      "Chengdu": {
+        "label": "Chengdu",
+        "article": "Chengdu",
+        "monthly_avg": 37938.15,
+        "log10_monthly_avg": 4.5791,
+        "total_views": 4552578,
+        "months_sampled": 120,
+        "article_size_bytes": 246005
+      },
+      "Hangzhou": {
+        "label": "Hangzhou",
+        "article": "Hangzhou",
+        "monthly_avg": 34442.64166666667,
+        "log10_monthly_avg": 4.5371,
+        "total_views": 4133117,
+        "months_sampled": 120,
+        "article_size_bytes": 120394
+      },
+      "Wuhan": {
+        "label": "Wuhan",
+        "article": "Wuhan",
+        "monthly_avg": 68043.65,
+        "log10_monthly_avg": 4.8328,
+        "total_views": 8165238,
+        "months_sampled": 120,
+        "article_size_bytes": 221402
+      },
+      "Nanjing": {
+        "label": "Nanjing",
+        "article": "Nanjing",
+        "monthly_avg": 40358.63333333333,
+        "log10_monthly_avg": 4.6059,
+        "total_views": 4843036,
+        "months_sampled": 120,
+        "article_size_bytes": 203646
+      },
+      "Chongqing": {
+        "label": "Chongqing",
+        "article": "Chongqing",
+        "monthly_avg": 77275.55,
+        "log10_monthly_avg": 4.888,
+        "total_views": 9273066,
+        "months_sampled": 120,
+        "article_size_bytes": 169800
+      },
+      "Xian": {
+        "label": "Xian",
+        "article": "Xi%27an",
+        "monthly_avg": 33814.50833333333,
+        "log10_monthly_avg": 4.5291,
+        "total_views": 4057741,
+        "months_sampled": 120,
+        "article_size_bytes": 126445
+      }
+    },
+    "Pakistan": {
+      "Karachi": {
+        "label": "Karachi",
+        "article": "Karachi",
+        "monthly_avg": 79819.24166666667,
+        "log10_monthly_avg": 4.9021,
+        "total_views": 9578309,
+        "months_sampled": 120,
+        "article_size_bytes": 269806
+      },
+      "Lahore": {
+        "label": "Lahore",
+        "article": "Lahore",
+        "monthly_avg": 66086.325,
+        "log10_monthly_avg": 4.8201,
+        "total_views": 7930359,
+        "months_sampled": 120,
+        "article_size_bytes": 193729
+      },
+      "Islamabad": {
+        "label": "Islamabad",
+        "article": "Islamabad",
+        "monthly_avg": 52235.25,
+        "log10_monthly_avg": 4.718,
+        "total_views": 6268230,
+        "months_sampled": 120,
+        "article_size_bytes": 97127
+      },
+      "Rawalpindi": {
+        "label": "Rawalpindi",
+        "article": "Rawalpindi",
+        "monthly_avg": 20440.833333333332,
+        "log10_monthly_avg": 4.3105,
+        "total_views": 2452900,
+        "months_sampled": 120,
+        "article_size_bytes": 93278
+      },
+      "Faisalabad": {
+        "label": "Faisalabad",
+        "article": "Faisalabad",
+        "monthly_avg": 15870.391666666666,
+        "log10_monthly_avg": 4.2006,
+        "total_views": 1904447,
+        "months_sampled": 120,
+        "article_size_bytes": 109932
+      },
+      "Multan": {
+        "label": "Multan",
+        "article": "Multan",
+        "monthly_avg": 17901.025,
+        "log10_monthly_avg": 4.2529,
+        "total_views": 2148123,
+        "months_sampled": 120,
+        "article_size_bytes": 98995
+      },
+      "Peshawar": {
+        "label": "Peshawar",
+        "article": "Peshawar",
+        "monthly_avg": 28321.05,
+        "log10_monthly_avg": 4.4521,
+        "total_views": 3398526,
+        "months_sampled": 120,
+        "article_size_bytes": 166397
+      },
+      "Quetta": {
+        "label": "Quetta",
+        "article": "Quetta",
+        "monthly_avg": 16711.441666666666,
+        "log10_monthly_avg": 4.223,
+        "total_views": 2005373,
+        "months_sampled": 120,
+        "article_size_bytes": 46671
+      },
+      "Sialkot": {
+        "label": "Sialkot",
+        "article": "Sialkot",
+        "monthly_avg": 13203.083333333334,
+        "log10_monthly_avg": 4.1207,
+        "total_views": 1584370,
+        "months_sampled": 120,
+        "article_size_bytes": 87024
+      },
+      "Gujranwala": {
+        "label": "Gujranwala",
+        "article": "Gujranwala",
+        "monthly_avg": 10920.341666666667,
+        "log10_monthly_avg": 4.0382,
+        "total_views": 1310441,
+        "months_sampled": 120,
+        "article_size_bytes": 58542
+      }
+    },
+    "Philippines": {
+      "Manila": {
+        "label": "Manila",
+        "article": "Manila",
+        "monthly_avg": 79270.31666666667,
+        "log10_monthly_avg": 4.8991,
+        "total_views": 9512438,
+        "months_sampled": 120,
+        "article_size_bytes": 298839
+      },
+      "Cebu City": {
+        "label": "Cebu City",
+        "article": "Cebu_City",
+        "monthly_avg": 23482.308333333334,
+        "log10_monthly_avg": 4.3707,
+        "total_views": 2817877,
+        "months_sampled": 120,
+        "article_size_bytes": 146610
+      },
+      "Davao City": {
+        "label": "Davao City",
+        "article": "Davao_City",
+        "monthly_avg": 30213.725,
+        "log10_monthly_avg": 4.4802,
+        "total_views": 3625647,
+        "months_sampled": 120,
+        "article_size_bytes": 143175
+      },
+      "Quezon City": {
+        "label": "Quezon City",
+        "article": "Quezon_City",
+        "monthly_avg": 37578.333333333336,
+        "log10_monthly_avg": 4.5749,
+        "total_views": 4509400,
+        "months_sampled": 120,
+        "article_size_bytes": 176275
+      },
+      "Makati": {
+        "label": "Makati",
+        "article": "Makati",
+        "monthly_avg": 17779.783333333333,
+        "log10_monthly_avg": 4.2499,
+        "total_views": 2133574,
+        "months_sampled": 120,
+        "article_size_bytes": 119851
+      },
+      "Baguio": {
+        "label": "Baguio",
+        "article": "Baguio",
+        "monthly_avg": 21491.541666666668,
+        "log10_monthly_avg": 4.3323,
+        "total_views": 2578985,
+        "months_sampled": 120,
+        "article_size_bytes": 153974
+      },
+      "Zamboanga City": {
+        "label": "Zamboanga City",
+        "article": "Zamboanga_City",
+        "monthly_avg": 15577.425,
+        "log10_monthly_avg": 4.1925,
+        "total_views": 1869291,
+        "months_sampled": 120,
+        "article_size_bytes": 135370
+      },
+      "Iloilo City": {
+        "label": "Iloilo City",
+        "article": "Iloilo_City",
+        "monthly_avg": 13131.366666666667,
+        "log10_monthly_avg": 4.1183,
+        "total_views": 1575764,
+        "months_sampled": 120,
+        "article_size_bytes": 196636
+      },
+      "Cagayan de Oro": {
+        "label": "Cagayan de Oro",
+        "article": "Cagayan_de_Oro",
+        "monthly_avg": 15734.75,
+        "log10_monthly_avg": 4.1969,
+        "total_views": 1888170,
+        "months_sampled": 120,
+        "article_size_bytes": 116170
+      },
+      "Taguig": {
+        "label": "Taguig",
+        "article": "Taguig",
+        "monthly_avg": 12547.216666666667,
+        "log10_monthly_avg": 4.0985,
+        "total_views": 1505666,
+        "months_sampled": 120,
+        "article_size_bytes": 166266
+      }
+    },
+    "Iran": {
+      "Tehran": {
+        "label": "Tehran",
+        "article": "Tehran",
+        "monthly_avg": 62253.65,
+        "log10_monthly_avg": 4.7942,
+        "total_views": 7470438,
+        "months_sampled": 120,
+        "article_size_bytes": 152931
+      },
+      "Isfahan": {
+        "label": "Isfahan",
+        "article": "Isfahan",
+        "monthly_avg": 23482.366666666665,
+        "log10_monthly_avg": 4.3707,
+        "total_views": 2817884,
+        "months_sampled": 120,
+        "article_size_bytes": 227450
+      },
+      "Mashhad": {
+        "label": "Mashhad",
+        "article": "Mashhad",
+        "monthly_avg": 14081.716666666667,
+        "log10_monthly_avg": 4.1487,
+        "total_views": 1689806,
+        "months_sampled": 120,
+        "article_size_bytes": 124323
+      },
+      "Shiraz": {
+        "label": "Shiraz",
+        "article": "Shiraz",
+        "monthly_avg": 18944.016666666666,
+        "log10_monthly_avg": 4.2775,
+        "total_views": 2273282,
+        "months_sampled": 120,
+        "article_size_bytes": 73854
+      },
+      "Tabriz": {
+        "label": "Tabriz",
+        "article": "Tabriz",
+        "monthly_avg": 15316.591666666667,
+        "log10_monthly_avg": 4.1852,
+        "total_views": 1837991,
+        "months_sampled": 120,
+        "article_size_bytes": 113566
+      },
+      "Qom": {
+        "label": "Qom",
+        "article": "Qom",
+        "monthly_avg": 9518.016666666666,
+        "log10_monthly_avg": 3.9785,
+        "total_views": 1142162,
+        "months_sampled": 120,
+        "article_size_bytes": 66897
+      },
+      "Ahvaz": {
+        "label": "Ahvaz",
+        "article": "Ahvaz",
+        "monthly_avg": 6790.825,
+        "log10_monthly_avg": 3.8319,
+        "total_views": 814899,
+        "months_sampled": 120,
+        "article_size_bytes": 57765
+      },
+      "Yazd": {
+        "label": "Yazd",
+        "article": "Yazd",
+        "monthly_avg": 7140.816666666667,
+        "log10_monthly_avg": 3.8537,
+        "total_views": 856898,
+        "months_sampled": 120,
+        "article_size_bytes": 41131
+      },
+      "Kerman": {
+        "label": "Kerman",
+        "article": "Kerman",
+        "monthly_avg": 5411.633333333333,
+        "log10_monthly_avg": 3.7333,
+        "total_views": 649396,
+        "months_sampled": 120,
+        "article_size_bytes": 34622
+      },
+      "Rasht": {
+        "label": "Rasht",
+        "article": "Rasht",
+        "monthly_avg": 4168.775,
+        "log10_monthly_avg": 3.62,
+        "total_views": 500253,
+        "months_sampled": 120,
+        "article_size_bytes": 60415
+      }
+    },
+    "South Africa": {
+      "Johannesburg": {
+        "label": "Johannesburg",
+        "article": "Johannesburg",
+        "monthly_avg": 79376.2,
+        "log10_monthly_avg": 4.8997,
+        "total_views": 9525144,
+        "months_sampled": 120,
+        "article_size_bytes": 134434
+      },
+      "Cape Town": {
+        "label": "Cape Town",
+        "article": "Cape_Town",
+        "monthly_avg": 82866.96666666666,
+        "log10_monthly_avg": 4.9184,
+        "total_views": 9944036,
+        "months_sampled": 120,
+        "article_size_bytes": 336285
+      },
+      "Durban": {
+        "label": "Durban",
+        "article": "Durban",
+        "monthly_avg": 36142.21666666667,
+        "log10_monthly_avg": 4.558,
+        "total_views": 4337066,
+        "months_sampled": 120,
+        "article_size_bytes": 104628
+      },
+      "Pretoria": {
+        "label": "Pretoria",
+        "article": "Pretoria",
+        "monthly_avg": 49049.041666666664,
+        "log10_monthly_avg": 4.6906,
+        "total_views": 5885885,
+        "months_sampled": 120,
+        "article_size_bytes": 105601
+      },
+      "Port Elizabeth": {
+        "label": "Port Elizabeth",
+        "article": "Gqeberha",
+        "monthly_avg": 13558.094339622641,
+        "log10_monthly_avg": 4.1322,
+        "total_views": 718579,
+        "months_sampled": 53,
+        "article_size_bytes": 94814
+      },
+      "Bloemfontein": {
+        "label": "Bloemfontein",
+        "article": "Bloemfontein",
+        "monthly_avg": 24711.266666666666,
+        "log10_monthly_avg": 4.3929,
+        "total_views": 2965352,
+        "months_sampled": 120,
+        "article_size_bytes": 63296
+      },
+      "East London": {
+        "label": "East London",
+        "article": "East_London,_Eastern_Cape",
+        "monthly_avg": 6976.158333333334,
+        "log10_monthly_avg": 3.8436,
+        "total_views": 837139,
+        "months_sampled": 120,
+        "article_size_bytes": 86
+      },
+      "Soweto": {
+        "label": "Soweto",
+        "article": "Soweto",
+        "monthly_avg": 19028.75,
+        "log10_monthly_avg": 4.2794,
+        "total_views": 2283450,
+        "months_sampled": 120,
+        "article_size_bytes": 72843
+      },
+      "Pietermaritzburg": {
+        "label": "Pietermaritzburg",
+        "article": "Pietermaritzburg",
+        "monthly_avg": 10212.091666666667,
+        "log10_monthly_avg": 4.0091,
+        "total_views": 1225451,
+        "months_sampled": 120,
+        "article_size_bytes": 43406
+      },
+      "Polokwane": {
+        "label": "Polokwane",
+        "article": "Polokwane",
+        "monthly_avg": 6248.675,
+        "log10_monthly_avg": 3.7958,
+        "total_views": 749841,
+        "months_sampled": 120,
+        "article_size_bytes": 47128
+      }
+    },
+    "Indonesia": {
+      "Jakarta": {
+        "label": "Jakarta",
+        "article": "Jakarta",
+        "monthly_avg": 89171.78333333334,
+        "log10_monthly_avg": 4.9502,
+        "total_views": 10700614,
+        "months_sampled": 120,
+        "article_size_bytes": 141343
+      },
+      "Surabaya": {
+        "label": "Surabaya",
+        "article": "Surabaya",
+        "monthly_avg": 16686.75,
+        "log10_monthly_avg": 4.2224,
+        "total_views": 2002410,
+        "months_sampled": 120,
+        "article_size_bytes": 135008
+      },
+      "Bandung": {
+        "label": "Bandung",
+        "article": "Bandung",
+        "monthly_avg": 13946.566666666668,
+        "log10_monthly_avg": 4.1445,
+        "total_views": 1673588,
+        "months_sampled": 120,
+        "article_size_bytes": 88843
+      },
+      "Medan": {
+        "label": "Medan",
+        "article": "Medan",
+        "monthly_avg": 10580.858333333334,
+        "log10_monthly_avg": 4.0245,
+        "total_views": 1269703,
+        "months_sampled": 120,
+        "article_size_bytes": 72285
+      },
+      "Semarang": {
+        "label": "Semarang",
+        "article": "Semarang",
+        "monthly_avg": 6323.3,
+        "log10_monthly_avg": 3.8009,
+        "total_views": 758796,
+        "months_sampled": 120,
+        "article_size_bytes": 78714
+      },
+      "Makassar": {
+        "label": "Makassar",
+        "article": "Makassar",
+        "monthly_avg": 8945.116666666667,
+        "log10_monthly_avg": 3.9516,
+        "total_views": 1073414,
+        "months_sampled": 120,
+        "article_size_bytes": 57026
+      },
+      "Denpasar": {
+        "label": "Denpasar",
+        "article": "Denpasar",
+        "monthly_avg": 10128.725,
+        "log10_monthly_avg": 4.0056,
+        "total_views": 1215447,
+        "months_sampled": 120,
+        "article_size_bytes": 67807
+      },
+      "Yogyakarta": {
+        "label": "Yogyakarta",
+        "article": "Yogyakarta",
+        "monthly_avg": 14687.925,
+        "log10_monthly_avg": 4.167,
+        "total_views": 1762551,
+        "months_sampled": 120,
+        "article_size_bytes": 49742
+      },
+      "Palembang": {
+        "label": "Palembang",
+        "article": "Palembang",
+        "monthly_avg": 7812.458333333333,
+        "log10_monthly_avg": 3.8928,
+        "total_views": 937495,
+        "months_sampled": 120,
+        "article_size_bytes": 103796
+      },
+      "Tangerang": {
+        "label": "Tangerang",
+        "article": "Tangerang",
+        "monthly_avg": 4008.7,
+        "log10_monthly_avg": 3.603,
+        "total_views": 481044,
+        "months_sampled": 120,
+        "article_size_bytes": 43778
+      }
+    },
+    "Bangladesh": {
+      "Dhaka": {
+        "label": "Dhaka",
+        "article": "Dhaka",
+        "monthly_avg": 60946.03333333333,
+        "log10_monthly_avg": 4.7849,
+        "total_views": 7313524,
+        "months_sampled": 120,
+        "article_size_bytes": 231833
+      },
+      "Chittagong": {
+        "label": "Chittagong",
+        "article": "Chittagong",
+        "monthly_avg": 23679.016666666666,
+        "log10_monthly_avg": 4.3744,
+        "total_views": 2841482,
+        "months_sampled": 120,
+        "article_size_bytes": 127099
+      },
+      "Sylhet": {
+        "label": "Sylhet",
+        "article": "Sylhet",
+        "monthly_avg": 11584.1,
+        "log10_monthly_avg": 4.0639,
+        "total_views": 1390092,
+        "months_sampled": 120,
+        "article_size_bytes": 50671
+      },
+      "Rajshahi": {
+        "label": "Rajshahi",
+        "article": "Rajshahi",
+        "monthly_avg": 5416.233333333334,
+        "log10_monthly_avg": 3.7337,
+        "total_views": 649948,
+        "months_sampled": 120,
+        "article_size_bytes": 53531
+      },
+      "Khulna": {
+        "label": "Khulna",
+        "article": "Khulna",
+        "monthly_avg": 6152.591666666666,
+        "log10_monthly_avg": 3.7891,
+        "total_views": 738311,
+        "months_sampled": 120,
+        "article_size_bytes": 35411
+      },
+      "Cox's Bazar": {
+        "label": "Cox's Bazar",
+        "article": "Cox%27s_Bazar",
+        "monthly_avg": 13287.975,
+        "log10_monthly_avg": 4.1235,
+        "total_views": 1594557,
+        "months_sampled": 120,
+        "article_size_bytes": 38008
+      },
+      "Barisal": {
+        "label": "Barisal",
+        "article": "Barisal",
+        "monthly_avg": 5151.658333333334,
+        "log10_monthly_avg": 3.7119,
+        "total_views": 618199,
+        "months_sampled": 120,
+        "article_size_bytes": 33622
+      },
+      "Rangpur": {
+        "label": "Rangpur",
+        "article": "Rangpur,_Bangladesh",
+        "monthly_avg": 2553.4666666666667,
+        "log10_monthly_avg": 3.4071,
+        "total_views": 306416,
+        "months_sampled": 120,
+        "article_size_bytes": 37402
+      },
+      "Comilla": {
+        "label": "Comilla",
+        "article": "Comilla",
+        "monthly_avg": 5655.125,
+        "log10_monthly_avg": 3.7524,
+        "total_views": 678615,
+        "months_sampled": 120,
+        "article_size_bytes": 29449
+      },
+      "Narayanganj": {
+        "label": "Narayanganj",
+        "article": "Narayanganj",
+        "monthly_avg": 3010.4,
+        "log10_monthly_avg": 3.4786,
+        "total_views": 361248,
+        "months_sampled": 120,
+        "article_size_bytes": 13668
+      }
+    },
+    "Afghanistan": {
+      "Kabul": {
+        "label": "Kabul",
+        "article": "Kabul",
+        "monthly_avg": 47659.78333333333,
+        "log10_monthly_avg": 4.6782,
+        "total_views": 5719174,
+        "months_sampled": 120,
+        "article_size_bytes": 162056
+      },
+      "Kandahar": {
+        "label": "Kandahar",
+        "article": "Kandahar",
+        "monthly_avg": 26166.616666666665,
+        "log10_monthly_avg": 4.4177,
+        "total_views": 3139994,
+        "months_sampled": 120,
+        "article_size_bytes": 97190
+      },
+      "Herat": {
+        "label": "Herat",
+        "article": "Herat",
+        "monthly_avg": 13699.583333333334,
+        "log10_monthly_avg": 4.1367,
+        "total_views": 1643950,
+        "months_sampled": 120,
+        "article_size_bytes": 77696
+      },
+      "Mazar-i-Sharif": {
+        "label": "Mazar-i-Sharif",
+        "article": "Mazar-i-Sharif",
+        "monthly_avg": 9683.525,
+        "log10_monthly_avg": 3.986,
+        "total_views": 1162023,
+        "months_sampled": 120,
+        "article_size_bytes": 58884
+      },
+      "Jalalabad": {
+        "label": "Jalalabad",
+        "article": "Jalalabad",
+        "monthly_avg": 9169.408333333333,
+        "log10_monthly_avg": 3.9623,
+        "total_views": 1100329,
+        "months_sampled": 120,
+        "article_size_bytes": 42040
+      },
+      "Kunduz": {
+        "label": "Kunduz",
+        "article": "Kunduz",
+        "monthly_avg": 4408.425,
+        "log10_monthly_avg": 3.6443,
+        "total_views": 529011,
+        "months_sampled": 120,
+        "article_size_bytes": 30076
+      },
+      "Ghazni": {
+        "label": "Ghazni",
+        "article": "Ghazni",
+        "monthly_avg": 8825.1,
+        "log10_monthly_avg": 3.9457,
+        "total_views": 1059012,
+        "months_sampled": 120,
+        "article_size_bytes": 44920
+      },
+      "Lashkar Gah": {
+        "label": "Lashkar Gah",
+        "article": "Lashkar_Gah",
+        "monthly_avg": 885.6666666666666,
+        "log10_monthly_avg": 2.9473,
+        "total_views": 106280,
+        "months_sampled": 120,
+        "article_size_bytes": 40
+      },
+      "Balkh": {
+        "label": "Balkh",
+        "article": "Balkh",
+        "monthly_avg": 9027.958333333334,
+        "log10_monthly_avg": 3.9556,
+        "total_views": 1083355,
+        "months_sampled": 120,
+        "article_size_bytes": 57477
+      },
+      "Bamyan": {
+        "label": "Bamyan",
+        "article": "Bamyan",
+        "monthly_avg": 3928.15,
+        "log10_monthly_avg": 3.5942,
+        "total_views": 471378,
+        "months_sampled": 120,
+        "article_size_bytes": 38088
+      }
+    },
+    "Brazil": {
+      "Sao Paulo": {
+        "label": "Sao Paulo",
+        "article": "S%C3%A3o_Paulo",
+        "monthly_avg": 75286.29166666667,
+        "log10_monthly_avg": 4.8767,
+        "total_views": 9034355,
+        "months_sampled": 120,
+        "article_size_bytes": 262103
+      },
+      "Rio de Janeiro": {
+        "label": "Rio de Janeiro",
+        "article": "Rio_de_Janeiro",
+        "monthly_avg": 96918.225,
+        "log10_monthly_avg": 4.9864,
+        "total_views": 11630187,
+        "months_sampled": 120,
+        "article_size_bytes": 309512
+      },
+      "Brasilia": {
+        "label": "Brasilia",
+        "article": "Bras%C3%ADlia",
+        "monthly_avg": 40345.933333333334,
+        "log10_monthly_avg": 4.6058,
+        "total_views": 4841512,
+        "months_sampled": 120,
+        "article_size_bytes": 109849
+      },
+      "Salvador": {
+        "label": "Salvador",
+        "article": "Salvador,_Bahia",
+        "monthly_avg": 18298.3,
+        "log10_monthly_avg": 4.2624,
+        "total_views": 2195796,
+        "months_sampled": 120,
+        "article_size_bytes": 142995
+      },
+      "Fortaleza": {
+        "label": "Fortaleza",
+        "article": "Fortaleza",
+        "monthly_avg": 11099.866666666667,
+        "log10_monthly_avg": 4.0453,
+        "total_views": 1331984,
+        "months_sampled": 120,
+        "article_size_bytes": 124503
+      },
+      "Belo Horizonte": {
+        "label": "Belo Horizonte",
+        "article": "Belo_Horizonte",
+        "monthly_avg": 17645.391666666666,
+        "log10_monthly_avg": 4.2466,
+        "total_views": 2117447,
+        "months_sampled": 120,
+        "article_size_bytes": 90404
+      },
+      "Manaus": {
+        "label": "Manaus",
+        "article": "Manaus",
+        "monthly_avg": 19734.691666666666,
+        "log10_monthly_avg": 4.2952,
+        "total_views": 2368163,
+        "months_sampled": 120,
+        "article_size_bytes": 88938
+      },
+      "Curitiba": {
+        "label": "Curitiba",
+        "article": "Curitiba",
+        "monthly_avg": 16695.316666666666,
+        "log10_monthly_avg": 4.2226,
+        "total_views": 2003438,
+        "months_sampled": 120,
+        "article_size_bytes": 131282
+      },
+      "Recife": {
+        "label": "Recife",
+        "article": "Recife",
+        "monthly_avg": 11839.608333333334,
+        "log10_monthly_avg": 4.0733,
+        "total_views": 1420753,
+        "months_sampled": 120,
+        "article_size_bytes": 104818
+      },
+      "Porto Alegre": {
+        "label": "Porto Alegre",
+        "article": "Porto_Alegre",
+        "monthly_avg": 15131.666666666666,
+        "log10_monthly_avg": 4.1799,
+        "total_views": 1815800,
+        "months_sampled": 120,
+        "article_size_bytes": 132074
+      }
+    },
+    "United States": {
+      "New York City": {
+        "label": "New York City",
+        "article": "New_York_City",
+        "monthly_avg": 540914.4166666666,
+        "log10_monthly_avg": 5.7331,
+        "total_views": 64909730,
+        "months_sampled": 120,
+        "article_size_bytes": 392392
+      },
+      "Los Angeles": {
+        "label": "Los Angeles",
+        "article": "Los_Angeles",
+        "monthly_avg": 317491.18333333335,
+        "log10_monthly_avg": 5.5017,
+        "total_views": 38098942,
+        "months_sampled": 120,
+        "article_size_bytes": 256744
+      },
+      "Chicago": {
+        "label": "Chicago",
+        "article": "Chicago",
+        "monthly_avg": 233130.55833333332,
+        "log10_monthly_avg": 5.3676,
+        "total_views": 27975667,
+        "months_sampled": 120,
+        "article_size_bytes": 284514
+      },
+      "Houston": {
+        "label": "Houston",
+        "article": "Houston",
+        "monthly_avg": 120051.38333333333,
+        "log10_monthly_avg": 5.0794,
+        "total_views": 14406166,
+        "months_sampled": 120,
+        "article_size_bytes": 256462
+      },
+      "Washington DC": {
+        "label": "Washington DC",
+        "article": "Washington,_D.C.",
+        "monthly_avg": 297253.0333333333,
+        "log10_monthly_avg": 5.4731,
+        "total_views": 35670364,
+        "months_sampled": 120,
+        "article_size_bytes": 287705
+      },
+      "San Francisco": {
+        "label": "San Francisco",
+        "article": "San_Francisco",
+        "monthly_avg": 191988.61666666667,
+        "log10_monthly_avg": 5.2833,
+        "total_views": 23038634,
+        "months_sampled": 120,
+        "article_size_bytes": 276846
+      },
+      "Boston": {
+        "label": "Boston",
+        "article": "Boston",
+        "monthly_avg": 153094.05,
+        "log10_monthly_avg": 5.185,
+        "total_views": 18371286,
+        "months_sampled": 120,
+        "article_size_bytes": 239471
+      },
+      "Miami": {
+        "label": "Miami",
+        "article": "Miami",
+        "monthly_avg": 112619.59166666666,
+        "log10_monthly_avg": 5.0516,
+        "total_views": 13514351,
+        "months_sampled": 120,
+        "article_size_bytes": 224742
+      },
+      "Seattle": {
+        "label": "Seattle",
+        "article": "Seattle",
+        "monthly_avg": 150990.10833333334,
+        "log10_monthly_avg": 5.1789,
+        "total_views": 18118813,
+        "months_sampled": 120,
+        "article_size_bytes": 284924
+      },
+      "Las Vegas": {
+        "label": "Las Vegas",
+        "article": "Las_Vegas",
+        "monthly_avg": 136256.95833333334,
+        "log10_monthly_avg": 5.1344,
+        "total_views": 16350835,
+        "months_sampled": 120,
+        "article_size_bytes": 142508
+      }
+    },
+    "United Kingdom": {
+      "London": {
+        "label": "London",
+        "article": "London",
+        "monthly_avg": 379502.0833333333,
+        "log10_monthly_avg": 5.5792,
+        "total_views": 45540250,
+        "months_sampled": 120,
+        "article_size_bytes": 209854
+      },
+      "Birmingham": {
+        "label": "Birmingham",
+        "article": "Birmingham",
+        "monthly_avg": 108286.9,
+        "log10_monthly_avg": 5.0346,
+        "total_views": 12994428,
+        "months_sampled": 120,
+        "article_size_bytes": 257053
+      },
+      "Manchester": {
+        "label": "Manchester",
+        "article": "Manchester",
+        "monthly_avg": 105290.75,
+        "log10_monthly_avg": 5.0224,
+        "total_views": 12634890,
+        "months_sampled": 120,
+        "article_size_bytes": 227917
+      },
+      "Glasgow": {
+        "label": "Glasgow",
+        "article": "Glasgow",
+        "monthly_avg": 86596.38333333333,
+        "log10_monthly_avg": 4.9375,
+        "total_views": 10391566,
+        "months_sampled": 120,
+        "article_size_bytes": 240371
+      },
+      "Leeds": {
+        "label": "Leeds",
+        "article": "Leeds",
+        "monthly_avg": 54430.475,
+        "log10_monthly_avg": 4.7358,
+        "total_views": 6531657,
+        "months_sampled": 120,
+        "article_size_bytes": 202913
+      },
+      "Liverpool": {
+        "label": "Liverpool",
+        "article": "Liverpool",
+        "monthly_avg": 96683.99166666667,
+        "log10_monthly_avg": 4.9854,
+        "total_views": 11602079,
+        "months_sampled": 120,
+        "article_size_bytes": 368442
+      },
+      "Edinburgh": {
+        "label": "Edinburgh",
+        "article": "Edinburgh",
+        "monthly_avg": 104642.20833333333,
+        "log10_monthly_avg": 5.0197,
+        "total_views": 12557065,
+        "months_sampled": 120,
+        "article_size_bytes": 218629
+      },
+      "Sheffield": {
+        "label": "Sheffield",
+        "article": "Sheffield",
+        "monthly_avg": 48526.941666666666,
+        "log10_monthly_avg": 4.686,
+        "total_views": 5823233,
+        "months_sampled": 120,
+        "article_size_bytes": 247901
+      },
+      "Bristol": {
+        "label": "Bristol",
+        "article": "Bristol",
+        "monthly_avg": 71752.35833333334,
+        "log10_monthly_avg": 4.8558,
+        "total_views": 8610283,
+        "months_sampled": 120,
+        "article_size_bytes": 197906
+      },
+      "Cardiff": {
+        "label": "Cardiff",
+        "article": "Cardiff",
+        "monthly_avg": 52541.25833333333,
+        "log10_monthly_avg": 4.7205,
+        "total_views": 6304951,
+        "months_sampled": 120,
+        "article_size_bytes": 211173
+      }
+    },
+    "Canada": {
+      "Toronto": {
+        "label": "Toronto",
+        "article": "Toronto",
+        "monthly_avg": 183132.18333333332,
+        "log10_monthly_avg": 5.2628,
+        "total_views": 21975862,
+        "months_sampled": 120,
+        "article_size_bytes": 278447
+      },
+      "Montreal": {
+        "label": "Montreal",
+        "article": "Montreal",
+        "monthly_avg": 128439.21666666666,
+        "log10_monthly_avg": 5.1087,
+        "total_views": 15412706,
+        "months_sampled": 120,
+        "article_size_bytes": 213851
+      },
+      "Vancouver": {
+        "label": "Vancouver",
+        "article": "Vancouver",
+        "monthly_avg": 138600.53333333333,
+        "log10_monthly_avg": 5.1418,
+        "total_views": 16632064,
+        "months_sampled": 120,
+        "article_size_bytes": 215068
+      },
+      "Calgary": {
+        "label": "Calgary",
+        "article": "Calgary",
+        "monthly_avg": 81272.275,
+        "log10_monthly_avg": 4.9099,
+        "total_views": 9752673,
+        "months_sampled": 120,
+        "article_size_bytes": 227661
+      },
+      "Edmonton": {
+        "label": "Edmonton",
+        "article": "Edmonton",
+        "monthly_avg": 63531.458333333336,
+        "log10_monthly_avg": 4.803,
+        "total_views": 7623775,
+        "months_sampled": 120,
+        "article_size_bytes": 243623
+      },
+      "Ottawa": {
+        "label": "Ottawa",
+        "article": "Ottawa",
+        "monthly_avg": 85355.14166666666,
+        "log10_monthly_avg": 4.9312,
+        "total_views": 10242617,
+        "months_sampled": 120,
+        "article_size_bytes": 242757
+      },
+      "Winnipeg": {
+        "label": "Winnipeg",
+        "article": "Winnipeg",
+        "monthly_avg": 58393.941666666666,
+        "log10_monthly_avg": 4.7664,
+        "total_views": 7007273,
+        "months_sampled": 120,
+        "article_size_bytes": 154924
+      },
+      "Quebec City": {
+        "label": "Quebec City",
+        "article": "Quebec_City",
+        "monthly_avg": 50304.63333333333,
+        "log10_monthly_avg": 4.7016,
+        "total_views": 6036556,
+        "months_sampled": 120,
+        "article_size_bytes": 132343
+      },
+      "Hamilton": {
+        "label": "Hamilton",
+        "article": "Hamilton,_Ontario",
+        "monthly_avg": 31845.05,
+        "log10_monthly_avg": 4.503,
+        "total_views": 3821406,
+        "months_sampled": 120,
+        "article_size_bytes": 126225
+      },
+      "Halifax": {
+        "label": "Halifax",
+        "article": "Halifax,_Nova_Scotia",
+        "monthly_avg": 54383.583333333336,
+        "log10_monthly_avg": 4.7355,
+        "total_views": 6526030,
+        "months_sampled": 120,
+        "article_size_bytes": 97672
+      }
+    },
+    "Russia": {
+      "Moscow": {
+        "label": "Moscow",
+        "article": "Moscow",
+        "monthly_avg": 129920.725,
+        "log10_monthly_avg": 5.1137,
+        "total_views": 15590487,
+        "months_sampled": 120,
+        "article_size_bytes": 248400
+      },
+      "Saint Petersburg": {
+        "label": "Saint Petersburg",
+        "article": "Saint_Petersburg",
+        "monthly_avg": 136410.575,
+        "log10_monthly_avg": 5.1348,
+        "total_views": 16369269,
+        "months_sampled": 120,
+        "article_size_bytes": 220302
+      },
+      "Novosibirsk": {
+        "label": "Novosibirsk",
+        "article": "Novosibirsk",
+        "monthly_avg": 33585.083333333336,
+        "log10_monthly_avg": 4.5261,
+        "total_views": 4030210,
+        "months_sampled": 120,
+        "article_size_bytes": 73367
+      },
+      "Yekaterinburg": {
+        "label": "Yekaterinburg",
+        "article": "Yekaterinburg",
+        "monthly_avg": 39719.208333333336,
+        "log10_monthly_avg": 4.599,
+        "total_views": 4766305,
+        "months_sampled": 120,
+        "article_size_bytes": 164544
+      },
+      "Kazan": {
+        "label": "Kazan",
+        "article": "Kazan",
+        "monthly_avg": 35721.63333333333,
+        "log10_monthly_avg": 4.5529,
+        "total_views": 4286596,
+        "months_sampled": 120,
+        "article_size_bytes": 91270
+      },
+      "Sochi": {
+        "label": "Sochi",
+        "article": "Sochi",
+        "monthly_avg": 25545.991666666665,
+        "log10_monthly_avg": 4.4073,
+        "total_views": 3065519,
+        "months_sampled": 120,
+        "article_size_bytes": 85097
+      },
+      "Vladivostok": {
+        "label": "Vladivostok",
+        "article": "Vladivostok",
+        "monthly_avg": 50920.675,
+        "log10_monthly_avg": 4.7069,
+        "total_views": 6110481,
+        "months_sampled": 120,
+        "article_size_bytes": 119546
+      },
+      "Volgograd": {
+        "label": "Volgograd",
+        "article": "Volgograd",
+        "monthly_avg": 44839.916666666664,
+        "log10_monthly_avg": 4.6517,
+        "total_views": 5380790,
+        "months_sampled": 120,
+        "article_size_bytes": 75451
+      },
+      "Nizhny Novgorod": {
+        "label": "Nizhny Novgorod",
+        "article": "Nizhny_Novgorod",
+        "monthly_avg": 25605.616666666665,
+        "log10_monthly_avg": 4.4083,
+        "total_views": 3072674,
+        "months_sampled": 120,
+        "article_size_bytes": 96458
+      },
+      "Chelyabinsk": {
+        "label": "Chelyabinsk",
+        "article": "Chelyabinsk",
+        "monthly_avg": 14613.991666666667,
+        "log10_monthly_avg": 4.1648,
+        "total_views": 1753679,
+        "months_sampled": 120,
+        "article_size_bytes": 66949
+      }
+    },
+    "Australia": {
+      "Sydney": {
+        "label": "Sydney",
+        "article": "Sydney",
+        "monthly_avg": 121290.51666666666,
+        "log10_monthly_avg": 5.0838,
+        "total_views": 14554862,
+        "months_sampled": 120,
+        "article_size_bytes": 301978
+      },
+      "Melbourne": {
+        "label": "Melbourne",
+        "article": "Melbourne",
+        "monthly_avg": 116608.66666666667,
+        "log10_monthly_avg": 5.0667,
+        "total_views": 13993040,
+        "months_sampled": 120,
+        "article_size_bytes": 226963
+      },
+      "Brisbane": {
+        "label": "Brisbane",
+        "article": "Brisbane",
+        "monthly_avg": 69313.225,
+        "log10_monthly_avg": 4.8408,
+        "total_views": 8317587,
+        "months_sampled": 120,
+        "article_size_bytes": 173493
+      },
+      "Perth": {
+        "label": "Perth",
+        "article": "Perth,_Western_Australia",
+        "monthly_avg": 5659.6,
+        "log10_monthly_avg": 3.7528,
+        "total_views": 679152,
+        "months_sampled": 120,
+        "article_size_bytes": 100
+      },
+      "Adelaide": {
+        "label": "Adelaide",
+        "article": "Adelaide",
+        "monthly_avg": 57367.3,
+        "log10_monthly_avg": 4.7587,
+        "total_views": 6884076,
+        "months_sampled": 120,
+        "article_size_bytes": 190405
+      },
+      "Canberra": {
+        "label": "Canberra",
+        "article": "Canberra",
+        "monthly_avg": 74851.49166666667,
+        "log10_monthly_avg": 4.8742,
+        "total_views": 8982179,
+        "months_sampled": 120,
+        "article_size_bytes": 237167
+      },
+      "Gold Coast": {
+        "label": "Gold Coast",
+        "article": "Gold_Coast,_Queensland",
+        "monthly_avg": 38197.933333333334,
+        "log10_monthly_avg": 4.582,
+        "total_views": 4583752,
+        "months_sampled": 120,
+        "article_size_bytes": 113636
+      },
+      "Hobart": {
+        "label": "Hobart",
+        "article": "Hobart",
+        "monthly_avg": 27439.3,
+        "log10_monthly_avg": 4.4384,
+        "total_views": 3292716,
+        "months_sampled": 120,
+        "article_size_bytes": 155064
+      },
+      "Darwin": {
+        "label": "Darwin",
+        "article": "Darwin,_Northern_Territory",
+        "monthly_avg": 35124.583333333336,
+        "log10_monthly_avg": 4.5456,
+        "total_views": 4214950,
+        "months_sampled": 120,
+        "article_size_bytes": 130417
+      },
+      "Newcastle": {
+        "label": "Newcastle",
+        "article": "Newcastle,_New_South_Wales",
+        "monthly_avg": 17742.058333333334,
+        "log10_monthly_avg": 4.249,
+        "total_views": 2129047,
+        "months_sampled": 120,
+        "article_size_bytes": 127423
+      }
+    },
+    "Japan": {
+      "Tokyo": {
+        "label": "Tokyo",
+        "article": "Tokyo",
+        "monthly_avg": 189022.45,
+        "log10_monthly_avg": 5.2765,
+        "total_views": 22682694,
+        "months_sampled": 120,
+        "article_size_bytes": 222839
+      },
+      "Osaka": {
+        "label": "Osaka",
+        "article": "Osaka",
+        "monthly_avg": 55526.166666666664,
+        "log10_monthly_avg": 4.7445,
+        "total_views": 6663140,
+        "months_sampled": 120,
+        "article_size_bytes": 123321
+      },
+      "Kyoto": {
+        "label": "Kyoto",
+        "article": "Kyoto",
+        "monthly_avg": 64421.316666666666,
+        "log10_monthly_avg": 4.809,
+        "total_views": 7730558,
+        "months_sampled": 120,
+        "article_size_bytes": 76491
+      },
+      "Yokohama": {
+        "label": "Yokohama",
+        "article": "Yokohama",
+        "monthly_avg": 32829.95,
+        "log10_monthly_avg": 4.5163,
+        "total_views": 3939594,
+        "months_sampled": 120,
+        "article_size_bytes": 63956
+      },
+      "Nagoya": {
+        "label": "Nagoya",
+        "article": "Nagoya",
+        "monthly_avg": 27509.216666666667,
+        "log10_monthly_avg": 4.4395,
+        "total_views": 3301106,
+        "months_sampled": 120,
+        "article_size_bytes": 96780
+      },
+      "Sapporo": {
+        "label": "Sapporo",
+        "article": "Sapporo",
+        "monthly_avg": 30697.6,
+        "log10_monthly_avg": 4.4871,
+        "total_views": 3683712,
+        "months_sampled": 120,
+        "article_size_bytes": 64506
+      },
+      "Fukuoka": {
+        "label": "Fukuoka",
+        "article": "Fukuoka",
+        "monthly_avg": 21864.883333333335,
+        "log10_monthly_avg": 4.3397,
+        "total_views": 2623786,
+        "months_sampled": 120,
+        "article_size_bytes": 78196
+      },
+      "Kobe": {
+        "label": "Kobe",
+        "article": "Kobe",
+        "monthly_avg": 24831.208333333332,
+        "log10_monthly_avg": 4.395,
+        "total_views": 2979745,
+        "months_sampled": 120,
+        "article_size_bytes": 66080
+      },
+      "Hiroshima": {
+        "label": "Hiroshima",
+        "article": "Hiroshima",
+        "monthly_avg": 65015.025,
+        "log10_monthly_avg": 4.813,
+        "total_views": 7801803,
+        "months_sampled": 120,
+        "article_size_bytes": 64099
+      },
+      "Nara": {
+        "label": "Nara",
+        "article": "Nara,_Japan",
+        "monthly_avg": 132.66666666666666,
+        "log10_monthly_avg": 2.1228,
+        "total_views": 15920,
+        "months_sampled": 120,
+        "article_size_bytes": 58
+      }
+    },
+    "Singapore": {
+      "Singapore": {
+        "label": "Singapore",
+        "article": "Singapore",
+        "monthly_avg": 501652.64166666666,
+        "log10_monthly_avg": 5.7004,
+        "total_views": 60198317,
+        "months_sampled": 120,
+        "article_size_bytes": 336953
+      },
+      "Jurong": {
+        "label": "Jurong",
+        "article": "Jurong_East",
+        "monthly_avg": 1577.5,
+        "log10_monthly_avg": 3.198,
+        "total_views": 189300,
+        "months_sampled": 120,
+        "article_size_bytes": 38506
+      },
+      "Tampines": {
+        "label": "Tampines",
+        "article": "Tampines",
+        "monthly_avg": 3062.6833333333334,
+        "log10_monthly_avg": 3.4861,
+        "total_views": 367522,
+        "months_sampled": 120,
+        "article_size_bytes": 93817
+      },
+      "Woodlands": {
+        "label": "Woodlands",
+        "article": "Woodlands,_Singapore",
+        "monthly_avg": 2755.4333333333334,
+        "log10_monthly_avg": 3.4402,
+        "total_views": 330652,
+        "months_sampled": 120,
+        "article_size_bytes": 29061
+      },
+      "Orchard Road": {
+        "label": "Orchard Road",
+        "article": "Orchard_Road",
+        "monthly_avg": 4089.175,
+        "log10_monthly_avg": 3.6116,
+        "total_views": 490701,
+        "months_sampled": 120,
+        "article_size_bytes": 23628
+      },
+      "Marina Bay": {
+        "label": "Marina Bay",
+        "article": "Marina_Bay,_Singapore",
+        "monthly_avg": 4418.058333333333,
+        "log10_monthly_avg": 3.6452,
+        "total_views": 530167,
+        "months_sampled": 120,
+        "article_size_bytes": 0
+      },
+      "Chinatown": {
+        "label": "Chinatown",
+        "article": "Chinatown,_Singapore",
+        "monthly_avg": 2766.0,
+        "log10_monthly_avg": 3.4419,
+        "total_views": 331920,
+        "months_sampled": 120,
+        "article_size_bytes": 36742
+      },
+      "Little India": {
+        "label": "Little India",
+        "article": "Little_India,_Singapore",
+        "monthly_avg": 3829.3416666666667,
+        "log10_monthly_avg": 3.5831,
+        "total_views": 459521,
+        "months_sampled": 120,
+        "article_size_bytes": 22016
+      },
+      "Sentosa": {
+        "label": "Sentosa",
+        "article": "Sentosa",
+        "monthly_avg": 11111.658333333333,
+        "log10_monthly_avg": 4.0458,
+        "total_views": 1333399,
+        "months_sampled": 120,
+        "article_size_bytes": 84507
+      },
+      "Bugis": {
+        "label": "Bugis",
+        "article": "Bugis,_Singapore",
+        "monthly_avg": 2127.5583333333334,
+        "log10_monthly_avg": 3.3279,
+        "total_views": 255307,
+        "months_sampled": 120,
+        "article_size_bytes": 59
+      }
+    },
+    "Germany": {
+      "Berlin": {
+        "label": "Berlin",
+        "article": "Berlin",
+        "monthly_avg": 141307.81666666668,
+        "log10_monthly_avg": 5.1502,
+        "total_views": 16956938,
+        "months_sampled": 120,
+        "article_size_bytes": 228818
+      },
+      "Hamburg": {
+        "label": "Hamburg",
+        "article": "Hamburg",
+        "monthly_avg": 79924.59166666666,
+        "log10_monthly_avg": 4.9027,
+        "total_views": 9590951,
+        "months_sampled": 120,
+        "article_size_bytes": 163455
+      },
+      "Munich": {
+        "label": "Munich",
+        "article": "Munich",
+        "monthly_avg": 96927.89166666666,
+        "log10_monthly_avg": 4.9864,
+        "total_views": 11631347,
+        "months_sampled": 120,
+        "article_size_bytes": 192071
+      },
+      "Cologne": {
+        "label": "Cologne",
+        "article": "Cologne",
+        "monthly_avg": 76306.94166666667,
+        "log10_monthly_avg": 4.8826,
+        "total_views": 9156833,
+        "months_sampled": 120,
+        "article_size_bytes": 137694
+      },
+      "Frankfurt": {
+        "label": "Frankfurt",
+        "article": "Frankfurt",
+        "monthly_avg": 74164.34166666666,
+        "log10_monthly_avg": 4.8702,
+        "total_views": 8899721,
+        "months_sampled": 120,
+        "article_size_bytes": 239322
+      },
+      "Stuttgart": {
+        "label": "Stuttgart",
+        "article": "Stuttgart",
+        "monthly_avg": 48410.71666666667,
+        "log10_monthly_avg": 4.6849,
+        "total_views": 5809286,
+        "months_sampled": 120,
+        "article_size_bytes": 196753
+      },
+      "Dusseldorf": {
+        "label": "Dusseldorf",
+        "article": "D%C3%BCsseldorf",
+        "monthly_avg": 42870.825,
+        "log10_monthly_avg": 4.6322,
+        "total_views": 5144499,
+        "months_sampled": 120,
+        "article_size_bytes": 0
+      },
+      "Leipzig": {
+        "label": "Leipzig",
+        "article": "Leipzig",
+        "monthly_avg": 43270.45,
+        "log10_monthly_avg": 4.6362,
+        "total_views": 5192454,
+        "months_sampled": 120,
+        "article_size_bytes": 170390
+      },
+      "Dortmund": {
+        "label": "Dortmund",
+        "article": "Dortmund",
+        "monthly_avg": 27294.575,
+        "log10_monthly_avg": 4.4361,
+        "total_views": 3275349,
+        "months_sampled": 120,
+        "article_size_bytes": 131323
+      },
+      "Dresden": {
+        "label": "Dresden",
+        "article": "Dresden",
+        "monthly_avg": 46583.816666666666,
+        "log10_monthly_avg": 4.6682,
+        "total_views": 5590058,
+        "months_sampled": 120,
+        "article_size_bytes": 137893
+      }
+    },
+    "Ukraine": {
+      "Kyiv": {
+        "label": "Kyiv",
+        "article": "Kyiv",
+        "monthly_avg": 58973.058333333334,
+        "log10_monthly_avg": 4.7707,
+        "total_views": 7076767,
+        "months_sampled": 120,
+        "article_size_bytes": 172121
+      },
+      "Kharkiv": {
+        "label": "Kharkiv",
+        "article": "Kharkiv",
+        "monthly_avg": 33207.13333333333,
+        "log10_monthly_avg": 4.5212,
+        "total_views": 3984856,
+        "months_sampled": 120,
+        "article_size_bytes": 217050
+      },
+      "Odessa": {
+        "label": "Odessa",
+        "article": "Odessa",
+        "monthly_avg": 37426.75833333333,
+        "log10_monthly_avg": 4.5732,
+        "total_views": 4491211,
+        "months_sampled": 120,
+        "article_size_bytes": 116
+      },
+      "Lviv": {
+        "label": "Lviv",
+        "article": "Lviv",
+        "monthly_avg": 36985.875,
+        "log10_monthly_avg": 4.568,
+        "total_views": 4438305,
+        "months_sampled": 120,
+        "article_size_bytes": 207441
+      },
+      "Mariupol": {
+        "label": "Mariupol",
+        "article": "Mariupol",
+        "monthly_avg": 29093.375,
+        "log10_monthly_avg": 4.4638,
+        "total_views": 3491205,
+        "months_sampled": 120,
+        "article_size_bytes": 142235
+      },
+      "Zaporizhzhia": {
+        "label": "Zaporizhzhia",
+        "article": "Zaporizhzhia",
+        "monthly_avg": 11748.841666666667,
+        "log10_monthly_avg": 4.07,
+        "total_views": 1409861,
+        "months_sampled": 120,
+        "article_size_bytes": 74221
+      },
+      "Dnipro": {
+        "label": "Dnipro",
+        "article": "Dnipro",
+        "monthly_avg": 15097.108333333334,
+        "log10_monthly_avg": 4.1789,
+        "total_views": 1811653,
+        "months_sampled": 120,
+        "article_size_bytes": 225638
+      },
+      "Donetsk": {
+        "label": "Donetsk",
+        "article": "Donetsk",
+        "monthly_avg": 30900.491666666665,
+        "log10_monthly_avg": 4.49,
+        "total_views": 3708059,
+        "months_sampled": 120,
+        "article_size_bytes": 100304
+      },
+      "Kherson": {
+        "label": "Kherson",
+        "article": "Kherson",
+        "monthly_avg": 20174.608333333334,
+        "log10_monthly_avg": 4.3048,
+        "total_views": 2420953,
+        "months_sampled": 120,
+        "article_size_bytes": 83446
+      },
+      "Mykolaiv": {
+        "label": "Mykolaiv",
+        "article": "Mykolaiv",
+        "monthly_avg": 10458.358333333334,
+        "log10_monthly_avg": 4.0195,
+        "total_views": 1255003,
+        "months_sampled": 120,
+        "article_size_bytes": 83634
+      }
+    },
+    "Turkey": {
+      "Istanbul": {
+        "label": "Istanbul",
+        "article": "Istanbul",
+        "monthly_avg": 156535.78333333333,
+        "log10_monthly_avg": 5.1946,
+        "total_views": 18784294,
+        "months_sampled": 120,
+        "article_size_bytes": 253565
+      },
+      "Ankara": {
+        "label": "Ankara",
+        "article": "Ankara",
+        "monthly_avg": 45990.3,
+        "log10_monthly_avg": 4.6627,
+        "total_views": 5518836,
+        "months_sampled": 120,
+        "article_size_bytes": 129445
+      },
+      "Izmir": {
+        "label": "Izmir",
+        "article": "Izmir",
+        "monthly_avg": 3354.1583333333333,
+        "log10_monthly_avg": 3.5256,
+        "total_views": 402499,
+        "months_sampled": 120,
+        "article_size_bytes": 106
+      },
+      "Bursa": {
+        "label": "Bursa",
+        "article": "Bursa",
+        "monthly_avg": 17864.958333333332,
+        "log10_monthly_avg": 4.252,
+        "total_views": 2143795,
+        "months_sampled": 120,
+        "article_size_bytes": 62233
+      },
+      "Antalya": {
+        "label": "Antalya",
+        "article": "Antalya",
+        "monthly_avg": 25991.808333333334,
+        "log10_monthly_avg": 4.4148,
+        "total_views": 3119017,
+        "months_sampled": 120,
+        "article_size_bytes": 74435
+      },
+      "Adana": {
+        "label": "Adana",
+        "article": "Adana",
+        "monthly_avg": 12865.491666666667,
+        "log10_monthly_avg": 4.1094,
+        "total_views": 1543859,
+        "months_sampled": 120,
+        "article_size_bytes": 121907
+      },
+      "Konya": {
+        "label": "Konya",
+        "article": "Konya",
+        "monthly_avg": 13850.091666666667,
+        "log10_monthly_avg": 4.1415,
+        "total_views": 1662011,
+        "months_sampled": 120,
+        "article_size_bytes": 54682
+      },
+      "Gaziantep": {
+        "label": "Gaziantep",
+        "article": "Gaziantep",
+        "monthly_avg": 12191.6,
+        "log10_monthly_avg": 4.0861,
+        "total_views": 1462992,
+        "months_sampled": 120,
+        "article_size_bytes": 118058
+      },
+      "Mersin": {
+        "label": "Mersin",
+        "article": "Mersin",
+        "monthly_avg": 6180.65,
+        "log10_monthly_avg": 3.791,
+        "total_views": 741678,
+        "months_sampled": 120,
+        "article_size_bytes": 39828
+      },
+      "Diyarbakir": {
+        "label": "Diyarbakir",
+        "article": "Diyarbak%C4%B1r",
+        "monthly_avg": 9328.425,
+        "log10_monthly_avg": 3.9698,
+        "total_views": 1119411,
+        "months_sampled": 120,
+        "article_size_bytes": 84467
+      }
+    },
+    "France": {
+      "Paris": {
+        "label": "Paris",
+        "article": "Paris",
+        "monthly_avg": 215788.68333333332,
+        "log10_monthly_avg": 5.334,
+        "total_views": 25894642,
+        "months_sampled": 120,
+        "article_size_bytes": 231673
+      },
+      "Marseille": {
+        "label": "Marseille",
+        "article": "Marseille",
+        "monthly_avg": 62766.933333333334,
+        "log10_monthly_avg": 4.7977,
+        "total_views": 7532032,
+        "months_sampled": 120,
+        "article_size_bytes": 133692
+      },
+      "Lyon": {
+        "label": "Lyon",
+        "article": "Lyon",
+        "monthly_avg": 51606.65833333333,
+        "log10_monthly_avg": 4.7127,
+        "total_views": 6192799,
+        "months_sampled": 120,
+        "article_size_bytes": 98988
+      },
+      "Toulouse": {
+        "label": "Toulouse",
+        "article": "Toulouse",
+        "monthly_avg": 37559.10833333333,
+        "log10_monthly_avg": 4.5747,
+        "total_views": 4507093,
+        "months_sampled": 120,
+        "article_size_bytes": 116016
+      },
+      "Nice": {
+        "label": "Nice",
+        "article": "Nice",
+        "monthly_avg": 56436.125,
+        "log10_monthly_avg": 4.7516,
+        "total_views": 6772335,
+        "months_sampled": 120,
+        "article_size_bytes": 95092
+      },
+      "Nantes": {
+        "label": "Nantes",
+        "article": "Nantes",
+        "monthly_avg": 24356.933333333334,
+        "log10_monthly_avg": 4.3866,
+        "total_views": 2922832,
+        "months_sampled": 120,
+        "article_size_bytes": 163440
+      },
+      "Strasbourg": {
+        "label": "Strasbourg",
+        "article": "Strasbourg",
+        "monthly_avg": 54017.10833333333,
+        "log10_monthly_avg": 4.7325,
+        "total_views": 6482053,
+        "months_sampled": 120,
+        "article_size_bytes": 92165
+      },
+      "Montpellier": {
+        "label": "Montpellier",
+        "article": "Montpellier",
+        "monthly_avg": 23197.841666666667,
+        "log10_monthly_avg": 4.3654,
+        "total_views": 2783741,
+        "months_sampled": 120,
+        "article_size_bytes": 57680
+      },
+      "Bordeaux": {
+        "label": "Bordeaux",
+        "article": "Bordeaux",
+        "monthly_avg": 41996.01666666667,
+        "log10_monthly_avg": 4.6232,
+        "total_views": 5039522,
+        "months_sampled": 120,
+        "article_size_bytes": 123108
+      },
+      "Lille": {
+        "label": "Lille",
+        "article": "Lille",
+        "monthly_avg": 26509.216666666667,
+        "log10_monthly_avg": 4.4234,
+        "total_views": 3181106,
+        "months_sampled": 120,
+        "article_size_bytes": 67528
+      }
+    },
+    "Taiwan": {
+      "Taipei": {
+        "label": "Taipei",
+        "article": "Taipei",
+        "monthly_avg": 57895.85833333333,
+        "log10_monthly_avg": 4.7626,
+        "total_views": 6947503,
+        "months_sampled": 120,
+        "article_size_bytes": 140313
+      },
+      "New Taipei": {
+        "label": "New Taipei",
+        "article": "New_Taipei",
+        "monthly_avg": 3375.275,
+        "log10_monthly_avg": 3.5283,
+        "total_views": 405033,
+        "months_sampled": 120,
+        "article_size_bytes": 45
+      },
+      "Taichung": {
+        "label": "Taichung",
+        "article": "Taichung",
+        "monthly_avg": 9991.641666666666,
+        "log10_monthly_avg": 3.9996,
+        "total_views": 1198997,
+        "months_sampled": 120,
+        "article_size_bytes": 83176
+      },
+      "Kaohsiung": {
+        "label": "Kaohsiung",
+        "article": "Kaohsiung",
+        "monthly_avg": 16045.683333333332,
+        "log10_monthly_avg": 4.2054,
+        "total_views": 1925482,
+        "months_sampled": 120,
+        "article_size_bytes": 108332
+      },
+      "Taoyuan": {
+        "label": "Taoyuan",
+        "article": "Taoyuan",
+        "monthly_avg": 217.925,
+        "log10_monthly_avg": 2.3383,
+        "total_views": 26151,
+        "months_sampled": 120,
+        "article_size_bytes": 926
+      },
+      "Tainan": {
+        "label": "Tainan",
+        "article": "Tainan",
+        "monthly_avg": 8837.566666666668,
+        "log10_monthly_avg": 3.9463,
+        "total_views": 1060508,
+        "months_sampled": 120,
+        "article_size_bytes": 124463
+      },
+      "Hsinchu": {
+        "label": "Hsinchu",
+        "article": "Hsinchu",
+        "monthly_avg": 5501.741666666667,
+        "log10_monthly_avg": 3.7405,
+        "total_views": 660209,
+        "months_sampled": 120,
+        "article_size_bytes": 37653
+      },
+      "Keelung": {
+        "label": "Keelung",
+        "article": "Keelung",
+        "monthly_avg": 4777.9,
+        "log10_monthly_avg": 3.6792,
+        "total_views": 573348,
+        "months_sampled": 120,
+        "article_size_bytes": 50146
+      },
+      "Chiayi": {
+        "label": "Chiayi",
+        "article": "Chiayi",
+        "monthly_avg": 2475.858333333333,
+        "log10_monthly_avg": 3.3937,
+        "total_views": 297103,
+        "months_sampled": 120,
+        "article_size_bytes": 36174
+      },
+      "Hualien": {
+        "label": "Hualien",
+        "article": "Hualien",
+        "monthly_avg": 212.825,
+        "log10_monthly_avg": 2.328,
+        "total_views": 25539,
+        "months_sampled": 120,
+        "article_size_bytes": 2369
+      }
+    },
+    "Zimbabwe": {
+      "Harare": {
+        "label": "Harare",
+        "article": "Harare",
+        "monthly_avg": 27106.483333333334,
+        "log10_monthly_avg": 4.4331,
+        "total_views": 3252778,
+        "months_sampled": 120,
+        "article_size_bytes": 0
+      },
+      "Bulawayo": {
+        "label": "Bulawayo",
+        "article": "Bulawayo",
+        "monthly_avg": 9143.166666666666,
+        "log10_monthly_avg": 3.9611,
+        "total_views": 1097180,
+        "months_sampled": 120,
+        "article_size_bytes": 0
+      },
+      "Chitungwiza": {
+        "label": "Chitungwiza",
+        "article": "Chitungwiza",
+        "monthly_avg": 973.5083333333333,
+        "log10_monthly_avg": 2.9883,
+        "total_views": 116821,
+        "months_sampled": 120,
+        "article_size_bytes": 0
+      },
+      "Mutare": {
+        "label": "Mutare",
+        "article": "Mutare",
+        "monthly_avg": 2634.608333333333,
+        "log10_monthly_avg": 3.4207,
+        "total_views": 316153,
+        "months_sampled": 120,
+        "article_size_bytes": 0
+      },
+      "Gweru": {
+        "label": "Gweru",
+        "article": "Gweru",
+        "monthly_avg": 1585.175,
+        "log10_monthly_avg": 3.2001,
+        "total_views": 190221,
+        "months_sampled": 120,
+        "article_size_bytes": 0
+      },
+      "Kwekwe": {
+        "label": "Kwekwe",
+        "article": "Kwekwe",
+        "monthly_avg": 1044.5416666666667,
+        "log10_monthly_avg": 3.0189,
+        "total_views": 125345,
+        "months_sampled": 120,
+        "article_size_bytes": 25293
+      },
+      "Masvingo": {
+        "label": "Masvingo",
+        "article": "Masvingo",
+        "monthly_avg": 1695.8083333333334,
+        "log10_monthly_avg": 3.2294,
+        "total_views": 203497,
+        "months_sampled": 120,
+        "article_size_bytes": 24752
+      },
+      "Victoria Falls": {
+        "label": "Victoria Falls",
+        "article": "Victoria_Falls,_Zimbabwe",
+        "monthly_avg": 2704.6833333333334,
+        "log10_monthly_avg": 3.4321,
+        "total_views": 324562,
+        "months_sampled": 120,
+        "article_size_bytes": 16222
+      },
+      "Hwange": {
+        "label": "Hwange",
+        "article": "Hwange",
+        "monthly_avg": 722.9916666666667,
+        "log10_monthly_avg": 2.8591,
+        "total_views": 86759,
+        "months_sampled": 120,
+        "article_size_bytes": 11306
+      },
+      "Kadoma": {
+        "label": "Kadoma",
+        "article": "Kadoma,_Zimbabwe",
+        "monthly_avg": 750.8416666666667,
+        "log10_monthly_avg": 2.8755,
+        "total_views": 90101,
+        "months_sampled": 120,
+        "article_size_bytes": 13847
+      }
+    },
+    "Eswatini": {
+      "Mbabane": {
+        "label": "Mbabane",
+        "article": "Mbabane",
+        "monthly_avg": 6757.566666666667,
+        "log10_monthly_avg": 3.8298,
+        "total_views": 810908,
+        "months_sampled": 120,
+        "article_size_bytes": 17652
+      },
+      "Manzini": {
+        "label": "Manzini",
+        "article": "Manzini,_Eswatini",
+        "monthly_avg": 1144.85,
+        "log10_monthly_avg": 3.0587,
+        "total_views": 91588,
+        "months_sampled": 80,
+        "article_size_bytes": 68
+      },
+      "Lobamba": {
+        "label": "Lobamba",
+        "article": "Lobamba",
+        "monthly_avg": 2634.641666666667,
+        "log10_monthly_avg": 3.4207,
+        "total_views": 316157,
+        "months_sampled": 120,
+        "article_size_bytes": 19416
+      },
+      "Nhlangano": {
+        "label": "Nhlangano",
+        "article": "Nhlangano",
+        "monthly_avg": 286.96666666666664,
+        "log10_monthly_avg": 2.4578,
+        "total_views": 34436,
+        "months_sampled": 120,
+        "article_size_bytes": 0
+      },
+      "Siteki": {
+        "label": "Siteki",
+        "article": "Siteki",
+        "monthly_avg": 210.06666666666666,
+        "log10_monthly_avg": 2.3224,
+        "total_views": 25208,
+        "months_sampled": 120,
+        "article_size_bytes": 0
+      },
+      "Big Bend": {
+        "label": "Big Bend",
+        "article": "Big_Bend,_Eswatini",
+        "monthly_avg": 159.5,
+        "log10_monthly_avg": 2.2028,
+        "total_views": 12760,
+        "months_sampled": 80,
+        "article_size_bytes": 9766
+      },
+      "Malkerns": {
+        "label": "Malkerns",
+        "article": "Malkerns",
+        "monthly_avg": 81.29761904761905,
+        "log10_monthly_avg": 1.9101,
+        "total_views": 6829,
+        "months_sampled": 84,
+        "article_size_bytes": 6830
+      },
+      "Pigg's Peak": {
+        "label": "Pigg's Peak",
+        "article": "Pigg%27s_Peak",
+        "monthly_avg": 19.625,
+        "log10_monthly_avg": 1.2928,
+        "total_views": 2355,
+        "months_sampled": 120,
+        "article_size_bytes": 24
+      },
+      "Simunye": {
+        "label": "Simunye",
+        "article": "Simunye",
+        "monthly_avg": 162.51666666666668,
+        "log10_monthly_avg": 2.2109,
+        "total_views": 19502,
+        "months_sampled": 120,
+        "article_size_bytes": 2232
+      },
+      "Hluti": {
+        "label": "Hluti",
+        "article": "Hluti",
+        "monthly_avg": 39.57142857142857,
+        "log10_monthly_avg": 1.5974,
+        "total_views": 3324,
+        "months_sampled": 84,
+        "article_size_bytes": 9141
+      }
+    },
+    "Namibia": {
+      "Windhoek": {
+        "label": "Windhoek",
+        "article": "Windhoek",
+        "monthly_avg": 22322.783333333333,
+        "log10_monthly_avg": 4.3487,
+        "total_views": 2678734,
+        "months_sampled": 120,
+        "article_size_bytes": 57557
+      },
+      "Rundu": {
+        "label": "Rundu",
+        "article": "Rundu",
+        "monthly_avg": 1067.625,
+        "log10_monthly_avg": 3.0284,
+        "total_views": 128115,
+        "months_sampled": 120,
+        "article_size_bytes": 14380
+      },
+      "Walvis Bay": {
+        "label": "Walvis Bay",
+        "article": "Walvis_Bay",
+        "monthly_avg": 8832.05,
+        "log10_monthly_avg": 3.9461,
+        "total_views": 1059846,
+        "months_sampled": 120,
+        "article_size_bytes": 54722
+      },
+      "Oshakati": {
+        "label": "Oshakati",
+        "article": "Oshakati",
+        "monthly_avg": 654.0416666666666,
+        "log10_monthly_avg": 2.8156,
+        "total_views": 78485,
+        "months_sampled": 120,
+        "article_size_bytes": 0
+      },
+      "Swakopmund": {
+        "label": "Swakopmund",
+        "article": "Swakopmund",
+        "monthly_avg": 8560.141666666666,
+        "log10_monthly_avg": 3.9325,
+        "total_views": 1027217,
+        "months_sampled": 120,
+        "article_size_bytes": 0
+      },
+      "Katima Mulilo": {
+        "label": "Katima Mulilo",
+        "article": "Katima_Mulilo",
+        "monthly_avg": 1284.7166666666667,
+        "log10_monthly_avg": 3.1088,
+        "total_views": 154166,
+        "months_sampled": 120,
+        "article_size_bytes": 27158
+      },
+      "Grootfontein": {
+        "label": "Grootfontein",
+        "article": "Grootfontein",
+        "monthly_avg": 3342.425,
+        "log10_monthly_avg": 3.5241,
+        "total_views": 401091,
+        "months_sampled": 120,
+        "article_size_bytes": 17693
+      },
+      "Rehoboth": {
+        "label": "Rehoboth",
+        "article": "Rehoboth,_Namibia",
+        "monthly_avg": 1098.475,
+        "log10_monthly_avg": 3.0408,
+        "total_views": 131817,
+        "months_sampled": 120,
+        "article_size_bytes": 17256
+      },
+      "Okahandja": {
+        "label": "Okahandja",
+        "article": "Okahandja",
+        "monthly_avg": 725.425,
+        "log10_monthly_avg": 2.8606,
+        "total_views": 87051,
+        "months_sampled": 120,
+        "article_size_bytes": 12660
+      },
+      "Luderitz": {
+        "label": "Luderitz",
+        "article": "L%C3%BCderitz",
+        "monthly_avg": 3245.7916666666665,
+        "log10_monthly_avg": 3.5113,
+        "total_views": 389495,
+        "months_sampled": 120,
+        "article_size_bytes": 31799
+      }
+    },
+    "Botswana": {
+      "Gaborone": {
+        "label": "Gaborone",
+        "article": "Gaborone",
+        "monthly_avg": 14231.875,
+        "log10_monthly_avg": 4.1533,
+        "total_views": 1707825,
+        "months_sampled": 120,
+        "article_size_bytes": 94805
+      },
+      "Francistown": {
+        "label": "Francistown",
+        "article": "Francistown",
+        "monthly_avg": 2097.65,
+        "log10_monthly_avg": 3.3217,
+        "total_views": 251718,
+        "months_sampled": 120,
+        "article_size_bytes": 23178
+      },
+      "Molepolole": {
+        "label": "Molepolole",
+        "article": "Molepolole",
+        "monthly_avg": 769.975,
+        "log10_monthly_avg": 2.8865,
+        "total_views": 92397,
+        "months_sampled": 120,
+        "article_size_bytes": 11834
+      },
+      "Maun": {
+        "label": "Maun",
+        "article": "Maun,_Botswana",
+        "monthly_avg": 2115.883333333333,
+        "log10_monthly_avg": 3.3255,
+        "total_views": 253906,
+        "months_sampled": 120,
+        "article_size_bytes": 14085
+      },
+      "Serowe": {
+        "label": "Serowe",
+        "article": "Serowe",
+        "monthly_avg": 927.1166666666667,
+        "log10_monthly_avg": 2.9671,
+        "total_views": 111254,
+        "months_sampled": 120,
+        "article_size_bytes": 0
+      },
+      "Kanye": {
+        "label": "Kanye",
+        "article": "Kanye,_Botswana",
+        "monthly_avg": 1131.4833333333333,
+        "log10_monthly_avg": 3.0536,
+        "total_views": 135778,
+        "months_sampled": 120,
+        "article_size_bytes": 15263
+      },
+      "Selebi-Phikwe": {
+        "label": "Selebi-Phikwe",
+        "article": "Selebi-Phikwe",
+        "monthly_avg": 613.0416666666666,
+        "log10_monthly_avg": 2.7875,
+        "total_views": 73565,
+        "months_sampled": 120,
+        "article_size_bytes": 11338
+      },
+      "Mahalapye": {
+        "label": "Mahalapye",
+        "article": "Mahalapye",
+        "monthly_avg": 340.025,
+        "log10_monthly_avg": 2.5315,
+        "total_views": 40803,
+        "months_sampled": 120,
+        "article_size_bytes": 4091
+      },
+      "Lobatse": {
+        "label": "Lobatse",
+        "article": "Lobatse",
+        "monthly_avg": 651.3583333333333,
+        "log10_monthly_avg": 2.8138,
+        "total_views": 78163,
+        "months_sampled": 120,
+        "article_size_bytes": 6410
+      },
+      "Mogoditshane": {
+        "label": "Mogoditshane",
+        "article": "Mogoditshane",
+        "monthly_avg": 282.03333333333336,
+        "log10_monthly_avg": 2.4503,
+        "total_views": 33844,
+        "months_sampled": 120,
+        "article_size_bytes": 3717
+      }
+    },
+    "Mozambique": {
+      "Maputo": {
+        "label": "Maputo",
+        "article": "Maputo",
+        "monthly_avg": 15670.95,
+        "log10_monthly_avg": 4.1951,
+        "total_views": 1880514,
+        "months_sampled": 120,
+        "article_size_bytes": 79077
+      },
+      "Matola": {
+        "label": "Matola",
+        "article": "Matola",
+        "monthly_avg": 1340.6166666666666,
+        "log10_monthly_avg": 3.1273,
+        "total_views": 160874,
+        "months_sampled": 120,
+        "article_size_bytes": 7643
+      },
+      "Nampula": {
+        "label": "Nampula",
+        "article": "Nampula",
+        "monthly_avg": 1939.175,
+        "log10_monthly_avg": 3.2876,
+        "total_views": 232701,
+        "months_sampled": 120,
+        "article_size_bytes": 17359
+      },
+      "Beira": {
+        "label": "Beira",
+        "article": "Beira,_Mozambique",
+        "monthly_avg": 4745.85,
+        "log10_monthly_avg": 3.6763,
+        "total_views": 569502,
+        "months_sampled": 120,
+        "article_size_bytes": 28549
+      },
+      "Chimoio": {
+        "label": "Chimoio",
+        "article": "Chimoio",
+        "monthly_avg": 724.3916666666667,
+        "log10_monthly_avg": 2.86,
+        "total_views": 86927,
+        "months_sampled": 120,
+        "article_size_bytes": 0
+      },
+      "Nacala": {
+        "label": "Nacala",
+        "article": "Nacala",
+        "monthly_avg": 859.9416666666667,
+        "log10_monthly_avg": 2.9345,
+        "total_views": 103193,
+        "months_sampled": 120,
+        "article_size_bytes": 7548
+      },
+      "Quelimane": {
+        "label": "Quelimane",
+        "article": "Quelimane",
+        "monthly_avg": 1081.2,
+        "log10_monthly_avg": 3.0339,
+        "total_views": 129744,
+        "months_sampled": 120,
+        "article_size_bytes": 16609
+      },
+      "Tete": {
+        "label": "Tete",
+        "article": "Tete,_Mozambique",
+        "monthly_avg": 1134.7333333333333,
+        "log10_monthly_avg": 3.0549,
+        "total_views": 136168,
+        "months_sampled": 120,
+        "article_size_bytes": 11564
+      },
+      "Xai-Xai": {
+        "label": "Xai-Xai",
+        "article": "Xai-Xai",
+        "monthly_avg": 1227.8,
+        "log10_monthly_avg": 3.0891,
+        "total_views": 147336,
+        "months_sampled": 120,
+        "article_size_bytes": 11698
+      },
+      "Pemba": {
+        "label": "Pemba",
+        "article": "Pemba,_Mozambique",
+        "monthly_avg": 1514.3583333333333,
+        "log10_monthly_avg": 3.1802,
+        "total_views": 181723,
+        "months_sampled": 120,
+        "article_size_bytes": 11949
+      }
+    },
+    "Madagascar": {
+      "Antananarivo": {
+        "label": "Antananarivo",
+        "article": "Antananarivo",
+        "monthly_avg": 17779.091666666667,
+        "log10_monthly_avg": 4.2499,
+        "total_views": 2133491,
+        "months_sampled": 120,
+        "article_size_bytes": 88988
+      },
+      "Toamasina": {
+        "label": "Toamasina",
+        "article": "Toamasina",
+        "monthly_avg": 1965.3,
+        "log10_monthly_avg": 3.2934,
+        "total_views": 235836,
+        "months_sampled": 120,
+        "article_size_bytes": 14319
+      },
+      "Antsirabe": {
+        "label": "Antsirabe",
+        "article": "Antsirabe",
+        "monthly_avg": 1255.7833333333333,
+        "log10_monthly_avg": 3.0989,
+        "total_views": 150694,
+        "months_sampled": 120,
+        "article_size_bytes": 24327
+      },
+      "Mahajanga": {
+        "label": "Mahajanga",
+        "article": "Mahajanga",
+        "monthly_avg": 1279.5833333333333,
+        "log10_monthly_avg": 3.1071,
+        "total_views": 153550,
+        "months_sampled": 120,
+        "article_size_bytes": 14805
+      },
+      "Fianarantsoa": {
+        "label": "Fianarantsoa",
+        "article": "Fianarantsoa",
+        "monthly_avg": 729.1083333333333,
+        "log10_monthly_avg": 2.8628,
+        "total_views": 87493,
+        "months_sampled": 120,
+        "article_size_bytes": 13821
+      },
+      "Toliara": {
+        "label": "Toliara",
+        "article": "Toliara",
+        "monthly_avg": 1302.4416666666666,
+        "log10_monthly_avg": 3.1148,
+        "total_views": 156293,
+        "months_sampled": 120,
+        "article_size_bytes": 18020
+      },
+      "Antsiranana": {
+        "label": "Antsiranana",
+        "article": "Antsiranana",
+        "monthly_avg": 1427.7666666666667,
+        "log10_monthly_avg": 3.1547,
+        "total_views": 171332,
+        "months_sampled": 120,
+        "article_size_bytes": 18090
+      },
+      "Nosy Be": {
+        "label": "Nosy Be",
+        "article": "Nosy_Be",
+        "monthly_avg": 2540.75,
+        "log10_monthly_avg": 3.405,
+        "total_views": 304890,
+        "months_sampled": 120,
+        "article_size_bytes": 19050
+      },
+      "Moramanga": {
+        "label": "Moramanga",
+        "article": "Moramanga",
+        "monthly_avg": 217.76666666666668,
+        "log10_monthly_avg": 2.338,
+        "total_views": 26132,
+        "months_sampled": 120,
+        "article_size_bytes": 9281
+      },
+      "Ambovombe": {
+        "label": "Ambovombe",
+        "article": "Ambovombe",
+        "monthly_avg": 19.391666666666666,
+        "log10_monthly_avg": 1.2876,
+        "total_views": 2327,
+        "months_sampled": 120,
+        "article_size_bytes": 30
+      }
+    },
+    "Zambia": {
+      "Lusaka": {
+        "label": "Lusaka",
+        "article": "Lusaka",
+        "monthly_avg": 13415.383333333333,
+        "log10_monthly_avg": 4.1276,
+        "total_views": 1609846,
+        "months_sampled": 120,
+        "article_size_bytes": 86265
+      },
+      "Kitwe": {
+        "label": "Kitwe",
+        "article": "Kitwe",
+        "monthly_avg": 2298.9333333333334,
+        "log10_monthly_avg": 3.3615,
+        "total_views": 275872,
+        "months_sampled": 120,
+        "article_size_bytes": 30651
+      },
+      "Ndola": {
+        "label": "Ndola",
+        "article": "Ndola",
+        "monthly_avg": 2519.2833333333333,
+        "log10_monthly_avg": 3.4013,
+        "total_views": 302314,
+        "months_sampled": 120,
+        "article_size_bytes": 27556
+      },
+      "Livingstone": {
+        "label": "Livingstone",
+        "article": "Livingstone,_Zambia",
+        "monthly_avg": 4247.8,
+        "log10_monthly_avg": 3.6282,
+        "total_views": 509736,
+        "months_sampled": 120,
+        "article_size_bytes": 36609
+      },
+      "Kabwe": {
+        "label": "Kabwe",
+        "article": "Kabwe",
+        "monthly_avg": 1520.3583333333333,
+        "log10_monthly_avg": 3.1819,
+        "total_views": 182443,
+        "months_sampled": 120,
+        "article_size_bytes": 21922
+      },
+      "Chingola": {
+        "label": "Chingola",
+        "article": "Chingola",
+        "monthly_avg": 815.8583333333333,
+        "log10_monthly_avg": 2.9116,
+        "total_views": 97903,
+        "months_sampled": 120,
+        "article_size_bytes": 10542
+      },
+      "Mufulira": {
+        "label": "Mufulira",
+        "article": "Mufulira",
+        "monthly_avg": 779.2166666666667,
+        "log10_monthly_avg": 2.8917,
+        "total_views": 93506,
+        "months_sampled": 120,
+        "article_size_bytes": 14017
+      },
+      "Luanshya": {
+        "label": "Luanshya",
+        "article": "Luanshya",
+        "monthly_avg": 721.9333333333333,
+        "log10_monthly_avg": 2.8585,
+        "total_views": 86632,
+        "months_sampled": 120,
+        "article_size_bytes": 14976
+      },
+      "Kasama": {
+        "label": "Kasama",
+        "article": "Kasama,_Zambia",
+        "monthly_avg": 709.45,
+        "log10_monthly_avg": 2.8509,
+        "total_views": 85134,
+        "months_sampled": 120,
+        "article_size_bytes": 18019
+      },
+      "Chipata": {
+        "label": "Chipata",
+        "article": "Chipata",
+        "monthly_avg": 1111.5083333333334,
+        "log10_monthly_avg": 3.0459,
+        "total_views": 133381,
+        "months_sampled": 120,
+        "article_size_bytes": 19923
+      }
+    },
+    "Lesotho": {
+      "Maseru": {
+        "label": "Maseru",
+        "article": "Maseru",
+        "monthly_avg": 7168.141666666666,
+        "log10_monthly_avg": 3.8554,
+        "total_views": 860177,
+        "months_sampled": 120,
+        "article_size_bytes": 23699
+      },
+      "Teyateyaneng": {
+        "label": "Teyateyaneng",
+        "article": "Teyateyaneng",
+        "monthly_avg": 312.69166666666666,
+        "log10_monthly_avg": 2.4951,
+        "total_views": 37523,
+        "months_sampled": 120,
+        "article_size_bytes": 7608
+      },
+      "Mafeteng": {
+        "label": "Mafeteng",
+        "article": "Mafeteng",
+        "monthly_avg": 395.425,
+        "log10_monthly_avg": 2.5971,
+        "total_views": 47451,
+        "months_sampled": 120,
+        "article_size_bytes": 8786
+      },
+      "Hlotse": {
+        "label": "Hlotse",
+        "article": "Hlotse",
+        "monthly_avg": 293.76666666666665,
+        "log10_monthly_avg": 2.468,
+        "total_views": 35252,
+        "months_sampled": 120,
+        "article_size_bytes": 6780
+      },
+      "Mohale's Hoek": {
+        "label": "Mohale's Hoek",
+        "article": "Mohale%27s_Hoek",
+        "monthly_avg": 312.875,
+        "log10_monthly_avg": 2.4954,
+        "total_views": 37545,
+        "months_sampled": 120,
+        "article_size_bytes": 4363
+      },
+      "Quthing": {
+        "label": "Quthing",
+        "article": "Quthing",
+        "monthly_avg": 215.09166666666667,
+        "log10_monthly_avg": 2.3326,
+        "total_views": 25811,
+        "months_sampled": 120,
+        "article_size_bytes": 5933
+      },
+      "Qacha's Nek": {
+        "label": "Qacha's Nek",
+        "article": "Qacha%27s_Nek",
+        "monthly_avg": 342.60833333333335,
+        "log10_monthly_avg": 2.5348,
+        "total_views": 41113,
+        "months_sampled": 120,
+        "article_size_bytes": 5418
+      },
+      "Butha-Buthe": {
+        "label": "Butha-Buthe",
+        "article": "Butha-Buthe",
+        "monthly_avg": 469.85,
+        "log10_monthly_avg": 2.672,
+        "total_views": 56382,
+        "months_sampled": 120,
+        "article_size_bytes": 6883
+      },
+      "Mokhotlong": {
+        "label": "Mokhotlong",
+        "article": "Mokhotlong",
+        "monthly_avg": 427.21666666666664,
+        "log10_monthly_avg": 2.6306,
+        "total_views": 51266,
+        "months_sampled": 120,
+        "article_size_bytes": 6644
+      },
+      "Thaba-Tseka": {
+        "label": "Thaba-Tseka",
+        "article": "Thaba-Tseka",
+        "monthly_avg": 278.48333333333335,
+        "log10_monthly_avg": 2.4448,
+        "total_views": 33418,
+        "months_sampled": 120,
+        "article_size_bytes": 5967
+      }
+    },
+    "Malawi": {
+      "Lilongwe": {
+        "label": "Lilongwe",
+        "article": "Lilongwe",
+        "monthly_avg": 7669.15,
+        "log10_monthly_avg": 3.8847,
+        "total_views": 920298,
+        "months_sampled": 120,
+        "article_size_bytes": 36534
+      },
+      "Blantyre": {
+        "label": "Blantyre",
+        "article": "Blantyre,_Malawi",
+        "monthly_avg": 1090.8166666666666,
+        "log10_monthly_avg": 3.0378,
+        "total_views": 130898,
+        "months_sampled": 120,
+        "article_size_bytes": 99
+      },
+      "Mzuzu": {
+        "label": "Mzuzu",
+        "article": "Mzuzu",
+        "monthly_avg": 1125.65,
+        "log10_monthly_avg": 3.0514,
+        "total_views": 135078,
+        "months_sampled": 120,
+        "article_size_bytes": 21664
+      },
+      "Zomba": {
+        "label": "Zomba",
+        "article": "Zomba,_Malawi",
+        "monthly_avg": 1787.525,
+        "log10_monthly_avg": 3.2523,
+        "total_views": 214503,
+        "months_sampled": 120,
+        "article_size_bytes": 22178
+      },
+      "Kasungu": {
+        "label": "Kasungu",
+        "article": "Kasungu",
+        "monthly_avg": 694.15,
+        "log10_monthly_avg": 2.8415,
+        "total_views": 83298,
+        "months_sampled": 120,
+        "article_size_bytes": 19055
+      },
+      "Mangochi": {
+        "label": "Mangochi",
+        "article": "Mangochi",
+        "monthly_avg": 633.5666666666667,
+        "log10_monthly_avg": 2.8018,
+        "total_views": 76028,
+        "months_sampled": 120,
+        "article_size_bytes": 20376
+      },
+      "Karonga": {
+        "label": "Karonga",
+        "article": "Karonga",
+        "monthly_avg": 366.8666666666667,
+        "log10_monthly_avg": 2.5645,
+        "total_views": 44024,
+        "months_sampled": 120,
+        "article_size_bytes": 16651
+      },
+      "Salima": {
+        "label": "Salima",
+        "article": "Salima,_Malawi",
+        "monthly_avg": 132.24166666666667,
+        "log10_monthly_avg": 2.1214,
+        "total_views": 15869,
+        "months_sampled": 120,
+        "article_size_bytes": 8566
+      },
+      "Nkhotakota": {
+        "label": "Nkhotakota",
+        "article": "Nkhotakota",
+        "monthly_avg": 319.125,
+        "log10_monthly_avg": 2.504,
+        "total_views": 38295,
+        "months_sampled": 120,
+        "article_size_bytes": 17520
+      },
+      "Dedza": {
+        "label": "Dedza",
+        "article": "Dedza",
+        "monthly_avg": 268.725,
+        "log10_monthly_avg": 2.4293,
+        "total_views": 32247,
+        "months_sampled": 120,
+        "article_size_bytes": 11501
+      }
+    },
+    "Nigeria": {
+      "Lagos": {
+        "log10_monthly_avg": 4.8809,
+        "monthly_avg_raw": 76009.1,
+        "months_fetched": 120,
+        "article_size_bytes": 194019
+      },
+      "Kano": {
+        "log10_monthly_avg": 3.9503,
+        "monthly_avg_raw": 8917.8,
+        "months_fetched": 120,
+        "article_size_bytes": 2849
+      },
+      "Ibadan": {
+        "log10_monthly_avg": 4.1176,
+        "monthly_avg_raw": 13109.0,
+        "months_fetched": 120,
+        "article_size_bytes": 50435
+      },
+      "Abuja": {
+        "log10_monthly_avg": 4.5286,
+        "monthly_avg_raw": 33772.1,
+        "months_fetched": 120,
+        "article_size_bytes": 74179
+      },
+      "Port Harcourt": {
+        "log10_monthly_avg": 4.0712,
+        "monthly_avg_raw": 11781.5,
+        "months_fetched": 120,
+        "article_size_bytes": 67188
+      },
+      "Benin City": {
+        "log10_monthly_avg": 4.0885,
+        "monthly_avg_raw": 12259.1,
+        "months_fetched": 120,
+        "article_size_bytes": 53346
+      },
+      "Kaduna": {
+        "log10_monthly_avg": 3.7864,
+        "monthly_avg_raw": 6114.5,
+        "months_fetched": 120,
+        "article_size_bytes": 36013
+      },
+      "Enugu": {
+        "log10_monthly_avg": 3.9286,
+        "monthly_avg_raw": 8483.4,
+        "months_fetched": 120,
+        "article_size_bytes": 72
+      },
+      "Jos": {
+        "log10_monthly_avg": 2.2654,
+        "monthly_avg_raw": 184.3,
+        "months_fetched": 120,
+        "article_size_bytes": 17
+      },
+      "Aba": {
+        "log10_monthly_avg": 3.3842,
+        "monthly_avg_raw": 2422.2,
+        "months_fetched": 120,
+        "article_size_bytes": 73
+      }
+    }
+  }
+}

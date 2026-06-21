@@ -1,0 +1,551 @@
+{
+  "France": {
+    "label": "France",
+    "article": "France",
+    "monthly_avg": 408294.69166666665,
+    "log10_monthly_avg": 5.611,
+    "total_views": 48995363,
+    "months_sampled": 120,
+    "article_size_bytes": 279534
+  },
+  "Germany": {
+    "label": "Germany",
+    "article": "Germany",
+    "monthly_avg": 479782.5,
+    "log10_monthly_avg": 5.681,
+    "total_views": 57573900,
+    "months_sampled": 120,
+    "article_size_bytes": 207810
+  },
+  "United Kingdom": {
+    "label": "United Kingdom",
+    "article": "United_Kingdom",
+    "monthly_avg": 782472.3583333333,
+    "log10_monthly_avg": 5.8935,
+    "total_views": 93896683,
+    "months_sampled": 120,
+    "article_size_bytes": 368920
+  },
+  "Italy": {
+    "label": "Italy",
+    "article": "Italy",
+    "monthly_avg": 333783.64166666666,
+    "log10_monthly_avg": 5.5235,
+    "total_views": 40054037,
+    "months_sampled": 120,
+    "article_size_bytes": 305546
+  },
+  "Spain": {
+    "label": "Spain",
+    "article": "Spain",
+    "monthly_avg": 319691.0416666667,
+    "log10_monthly_avg": 5.5047,
+    "total_views": 38362925,
+    "months_sampled": 120,
+    "article_size_bytes": 260548
+  },
+  "Netherlands": {
+    "label": "Netherlands",
+    "article": "Netherlands",
+    "monthly_avg": 374580.10833333334,
+    "log10_monthly_avg": 5.5735,
+    "total_views": 44949613,
+    "months_sampled": 120,
+    "article_size_bytes": 220792
+  },
+  "Belgium": {
+    "label": "Belgium",
+    "article": "Belgium",
+    "monthly_avg": 246565.78333333333,
+    "log10_monthly_avg": 5.3919,
+    "total_views": 29587894,
+    "months_sampled": 120,
+    "article_size_bytes": 0
+  },
+  "Switzerland": {
+    "label": "Switzerland",
+    "article": "Switzerland",
+    "monthly_avg": 337360.2833333333,
+    "log10_monthly_avg": 5.5281,
+    "total_views": 40483234,
+    "months_sampled": 120,
+    "article_size_bytes": 0
+  },
+  "Sweden": {
+    "label": "Sweden",
+    "article": "Sweden",
+    "monthly_avg": 286314.8333333333,
+    "log10_monthly_avg": 5.4568,
+    "total_views": 34357780,
+    "months_sampled": 120,
+    "article_size_bytes": 249711
+  },
+  "Norway": {
+    "label": "Norway",
+    "article": "Norway",
+    "monthly_avg": 268342.80833333335,
+    "log10_monthly_avg": 5.4287,
+    "total_views": 32201137,
+    "months_sampled": 120,
+    "article_size_bytes": 232856
+  },
+  "Denmark": {
+    "label": "Denmark",
+    "article": "Denmark",
+    "monthly_avg": 247145.50833333333,
+    "log10_monthly_avg": 5.393,
+    "total_views": 29657461,
+    "months_sampled": 120,
+    "article_size_bytes": 238742
+  },
+  "Finland": {
+    "label": "Finland",
+    "article": "Finland",
+    "monthly_avg": 233922.29166666666,
+    "log10_monthly_avg": 5.3691,
+    "total_views": 28070675,
+    "months_sampled": 120,
+    "article_size_bytes": 261507
+  },
+  "Austria": {
+    "label": "Austria",
+    "article": "Austria",
+    "monthly_avg": 221458.5,
+    "log10_monthly_avg": 5.3453,
+    "total_views": 26575020,
+    "months_sampled": 120,
+    "article_size_bytes": 176017
+  },
+  "Portugal": {
+    "label": "Portugal",
+    "article": "Portugal",
+    "monthly_avg": 226650.28333333333,
+    "log10_monthly_avg": 5.3554,
+    "total_views": 27198034,
+    "months_sampled": 120,
+    "article_size_bytes": 327441
+  },
+  "Ireland": {
+    "label": "Ireland",
+    "article": "Ireland",
+    "monthly_avg": 254616.66666666666,
+    "log10_monthly_avg": 5.4059,
+    "total_views": 30554000,
+    "months_sampled": 120,
+    "article_size_bytes": 218248
+  },
+  "Luxembourg": {
+    "label": "Luxembourg",
+    "article": "Luxembourg",
+    "monthly_avg": 199160.73333333334,
+    "log10_monthly_avg": 5.2992,
+    "total_views": 23899288,
+    "months_sampled": 120,
+    "article_size_bytes": 165662
+  },
+  "Iceland": {
+    "label": "Iceland",
+    "article": "Iceland",
+    "monthly_avg": 286477.44166666665,
+    "log10_monthly_avg": 5.4571,
+    "total_views": 34377293,
+    "months_sampled": 120,
+    "article_size_bytes": 230016
+  },
+  "Greece": {
+    "label": "Greece",
+    "article": "Greece",
+    "monthly_avg": 226611.26666666666,
+    "log10_monthly_avg": 5.3553,
+    "total_views": 27193352,
+    "months_sampled": 120,
+    "article_size_bytes": 313380
+  },
+  "Cyprus": {
+    "label": "Cyprus",
+    "article": "Cyprus",
+    "monthly_avg": 261912.96666666667,
+    "log10_monthly_avg": 5.4182,
+    "total_views": 31429556,
+    "months_sampled": 120,
+    "article_size_bytes": 0
+  },
+  "Malta": {
+    "label": "Malta",
+    "article": "Malta",
+    "monthly_avg": 260432.59166666667,
+    "log10_monthly_avg": 5.4157,
+    "total_views": 31251911,
+    "months_sampled": 120,
+    "article_size_bytes": 236316
+  },
+  "Monaco": {
+    "label": "Monaco",
+    "article": "Monaco",
+    "monthly_avg": 224392.43333333332,
+    "log10_monthly_avg": 5.351,
+    "total_views": 26927092,
+    "months_sampled": 120,
+    "article_size_bytes": 171825
+  },
+  "Andorra": {
+    "label": "Andorra",
+    "article": "Andorra",
+    "monthly_avg": 134980.825,
+    "log10_monthly_avg": 5.1303,
+    "total_views": 16197699,
+    "months_sampled": 120,
+    "article_size_bytes": 156691
+  },
+  "Liechtenstein": {
+    "label": "Liechtenstein",
+    "article": "Liechtenstein",
+    "monthly_avg": 147703.28333333333,
+    "log10_monthly_avg": 5.1694,
+    "total_views": 17724394,
+    "months_sampled": 120,
+    "article_size_bytes": 117708
+  },
+  "San Marino": {
+    "label": "San Marino",
+    "article": "San_Marino",
+    "monthly_avg": 117345.93333333333,
+    "log10_monthly_avg": 5.0695,
+    "total_views": 14081512,
+    "months_sampled": 120,
+    "article_size_bytes": 116705
+  },
+  "Poland": {
+    "label": "Poland",
+    "article": "Poland",
+    "monthly_avg": 285219.89166666666,
+    "log10_monthly_avg": 5.4552,
+    "total_views": 34226387,
+    "months_sampled": 120,
+    "article_size_bytes": 312850
+  },
+  "Czech Republic": {
+    "label": "Czech Republic",
+    "article": "Czech_Republic",
+    "monthly_avg": 257894.825,
+    "log10_monthly_avg": 5.4114,
+    "total_views": 30947379,
+    "months_sampled": 120,
+    "article_size_bytes": 190194
+  },
+  "Slovakia": {
+    "label": "Slovakia",
+    "article": "Slovakia",
+    "monthly_avg": 147420.85,
+    "log10_monthly_avg": 5.1686,
+    "total_views": 17690502,
+    "months_sampled": 120,
+    "article_size_bytes": 246488
+  },
+  "Hungary": {
+    "label": "Hungary",
+    "article": "Hungary",
+    "monthly_avg": 191111.08333333334,
+    "log10_monthly_avg": 5.2813,
+    "total_views": 22933330,
+    "months_sampled": 120,
+    "article_size_bytes": 227299
+  },
+  "Romania": {
+    "label": "Romania",
+    "article": "Romania",
+    "monthly_avg": 239148.81666666668,
+    "log10_monthly_avg": 5.3787,
+    "total_views": 28697858,
+    "months_sampled": 120,
+    "article_size_bytes": 229962
+  },
+  "Bulgaria": {
+    "label": "Bulgaria",
+    "article": "Bulgaria",
+    "monthly_avg": 174665.64166666666,
+    "log10_monthly_avg": 5.2422,
+    "total_views": 20959877,
+    "months_sampled": 120,
+    "article_size_bytes": 282093
+  },
+  "Croatia": {
+    "label": "Croatia",
+    "article": "Croatia",
+    "monthly_avg": 272373.9666666667,
+    "log10_monthly_avg": 5.4352,
+    "total_views": 32684876,
+    "months_sampled": 120,
+    "article_size_bytes": 238392
+  },
+  "Slovenia": {
+    "label": "Slovenia",
+    "article": "Slovenia",
+    "monthly_avg": 162479.88333333333,
+    "log10_monthly_avg": 5.2108,
+    "total_views": 19497586,
+    "months_sampled": 120,
+    "article_size_bytes": 247700
+  },
+  "Estonia": {
+    "label": "Estonia",
+    "article": "Estonia",
+    "monthly_avg": 168782.10833333334,
+    "log10_monthly_avg": 5.2273,
+    "total_views": 20253853,
+    "months_sampled": 120,
+    "article_size_bytes": 231367
+  },
+  "Latvia": {
+    "label": "Latvia",
+    "article": "Latvia",
+    "monthly_avg": 148269.375,
+    "log10_monthly_avg": 5.1711,
+    "total_views": 17792325,
+    "months_sampled": 120,
+    "article_size_bytes": 203618
+  },
+  "Lithuania": {
+    "label": "Lithuania",
+    "article": "Lithuania",
+    "monthly_avg": 175127.31666666668,
+    "log10_monthly_avg": 5.2434,
+    "total_views": 21015278,
+    "months_sampled": 120,
+    "article_size_bytes": 307500
+  },
+  "Ukraine": {
+    "label": "Ukraine",
+    "article": "Ukraine",
+    "monthly_avg": 449029.01666666666,
+    "log10_monthly_avg": 5.6523,
+    "total_views": 53883482,
+    "months_sampled": 120,
+    "article_size_bytes": 274386
+  },
+  "Belarus": {
+    "label": "Belarus",
+    "article": "Belarus",
+    "monthly_avg": 228031.79166666666,
+    "log10_monthly_avg": 5.358,
+    "total_views": 27363815,
+    "months_sampled": 120,
+    "article_size_bytes": 185630
+  },
+  "Moldova": {
+    "label": "Moldova",
+    "article": "Moldova",
+    "monthly_avg": 164277.24166666667,
+    "log10_monthly_avg": 5.2156,
+    "total_views": 19713269,
+    "months_sampled": 120,
+    "article_size_bytes": 212804
+  },
+  "Serbia": {
+    "label": "Serbia",
+    "article": "Serbia",
+    "monthly_avg": 227499.075,
+    "log10_monthly_avg": 5.357,
+    "total_views": 27299889,
+    "months_sampled": 120,
+    "article_size_bytes": 323703
+  },
+  "Bosnia and Herzegovina": {
+    "label": "Bosnia and Herzegovina",
+    "article": "Bosnia_and_Herzegovina",
+    "monthly_avg": 168532.05,
+    "log10_monthly_avg": 5.2267,
+    "total_views": 20223846,
+    "months_sampled": 120,
+    "article_size_bytes": 226709
+  },
+  "North Macedonia": {
+    "label": "North Macedonia",
+    "article": "North_Macedonia",
+    "monthly_avg": 120932.50833333333,
+    "log10_monthly_avg": 5.0825,
+    "total_views": 14511901,
+    "months_sampled": 120,
+    "article_size_bytes": 212792
+  },
+  "Montenegro": {
+    "label": "Montenegro",
+    "article": "Montenegro",
+    "monthly_avg": 174357.48333333334,
+    "log10_monthly_avg": 5.2414,
+    "total_views": 20922898,
+    "months_sampled": 120,
+    "article_size_bytes": 131641
+  },
+  "Kosovo": {
+    "label": "Kosovo",
+    "article": "Kosovo",
+    "monthly_avg": 199929.275,
+    "log10_monthly_avg": 5.3009,
+    "total_views": 23991513,
+    "months_sampled": 120,
+    "article_size_bytes": 242096
+  },
+  "Albania": {
+    "label": "Albania",
+    "article": "Albania",
+    "monthly_avg": 221843.78333333333,
+    "log10_monthly_avg": 5.346,
+    "total_views": 26621254,
+    "months_sampled": 120,
+    "article_size_bytes": 291508
+  },
+  "Russia": {
+    "label": "Russia",
+    "article": "Russia",
+    "monthly_avg": 579283.5666666667,
+    "log10_monthly_avg": 5.7629,
+    "total_views": 69514028,
+    "months_sampled": 120,
+    "article_size_bytes": 445216
+  },
+  "United States": {
+    "label": "United States",
+    "article": "United_States",
+    "monthly_avg": 1352765.525,
+    "log10_monthly_avg": 6.1312,
+    "total_views": 162331863,
+    "months_sampled": 120,
+    "article_size_bytes": 383846
+  },
+  "Canada": {
+    "label": "Canada",
+    "article": "Canada",
+    "monthly_avg": 591927.5916666667,
+    "log10_monthly_avg": 5.7723,
+    "total_views": 71031311,
+    "months_sampled": 120,
+    "article_size_bytes": 281100
+  },
+  "Japan": {
+    "label": "Japan",
+    "article": "Japan",
+    "monthly_avg": 515545.48333333334,
+    "log10_monthly_avg": 5.7123,
+    "total_views": 61865458,
+    "months_sampled": 120,
+    "article_size_bytes": 205589
+  },
+  "South Korea": {
+    "label": "South Korea",
+    "article": "South_Korea",
+    "monthly_avg": 299951.49166666664,
+    "log10_monthly_avg": 5.4771,
+    "total_views": 35994179,
+    "months_sampled": 120,
+    "article_size_bytes": 275276
+  },
+  "Singapore": {
+    "label": "Singapore",
+    "article": "Singapore",
+    "monthly_avg": 501652.64166666666,
+    "log10_monthly_avg": 5.7004,
+    "total_views": 60198317,
+    "months_sampled": 120,
+    "article_size_bytes": 336953
+  },
+  "Taiwan": {
+    "label": "Taiwan",
+    "article": "Taiwan",
+    "monthly_avg": 402210.43333333335,
+    "log10_monthly_avg": 5.6045,
+    "total_views": 48265252,
+    "months_sampled": 120,
+    "article_size_bytes": 346336
+  },
+  "Australia": {
+    "label": "Australia",
+    "article": "Australia",
+    "monthly_avg": 560982.6583333333,
+    "log10_monthly_avg": 5.7489,
+    "total_views": 67317919,
+    "months_sampled": 120,
+    "article_size_bytes": 233121
+  },
+  "New Zealand": {
+    "label": "New Zealand",
+    "article": "New_Zealand",
+    "monthly_avg": 376124.9166666667,
+    "log10_monthly_avg": 5.5753,
+    "total_views": 45134990,
+    "months_sampled": 120,
+    "article_size_bytes": 281364
+  },
+  "Israel": {
+    "label": "Israel",
+    "article": "Israel",
+    "monthly_avg": 551576.2916666666,
+    "log10_monthly_avg": 5.7416,
+    "total_views": 66189155,
+    "months_sampled": 120,
+    "article_size_bytes": 435347
+  },
+  "Saudi Arabia": {
+    "label": "Saudi Arabia",
+    "article": "Saudi_Arabia",
+    "monthly_avg": 327396.68333333335,
+    "log10_monthly_avg": 5.5151,
+    "total_views": 39287602,
+    "months_sampled": 120,
+    "article_size_bytes": 322949
+  },
+  "United Arab Emirates": {
+    "label": "United Arab Emirates",
+    "article": "United_Arab_Emirates",
+    "monthly_avg": 351125.4083333333,
+    "log10_monthly_avg": 5.5455,
+    "total_views": 42135049,
+    "months_sampled": 120,
+    "article_size_bytes": 278063
+  },
+  "Qatar": {
+    "label": "Qatar",
+    "article": "Qatar",
+    "monthly_avg": 266839.325,
+    "log10_monthly_avg": 5.4262,
+    "total_views": 32020719,
+    "months_sampled": 120,
+    "article_size_bytes": 246258
+  },
+  "Kuwait": {
+    "label": "Kuwait",
+    "article": "Kuwait",
+    "monthly_avg": 143000.54166666666,
+    "log10_monthly_avg": 5.1553,
+    "total_views": 17160065,
+    "months_sampled": 120,
+    "article_size_bytes": 315226
+  },
+  "Bahrain": {
+    "label": "Bahrain",
+    "article": "Bahrain",
+    "monthly_avg": 167070.35833333334,
+    "log10_monthly_avg": 5.2229,
+    "total_views": 20048443,
+    "months_sampled": 120,
+    "article_size_bytes": 243075
+  },
+  "Oman": {
+    "label": "Oman",
+    "article": "Oman",
+    "monthly_avg": 155940.075,
+    "log10_monthly_avg": 5.193,
+    "total_views": 18712809,
+    "months_sampled": 120,
+    "article_size_bytes": 213137
+  },
+  "Turkey": {
+    "label": "Turkey",
+    "article": "Turkey",
+    "monthly_avg": 412279.49166666664,
+    "log10_monthly_avg": 5.6152,
+    "total_views": 49473539,
+    "months_sampled": 120,
+    "article_size_bytes": 290121
+  }
+}
